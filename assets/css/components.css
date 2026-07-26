@@ -1,0 +1,389 @@
+/* ==========================================================================
+   Frei Spiele – Bausteine
+   Leitmotiv: jedes Angebot ist ein Datenblatt mit Prüfdatum, nicht ein Banner.
+   ========================================================================== */
+
+/* --- Schaltflächen ------------------------------------------------------ */
+.knopf {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-family: var(--schrift-text);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1;
+  padding: 0.9rem 1.4rem;
+  border: 2px solid transparent;
+  border-radius: var(--kante);
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform .12s ease, background-color .12s ease, border-color .12s ease;
+}
+.knopf:active { transform: translateY(1px); }
+
+.knopf--gold { background: var(--gold); color: var(--tinte); border-color: var(--gold-tief); }
+.knopf--gold:hover { background: #f5c01f; color: var(--tinte); }
+
+.knopf--blau { background: var(--tiefblau); color: #fff; border-color: var(--tiefblau); }
+.knopf--blau:hover { background: var(--tiefblau-hell); color: #fff; }
+
+.knopf--rand { background: transparent; color: var(--tiefblau); border-color: var(--linie-stark); }
+.knopf--rand:hover { border-color: var(--tiefblau); background: var(--tiefblau-flach); color: var(--tiefblau); }
+
+.knopf--breit { width: 100%; }
+
+/* --- Plaketten ---------------------------------------------------------- */
+.plakette {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-family: var(--schrift-daten);
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.25rem 0.5rem;
+  border: 1px solid;
+  border-radius: var(--kante);
+}
+.plakette--geprueft { color: var(--geprueft); background: var(--geprueft-flach); border-color: #b8dcc8; }
+.plakette--ohne     { color: var(--gold-tief); background: var(--gold-flach); border-color: #ecd489; }
+.plakette--warnung  { color: var(--signal); background: var(--signal-flach); border-color: #f0bfc7; }
+.plakette--neutral  { color: var(--tinte-leise); background: var(--papier-tief); border-color: var(--linie); }
+
+/* --- SIGNATUR: Angebots-Datenblatt -------------------------------------- */
+.datenblatt {
+  position: relative;
+  background: var(--karte);
+  border: 1px solid var(--linie);
+  border-top: 3px solid var(--tiefblau);
+  border-radius: var(--kante);
+  box-shadow: var(--schatten);
+  display: grid;
+  grid-template-columns: 220px 1fr 240px;
+  transition: box-shadow .18s ease, border-color .18s ease;
+}
+.datenblatt:hover { box-shadow: var(--schatten-hoch); }
+.datenblatt[data-rang="1"] { border-top-color: var(--gold); }
+
+/* Laufende Nummer + Logo */
+.datenblatt__marke {
+  padding: var(--r5) var(--r4);
+  border-right: 1px solid var(--linie);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--r3);
+  text-align: center;
+}
+.datenblatt__rang {
+  font-family: var(--schrift-daten);
+  font-size: var(--tg-xs);
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  color: var(--tinte-leise);
+  align-self: flex-start;
+}
+.datenblatt__logo {
+  width: 100%;
+  max-width: 172px;
+  aspect-ratio: 55 / 17;
+  object-fit: contain;
+  background: var(--papier);
+  border: 1px solid var(--linie);
+  padding: 0.35rem 0.5rem;
+}
+.datenblatt__betreiber {
+  font-family: var(--schrift-display);
+  font-weight: 700;
+  font-size: 1.0625rem;
+  letter-spacing: -0.01em;
+}
+
+/* Kernangebot + Spezifikationen */
+.datenblatt__inhalt { padding: var(--r5); min-width: 0; }
+
+.datenblatt__angebot {
+  font-family: var(--schrift-display);
+  font-weight: 800;
+  font-size: clamp(1.5rem, 3vw, 2.125rem);
+  line-height: 1.05;
+  letter-spacing: -0.025em;
+  margin: 0 0 0.35rem;
+}
+.datenblatt__angebot em {
+  font-style: normal;
+  color: var(--gold-tief);
+  background: linear-gradient(transparent 62%, var(--gold-flach) 62%);
+  padding-inline: 2px;
+}
+.datenblatt__zusatz { color: var(--tinte-leise); font-size: 0.9375rem; margin: 0 0 var(--r4); }
+
+/* Der Spezifikations-Streifen – das Herz des Datenblatts */
+.spezifikation {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(108px, 1fr));
+  border: 1px solid var(--linie);
+  border-radius: var(--kante);
+  overflow: hidden;
+  margin-bottom: var(--r4);
+}
+.spezifikation div {
+  padding: 0.55rem 0.7rem;
+  border-right: 1px solid var(--linie);
+  background: var(--papier);
+}
+.spezifikation div:last-child { border-right: 0; }
+.spezifikation dt {
+  font-family: var(--schrift-daten);
+  font-size: 0.625rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--tinte-leise);
+  margin-bottom: 0.15rem;
+}
+.spezifikation dd {
+  font-family: var(--schrift-daten);
+  font-size: var(--tg-sm);
+  font-weight: 600;
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.datenblatt__plaketten { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+
+/* Aktionsspalte */
+.datenblatt__aktion {
+  padding: var(--r5) var(--r4);
+  border-left: 1px solid var(--linie);
+  background: var(--papier);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: var(--r3);
+}
+.datenblatt__note {
+  text-align: center;
+  font-family: var(--schrift-daten);
+  line-height: 1.2;
+}
+.datenblatt__note b {
+  display: block;
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--tiefblau);
+  font-variant-numeric: tabular-nums;
+}
+.datenblatt__note span {
+  font-size: 0.625rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--tinte-leise);
+}
+
+/* Prüfstempel – datiert, dreht sich leicht wie ein echter Stempel */
+.pruefstempel {
+  position: absolute;
+  right: var(--r4);
+  top: calc(-1 * var(--r3));
+  transform: rotate(-3deg);
+  font-family: var(--schrift-daten);
+  font-size: 0.625rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--signal);
+  background: var(--karte);
+  border: 2px solid var(--signal);
+  border-radius: var(--kante);
+  padding: 0.2rem 0.5rem;
+  pointer-events: none;
+}
+
+.datenblatt__agb {
+  grid-column: 1 / -1;
+  border-top: 1px dashed var(--linie);
+  padding: 0.7rem var(--r5);
+  background: var(--karte);
+}
+.datenblatt__agb summary {
+  cursor: pointer;
+  font-family: var(--schrift-daten);
+  font-size: var(--tg-xs);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--tinte-leise);
+}
+.datenblatt__agb p { margin: var(--r3) 0 0; font-size: var(--tg-xs); line-height: 1.55; color: var(--tinte-leise); }
+
+@media (max-width: 900px) {
+  .datenblatt { grid-template-columns: 1fr; }
+  .datenblatt__marke {
+    border-right: 0;
+    border-bottom: 1px solid var(--linie);
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: var(--r4);
+    padding: var(--r4);
+  }
+  .datenblatt__logo { max-width: 132px; }
+  .datenblatt__aktion { border-left: 0; border-top: 1px solid var(--linie); }
+  .pruefstempel { top: auto; bottom: var(--r3); right: var(--r3); }
+}
+
+/* --- Filterleiste ------------------------------------------------------- */
+.filterleiste {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--r3);
+  background: var(--karte);
+  border: 1px solid var(--linie);
+  border-radius: var(--kante);
+  padding: var(--r3) var(--r4);
+  margin-bottom: var(--r5);
+}
+.filterleiste__titel {
+  font-family: var(--schrift-daten);
+  font-size: var(--tg-xs);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--tinte-leise);
+  margin-right: auto;
+}
+.filter-knopf {
+  font-family: var(--schrift-daten);
+  font-size: var(--tg-xs);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  background: var(--papier);
+  border: 1px solid var(--linie);
+  border-radius: var(--kante);
+  padding: 0.45rem 0.75rem;
+  cursor: pointer;
+  color: var(--tinte-leise);
+}
+.filter-knopf:hover { border-color: var(--linie-stark); color: var(--tinte); }
+.filter-knopf[aria-pressed="true"] {
+  background: var(--tiefblau);
+  border-color: var(--tiefblau);
+  color: #fff;
+}
+
+.leer-hinweis {
+  border: 1px dashed var(--linie-stark);
+  border-radius: var(--kante);
+  padding: var(--r6);
+  text-align: center;
+  color: var(--tinte-leise);
+}
+
+/* --- Vergleichstabelle -------------------------------------------------- */
+.tabellen-huelle {
+  overflow-x: auto;
+  max-width: 100%;
+  border: 1px solid var(--linie);
+  border-radius: var(--kante);
+  background: var(--karte);
+  /* Hinweis auf Scrollbarkeit auf Touchgeraeten */
+  overscroll-behavior-x: contain;
+}
+.vergleich { width: 100%; border-collapse: collapse; font-size: 0.9375rem; min-width: 720px; }
+.vergleich th, .vergleich td { padding: 0.85rem 1rem; text-align: left; border-bottom: 1px solid var(--linie); }
+.vergleich thead th {
+  background: var(--tiefblau);
+  color: #fff;
+  font-family: var(--schrift-daten);
+  font-size: var(--tg-xs);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.vergleich tbody tr:nth-child(even) { background: var(--papier); }
+.vergleich tbody tr:hover { background: var(--tiefblau-flach); }
+.vergleich .zahl { font-family: var(--schrift-daten); font-variant-numeric: tabular-nums; font-weight: 600; }
+.vergleich td:last-child, .vergleich th:last-child { text-align: right; }
+/* Tabellen mit Fließtext in der letzten Spalte: linksbündig statt rechts */
+.vergleich--text td:last-child, .vergleich--text th:last-child { text-align: left; }
+.vergleich--text td:last-child { max-width: 46ch; }
+.vergleich--text th[scope="row"] { white-space: nowrap; }
+/* Zahlenspalten bleiben rechtsbündig, auch als letzte Spalte einer Textzeile */
+.vergleich--text td.zahl:last-child, .vergleich--text th.zahl:last-child { text-align: right; }
+.vergleich--text td.zahl { max-width: none; }
+/* Fließtextspalte soll den Platz bekommen, den sie braucht */
+.vergleich--text th[scope="row"] { max-width: 22ch; white-space: normal; }
+
+/* --- Inhaltskarten (Ratgeber, Slots) ------------------------------------ */
+.karte {
+  background: var(--karte);
+  border: 1px solid var(--linie);
+  border-radius: var(--kante);
+  padding: var(--r5);
+  display: flex;
+  flex-direction: column;
+  gap: var(--r3);
+}
+.karte h3 { margin: 0; font-size: var(--tg-md); }
+.karte p { margin: 0; color: var(--tinte-leise); font-size: 0.9375rem; }
+.karte__meta {
+  font-family: var(--schrift-daten);
+  font-size: var(--tg-xs);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--tinte-leise);
+  margin-top: auto;
+  padding-top: var(--r3);
+  border-top: 1px solid var(--linie);
+}
+
+/* --- Hinweiskästen ------------------------------------------------------ */
+.hinweis {
+  border: 1px solid var(--linie);
+  border-left: 4px solid var(--tiefblau);
+  background: var(--karte);
+  border-radius: var(--kante);
+  padding: var(--r4) var(--r5);
+  margin-block: var(--r5);
+}
+.hinweis > :last-child { margin-bottom: 0; }
+.hinweis--achtung { border-left-color: var(--signal); background: var(--signal-flach); }
+.hinweis--gut { border-left-color: var(--geprueft); background: var(--geprueft-flach); }
+.hinweis__titel {
+  font-family: var(--schrift-daten);
+  font-size: var(--tg-xs);
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: var(--r2);
+}
+
+/* --- Häufige Fragen ----------------------------------------------------- */
+.faq { border-top: 1px solid var(--linie); }
+.faq details { border-bottom: 1px solid var(--linie); }
+.faq summary {
+  cursor: pointer;
+  padding: var(--r4) 0;
+  font-family: var(--schrift-display);
+  font-weight: 700;
+  font-size: var(--tg-md);
+  letter-spacing: -0.01em;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  gap: var(--r4);
+}
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; color: var(--gold-tief); font-family: var(--schrift-daten); }
+.faq details[open] summary::after { content: "–"; }
+.faq details > p { max-width: var(--breite-text); color: var(--tinte-leise); }
+
+/* --- Transparenzleiste (Affiliate-Offenlegung) -------------------------- */
+.transparenz {
+  background: var(--papier-tief);
+  border-block: 1px solid var(--linie);
+  padding-block: var(--r4);
+}
+.transparenz p { margin: 0; max-width: 820px; }

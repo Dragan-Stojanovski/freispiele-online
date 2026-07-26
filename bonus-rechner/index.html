@@ -1,0 +1,997 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bonus-Rechner: Umsatzbedingung berechnen | Frei Spiele</title>
+<meta name="description" content="Umsatzbedingung, Frist und Deckel eingeben – der Rechner zeigt nötigen Umsatz, erwarteten Verlust und was vom Bonus bleibt. Rechnet im Browser, sendet nichts.">
+<link rel="canonical" href="https://freispiele.online/bonus-rechner/">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:locale:alternate" content="de_AT">
+<meta property="og:locale:alternate" content="de_CH">
+<meta property="og:site_name" content="Frei Spiele">
+<meta property="og:title" content="Bonus-Rechner: Umsatzbedingung berechnen">
+<meta property="og:description" content="Umsatzbedingung, Frist und Deckel eingeben – der Rechner zeigt nötigen Umsatz, erwarteten Verlust und was vom Bonus bleibt. Rechnet im Browser, sendet nichts.">
+<meta property="og:url" content="https://freispiele.online/bonus-rechner/">
+<meta property="og:image" content="https://freispiele.online/assets/img/brand/og-bild.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Frei Spiele – Freispiele im Test. Wir lesen das Kleingedruckte.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#12243d">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/assets/img/brand/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/brand/apple-touch-icon.png">
+<link rel="mask-icon" href="/assets/img/brand/mask-icon.svg" color="#12243d">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="stylesheet" href="/assets/css/tokens.css">
+<link rel="stylesheet" href="/assets/css/base.css">
+<link rel="stylesheet" href="/assets/css/layout.css">
+<link rel="stylesheet" href="/assets/css/components.css">
+<link rel="stylesheet" href="/assets/css/seiten.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://freispiele.online/#organisation",
+      "name": "Frei Spiele",
+      "url": "https://freispiele.online/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://freispiele.online/assets/img/brand/logo-512.png",
+        "width": 512,
+        "height": 512,
+        "caption": "Frei Spiele"
+      },
+      "description": "Redaktioneller Vergleich von Freispiel-Angeboten für Spielerinnen und Spieler in Deutschland, Österreich und der Schweiz.",
+      "publishingPrinciples": "https://freispiele.online/redaktionelle-grundsaetze/",
+      "knowsLanguage": "de",
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Deutschland"
+        },
+        {
+          "@type": "Country",
+          "name": "Österreich"
+        },
+        {
+          "@type": "Country",
+          "name": "Schweiz"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Start",
+          "item": "https://freispiele.online/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Ratgeber",
+          "item": "https://freispiele.online/ratgeber/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Bonus-Rechner",
+          "item": "https://freispiele.online/bonus-rechner/"
+        }
+      ]
+    },
+    {
+      "@type": "WebApplication",
+      "name": "Bonus-Rechner",
+      "url": "https://freispiele.online/bonus-rechner/",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "Alle mit Webbrowser",
+      "inLanguage": "de",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "description": "Berechnet aus Einzahlung, Bonus, Umsatzfaktor und Deckel den nötigen Umsatz, den erwarteten Verlust und die realistische Auszahlung. Rechnet ausschließlich im Browser.",
+      "publisher": {
+        "@id": "https://freispiele.online/#organisation"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://freispiele.online/bonus-rechner/#seite",
+      "url": "https://freispiele.online/bonus-rechner/",
+      "name": "Bonus-Rechner: Umsatzbedingung berechnen | Frei Spiele",
+      "inLanguage": "de",
+      "isPartOf": {
+        "@id": "https://freispiele.online/#organisation"
+      },
+      "publisher": {
+        "@id": "https://freispiele.online/#organisation"
+      },
+      "dateModified": "2026-07-26",
+      "description": "Umsatzbedingung, Frist und Deckel eingeben – der Rechner zeigt nötigen Umsatz, erwarteten Verlust und was vom Bonus bleibt. Rechnet im Browser, sendet nichts."
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Werden meine Eingaben irgendwohin übertragen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nein. Der Rechner läuft vollständig in deinem Browser, es gibt keinen Serveraufruf, keine Speicherung und kein Analysewerkzeug auf dieser Seite. Wenn du die Seite verlässt, sind die Zahlen weg. Details unter Datenschutz und Cookies."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Warum steht bei den meisten Angeboten ein Verhältnis über 1?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Weil die Kippstelle bei 25-fachem Umsatz liegt und im Markt für Willkommenspakete kaum Angebote darunter existieren. Ein Verhältnis über 1 heißt nicht, dass man nichts gewinnen kann – es heißt, dass der Durchschnitt aus sehr vielen Versuchen negativ ist. Einzelne Bonusrunden gehen deutlich besser aus, andere schlechter."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kann ich den Rechner auch für Freispiele ohne Einzahlung nutzen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Setze die Einzahlung auf 0 und trage als Bonusbetrag den geschätzten Gesamtwert der Freispiele ein – bei 100 Freispielen zu 0,10 € sind das 10 €. Wichtig ist dann das Feld Höchstauszahlung: Bei Angeboten ohne Einzahlung liegt sie oft bei 50 €, und dieser Deckel ist bei solchen Angeboten der bestimmende Wert, nicht die Umsatzbedingung. Der Voreinstellungsknopf „Angebot ohne Einzahlung“ lädt genau diese Konstellation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Welche Auszahlungsquote soll ich eintragen, wenn ich sie nicht kenne?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "96 % ist der brauchbare Standard. Rechne zusätzlich mit 94 %, um zu sehen, wie empfindlich das Ergebnis auf diesen Wert reagiert – die Differenz ist größer, als die zwei Prozentpunkte vermuten lassen, weil sich der Hausvorteil dabei um die Hälfte erhöht."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Berücksichtigt der Rechner den Höchsteinsatz?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nicht in der Verlustrechnung, denn der erwartete Verlust hängt vom Gesamtumsatz ab und nicht von der Einsatzhöhe pro Runde. Für die Frage, ob eine Bedingung in der Frist überhaupt zu schaffen ist, ist der Höchsteinsatz aber entscheidend – dafür ist die Umrechnungstabelle im Abschnitt Die Frist in Spielrunden umrechnen gedacht."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Lohnt es sich, mehrere Einzahlungsstufen eines Pakets mitzunehmen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Rechnerisch nur dann, wenn die Umsatzbedingung pro Stufe gleich bleibt und du die Frist jeder Stufe einzeln einhalten kannst. Bei Vier-Stufen-Paketen mit fünf Tagen Frist pro Stufe läuft die Uhr für Stufe 1 weiter, während du Stufe 2 einzahlst – der Zeitdruck addiert sich. Trage die Stufen deshalb einzeln in den Rechner ein und addiere die Ergebnisse, statt das Paket als einen großen Bonus zu behandeln."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was bedeutet ein Verhältnis von genau 1?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dass der erwartete Verlust während der Umsatzphase genau so hoch ist wie der Bonus. Im Durchschnitt endest du dort, wo du ohne Bonus gestanden hättest – der Bonus hat dich also nichts gekostet, aber auch nichts eingebracht. Diese Kippstelle liegt bei 96 % Auszahlungsquote bei 25-fachem Umsatz. Alles darunter arbeitet für dich, alles darüber gegen dich."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Warum ist ein Bonus mit niedrigem Prozentsatz manchmal besser?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Weil der Prozentsatz nur die Höhe des Bonus bestimmt, die Umsatzbedingung aber die Kosten. Ein Bonus von 50 € mit 5-facher Bedingung kostet im Erwartungswert 10 € und lässt 40 € übrig. Ein Bonus von 200 € mit 45-facher Bedingung kostet 360 € und lässt im Mittel nichts übrig. Die Prozentzahl im Werbebanner ist die am wenigsten aussagekräftige Zahl des gesamten Angebots."
+          }
+        }
+      ],
+      "@id": "https://freispiele.online/bonus-rechner/#faq"
+    }
+  ]
+}
+</script>
+</head>
+
+<body>
+<a class="sprungmarke" href="#inhalt">Zum Inhalt springen</a>
+
+<!-- ===================== PFLICHTBAND ===================== -->
+<div class="pflichtband">
+  <div class="huelle">
+    <strong>18+</strong>
+    <span>Glücksspiel kann süchtig machen. Spiele verantwortungsbewusst.</span>
+    <a href="/verantwortungsvolles-spielen/">Rufnummern</a>
+  </div>
+</div>
+
+<!-- ===================== KOPF ===================== -->
+<header class="kopf">
+  <div class="huelle">
+    <a class="marke" href="/">
+      Frei<span>Spiele</span>
+      <small>.online</small>
+    </a>
+
+    <button class="menue-schalter" type="button" data-menue-schalter
+            aria-expanded="false" aria-controls="hauptnavigation">Menü</button>
+
+    <nav class="hauptnavigation" id="hauptnavigation" data-hauptnavigation aria-label="Hauptnavigation">
+      <ul>
+        <li class="nav-gruppe">
+          <a href="/freispiele-ohne-einzahlung/">Ohne Einzahlung</a>
+          <ul class="nav-unter">
+            <li><a href="/freispiele-ohne-einzahlung/">Alle Angebote ohne Einzahlung<small>2 geprüfte Angebote</small></a></li>
+            <li><a href="/freispiele-ohne-einzahlung/100-freispiele/">100 Freispiele ohne Einzahlung<small>Code FS100, mit Rechnung</small></a></li>
+            <li><a href="/bonus-ohne-umsatzbedingung/">Bonus ohne Umsatzbedingung<small>Die drei Ausnahmen im Test</small></a></li>
+          </ul>
+        </li>
+        <li class="nav-gruppe">
+          <a href="/freispiele-mit-einzahlung/">Mit Einzahlung</a>
+          <ul class="nav-unter">
+            <li><a href="/freispiele-mit-einzahlung/">Alle Pakete mit Einzahlung<small>4 geprüfte Willkommensboni</small></a></li>
+            <li><a href="/krypto-casinos/">Krypto-Casinos<small>Wer welche Währung nimmt</small></a></li>
+          </ul>
+        </li>
+        <li class="nav-gruppe">
+          <a href="/casinos/">Testberichte</a>
+          <ul class="nav-unter">
+            <li><a href="/casinos/">Alle Testberichte<small>Nach einheitlichem Prüfschema</small></a></li>
+            <li><a href="/casinos/oshi-casino/">Oshi Casino<small>Note 2,3</small></a></li>
+            <li><a href="/casinos/crocoslots/">Crocoslots<small>Note 2,6</small></a></li>
+            <li><a href="/casinos/bitkingz-casino/">Bitkingz<small>Note 2,8</small></a></li>
+            <li><a href="/casinos/spirit-casino/">Spirit Casino<small>Note 2,9</small></a></li>
+          </ul>
+        </li>
+        <li class="nav-gruppe">
+          <a href="/online-casino-deutschland/">Nach Land</a>
+          <ul class="nav-unter">
+            <li><a href="/online-casino-deutschland/">Deutschland<small>3 von 4 nehmen dich an</small></a></li>
+            <li><a href="/online-casino-oesterreich/">Österreich<small>Alle 4 verfügbar</small></a></li>
+            <li><a href="/online-casino-schweiz/">Schweiz<small>Kein Anbieter mit Franken</small></a></li>
+          </ul>
+        </li>
+        <li class="nav-gruppe">
+          <a href="/ratgeber/">Ratgeber</a>
+          <ul class="nav-unter">
+            <li><a href="/bonus-rechner/">Bonus-Rechner<small>Was bleibt wirklich übrig?</small></a></li>
+            <li><a href="/ratgeber/was-sind-freispiele/">Was sind Freispiele?<small>Grundlagen mit Rechnung</small></a></li>
+            <li><a href="/ratgeber/umsatzbedingung/">Umsatzbedingung erklärt<small>Die Formel dahinter</small></a></li>
+            <li><a href="/ratgeber/auszahlung-und-verifizierung/">Auszahlung und Verifizierung<small>Vom Gewinn zum Geld</small></a></li>
+            <li><a href="/ratgeber/">Glossar der Bonusbegriffe<small>25 Begriffe erklärt</small></a></li>
+            <li><a href="/wie-wir-bewerten/">Wie wir bewerten<small>Prüfschema und Notenskala</small></a></li>
+            <li><a href="/verantwortungsvolles-spielen/">Verantwortungsvoll spielen<small>Hilfe in DE, AT und CH</small></a></li>
+          </ul>
+        </li>
+        <li class="nav-gruppe">
+          <a href="/ueber-uns/">Über uns</a>
+          <ul class="nav-unter">
+            <li><a href="/ueber-uns/">Über Frei Spiele<small>Wer wir sind, wovon wir leben</small></a></li>
+            <li><a href="/redaktionelle-grundsaetze/">Redaktionelle Grundsätze<small>Zehn überprüfbare Regeln</small></a></li>
+            <li><a href="/datenschutz/">Datenschutz<small>Keine Cookies, kein Tracking</small></a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="inhalt">
+  <section class="seitenkopf">
+    <div class="huelle">
+      <nav class="brotkrumen" aria-label="Brotkrümelnavigation">
+        <ol><li><a href="/">Start</a></li><li><a href="/ratgeber/">Ratgeber</a></li><li>Bonus-Rechner</li></ol>
+      </nav>
+      <p class="kennung">Werkzeug · rechnet im Browser, sendet nichts</p>
+      <h1>Bonus-Rechner: Umsatzbedingung und Erwartungswert</h1>
+      <p class="lead">
+        Trag die Zahlen aus den Bonusbedingungen ein und sieh sofort, wie viel
+        Umsatz nötig ist, was das Umsetzen im Erwartungswert kostet und was von
+        einem Bonus realistisch übrig bleibt. Genau die Rechnung, die kein
+        Werbebanner zeigt.
+      </p>
+    </div>
+  </section>
+
+  <section class="abschnitt">
+    <div class="huelle textseite">
+      <div class="fliesstext">
+
+        <form class="rechner" data-rechner novalidate>
+          <fieldset class="rechner__gruppe">
+            <legend>Ein geprüftes Angebot laden</legend>
+            <p class="kleingedrucktes" style="margin-top:0">
+              Die Werte stammen aus unseren Testberichten, jeweils für eine
+              Einzahlung von 100 €. Danach frei änderbar.
+            </p>
+            <div class="rechner__presets">
+              <button type="button" class="filter-knopf" aria-pressed="false" data-preset="{&quot;einzahlung&quot;:100,&quot;prozent&quot;:100,&quot;deckel&quot;:1000,&quot;faktor&quot;:40,&quot;frist&quot;:5,&quot;basis&quot;:&quot;bonus&quot;,&quot;auszahlungsart&quot;:&quot;keine&quot;}">Oshi · 100 % bis 1.000 €</button>
+              <button type="button" class="filter-knopf" aria-pressed="false" data-preset="{&quot;einzahlung&quot;:100,&quot;prozent&quot;:200,&quot;deckel&quot;:200,&quot;faktor&quot;:45,&quot;frist&quot;:7,&quot;basis&quot;:&quot;bonus&quot;,&quot;auszahlungsart&quot;:&quot;keine&quot;}">Crocoslots · CS200</button>
+              <button type="button" class="filter-knopf" aria-pressed="false" data-preset="{&quot;einzahlung&quot;:100,&quot;prozent&quot;:200,&quot;deckel&quot;:200,&quot;faktor&quot;:45,&quot;frist&quot;:7,&quot;basis&quot;:&quot;bonus&quot;,&quot;auszahlungsart&quot;:&quot;keine&quot;}">Bitkingz · BK200</button>
+              <button type="button" class="filter-knopf" aria-pressed="false" data-preset="{&quot;einzahlung&quot;:100,&quot;prozent&quot;:100,&quot;deckel&quot;:2000,&quot;faktor&quot;:40,&quot;frist&quot;:3,&quot;basis&quot;:&quot;bonus&quot;,&quot;auszahlungsart&quot;:&quot;faktor&quot;,&quot;auszfaktor&quot;:5}">Spirit · SPIRIT</button>
+              <button type="button" class="filter-knopf" aria-pressed="false" data-preset="{&quot;einzahlung&quot;:0,&quot;prozent&quot;:0,&quot;deckel&quot;:0,&quot;faktor&quot;:45,&quot;frist&quot;:7,&quot;basis&quot;:&quot;bonus&quot;,&quot;auszahlungsart&quot;:&quot;fest&quot;,&quot;auszfest&quot;:50}">Angebot ohne Einzahlung</button>
+            </div>
+          </fieldset>
+
+          <fieldset class="rechner__gruppe">
+            <legend>Deine Zahlen</legend>
+            <div class="rechner__raster">
+              <p class="rechner__feld">
+                <label for="einzahlung">Einzahlung in €</label>
+                <input id="einzahlung" name="einzahlung" type="number" min="0" step="10" value="100" inputmode="decimal">
+              </p>
+              <p class="rechner__feld">
+                <label for="prozent">Bonus in %</label>
+                <input id="prozent" name="prozent" type="number" min="0" step="10" value="200" inputmode="decimal">
+              </p>
+              <p class="rechner__feld">
+                <label for="deckel">Bonus höchstens in €</label>
+                <input id="deckel" name="deckel" type="number" min="0" step="50" value="200" inputmode="decimal">
+                <small>0 = keine Obergrenze</small>
+              </p>
+              <p class="rechner__feld">
+                <label for="faktor">Umsatzfaktor</label>
+                <input id="faktor" name="faktor" type="number" min="0" step="1" value="45" inputmode="decimal">
+              </p>
+              <p class="rechner__feld">
+                <label for="basis">Umsatz bezogen auf</label>
+                <select id="basis" name="basis">
+                  <option value="bonus">den Bonus allein</option>
+                  <option value="beides">Einzahlung plus Bonus</option>
+                </select>
+              </p>
+              <p class="rechner__feld">
+                <label for="frist">Frist in Tagen</label>
+                <input id="frist" name="frist" type="number" min="0" step="1" value="7" inputmode="decimal">
+                <small>0 = keine Frist bekannt</small>
+              </p>
+              <p class="rechner__feld">
+                <label for="auszahlungsart">Höchstauszahlung</label>
+                <select id="auszahlungsart" name="auszahlungsart">
+                  <option value="keine">keine oder unbekannt</option>
+                  <option value="faktor">als Vielfaches des Bonus</option>
+                  <option value="fest">fester Betrag in €</option>
+                </select>
+              </p>
+              <p class="rechner__feld" data-feld-auszfaktor hidden>
+                <label for="auszfaktor">Vielfaches des Bonus</label>
+                <input id="auszfaktor" name="auszfaktor" type="number" min="0" step="1" value="5" inputmode="decimal">
+              </p>
+              <p class="rechner__feld" data-feld-auszfest hidden>
+                <label for="auszfest">Höchstauszahlung in €</label>
+                <input id="auszfest" name="auszfest" type="number" min="0" step="10" value="50" inputmode="decimal">
+              </p>
+              <p class="rechner__feld">
+                <label for="rtp">Auszahlungsquote in %</label>
+                <input id="rtp" name="rtp" type="number" min="50" max="99.9" step="0.5" value="96" inputmode="decimal">
+                <small>Marktüblich sind 94 bis 97</small>
+              </p>
+            </div>
+            <noscript>
+              <p class="kleingedrucktes">
+                Der Rechner braucht JavaScript. Die Formel steht darunter – du
+                kannst sie auch von Hand anwenden.
+              </p>
+            </noscript>
+          </fieldset>
+
+          <div class="rechner__ergebnis" data-ergebnis tabindex="-1" aria-live="polite" aria-atomic="true"></div>
+        </form>
+
+        <h2 id="formel">Die Formel dahinter</h2>
+        <p>
+          Der Rechner benutzt keine Geheimzahlen. Alles beruht auf zwei Schritten,
+          die du auch im Kopf nachvollziehen kannst.
+        </p>
+        <div class="hinweis">
+          <p class="hinweis__titel">Schritt 1: Wie viel musst du umsetzen?</p>
+          <p>
+            <strong>Umsatz = Umsatzfaktor × Bezugsgröße.</strong> Die Bezugsgröße
+            ist entweder der Bonus allein oder Einzahlung plus Bonus – das
+            verdoppelt die Aufgabe und steht im Kleingedruckten. Bei 200 € Bonus
+            und 45-fachem Umsatz auf den Bonus sind das 9.000 €.
+          </p>
+        </div>
+        <div class="hinweis">
+          <p class="hinweis__titel">Schritt 2: Was kostet das Umsetzen?</p>
+          <p>
+            <strong>Erwarteter Verlust = Hausvorteil × Umsatz.</strong> Der
+            Hausvorteil ist der Rest zu 100 %: Bei 96 % Auszahlungsquote sind das
+            4 %. Auf 9.000 € Umsatz macht das 360 € erwarteten Verlust – bei einem
+            Bonus von 200 €.
+          </p>
+          <p>
+            Kürzt man den Betrag heraus, bleibt eine Faustformel:
+            <strong>Hausvorteil × Umsatzfaktor</strong>. Bei 4 % und 45-fach
+            ergibt das 1,8. Alles über 1 bedeutet: Im Durchschnitt ist das
+            Guthaben aufgebraucht, bevor die Bedingung erfüllt ist.
+          </p>
+        </div>
+
+        <div class="tabellen-huelle">
+          <table class="vergleich vergleich--text">
+            <caption class="nur-screenreader">Faustformel Hausvorteil mal Umsatzfaktor für gängige Werte</caption>
+            <thead>
+              <tr><th scope="col">Umsatzfaktor</th><th scope="col">Faktor bei 96 % RTP</th><th scope="col">Bedeutung</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">5×</th><td class="zahl">0,20</td><td>Vier Fünftel des Bonus bleiben im Erwartungswert übrig. Sehr selten.</td></tr>
+              <tr><th scope="row">20×</th><td class="zahl">0,80</td><td>Knapp unter der Schwelle. Rechnerisch noch sinnvoll.</td></tr>
+              <tr><th scope="row">25×</th><td class="zahl">1,00</td><td>Die Kippstelle: erwarteter Verlust genau in Höhe des Bonus.</td></tr>
+              <tr><th scope="row">30×</th><td class="zahl">1,20</td><td>Marktschnitt. Im Mittel bleibt nichts, mit Glück schon.</td></tr>
+              <tr><th scope="row">40×</th><td class="zahl">1,60</td><td>Der Wert bei Oshi und Spirit.</td></tr>
+              <tr><th scope="row">45×</th><td class="zahl">1,80</td><td>Der Wert bei Crocoslots und Bitkingz.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          <strong>Die Kippstelle liegt bei 25-fach.</strong> Darüber arbeitet die
+          Mathematik gegen dich, darunter für dich. Kein einziges
+          Willkommenspaket in unserem Test liegt darunter – nur zwei
+          Einzelangebote schaffen es, nachzulesen unter
+          <a href="/bonus-ohne-umsatzbedingung/">Bonus ohne Umsatzbedingung</a>.
+        </p>
+
+        <h2 id="anleitung">So füllst du die Felder aus – Feld für Feld</h2>
+        <p>
+          Alle Werte, die der Rechner braucht, stehen in den Bonusbedingungen des
+          Anbieters. Nur stehen sie dort nicht in dieser Reihenfolge und selten
+          unter diesen Bezeichnungen. Dieser Abschnitt sagt dir, wonach du in den
+          Bedingungen suchst – und wo die typischen Übersetzungsfehler liegen.
+        </p>
+
+        <h3>Einzahlung</h3>
+        <p>
+          Der Betrag, den du tatsächlich überweist. Wichtig ist nur eines: Er muss
+          über der Mindesteinzahlung liegen, sonst wird der Bonus nicht gewährt.
+          Im Test liegt diese Schwelle bei 20 €. Trage hier keinen „geplanten“
+          Betrag ein, sondern den, den du wirklich einzahlen willst – der Rechner
+          ist dazu da, dir diese Entscheidung <em>vorher</em> zu erleichtern.
+        </p>
+
+        <h3>Bonus in Prozent</h3>
+        <p>
+          Die beworbene Prozentzahl, meist im Titel des Angebots: „100 % bis
+          1.000 €“ heißt 100. Achte auf Angebote, die einen Prozentsatz für die
+          Einzahlung und einen zweiten für Freispiele nennen – der Rechner
+          bearbeitet den Geldbonus. Freispiele rechnest du separat, indem du ihren
+          Gesamtwert als Bonusbetrag einträgst; wie man den ermittelt, steht unter
+          <a href="/ratgeber/was-sind-freispiele/">Was sind Freispiele?</a>.
+        </p>
+
+        <h3>Bonus höchstens</h3>
+        <p>
+          Der Deckel, hinter dem „bis“ steht. Dieser Wert wird regelmäßig
+          unterschätzt, weil er in beide Richtungen wirkt: Er begrenzt zwar den
+          Bonus, aber damit auch die Umsatzaufgabe. Ein 200-%-Bonus mit Deckel bei
+          200 € ist bei einer Einzahlung von 500 € kein 1.000-€-Bonus, sondern
+          weiterhin 200 € – und wer trotzdem 500 € einzahlt, hat nur sein eigenes
+          Risiko erhöht. <strong>Die Einzahlung, bei der ein prozentualer Bonus am
+          effizientesten ist, ist genau die, bei der der Deckel erreicht wird.</strong>
+          Bei 200 % und 200 € Deckel sind das 100 € Einzahlung.
+        </p>
+
+        <h3>Umsatzfaktor</h3>
+        <p>
+          Die Zahl vor dem „×“ oder hinter „Wagering requirement“. Zwei Fallen: Sie
+          steht manchmal im Angebotstext anders als in den allgemeinen
+          Bonusbedingungen – dann gilt in der Praxis meist die höhere. Und sie kann
+          für Freispielgewinne anders sein als für den Geldbonus. Wenn du beide
+          Werte findest, rechne beide durch; die Differenz ist oft größer als der
+          Unterschied zwischen zwei Anbietern.
+        </p>
+
+        <h3>Umsatz bezogen auf</h3>
+        <p>
+          Das folgenreichste Feld im ganzen Formular – deshalb steht es unten
+          nochmal ausführlich. In den Bedingungen erkennst du es an der
+          Formulierung: „35× the bonus amount“ heißt Bonus allein, „35× the deposit
+          and bonus amount“ oder „(D+B)“ heißt beides zusammen. Findest du keine
+          Angabe, wähle im Zweifel „Einzahlung plus Bonus“ – das ist die für dich
+          teurere Auslegung, und eine unklare Bedingung wird selten zu deinen
+          Gunsten aufgelöst.
+        </p>
+
+        <h3>Frist</h3>
+        <p>
+          Die Gültigkeitsdauer der Umsatzbedingung, nicht die Gültigkeit des
+          Angebots. Beides steht oft nebeneinander und wird verwechselt. Rechne
+          außerdem damit, dass die Frist mit der <em>Gutschrift</em> beginnt, nicht
+          mit deiner ersten Spielrunde – bei Freispielpaketen, die über mehrere
+          Tage verteilt gutgeschrieben werden, kann das Paket vom letzten Tag
+          entsprechend weniger Zeit haben. Ist keine Frist dokumentiert, trage 0
+          ein; der Rechner verzichtet dann auf die Tagesrechnung und weist die
+          Lücke aus.
+        </p>
+
+        <h3>Höchstauszahlung</h3>
+        <p>
+          Drei Varianten kommen vor: kein Deckel, ein fester Betrag – etwa 50 € bei
+          einem Angebot ohne Einzahlung – oder ein Vielfaches des Bonus, häufig das
+          Fünffache. Diese Angabe verändert das Ergebnis stärker als jede andere,
+          weil sie den Erwartungswert nach oben abschneidet. Steht sie nicht in den
+          Bedingungen, wähle „keine oder unbekannt“ und behandle das Ergebnis als
+          Bestfall, nicht als Prognose.
+        </p>
+
+        <h3>Auszahlungsquote</h3>
+        <p>
+          Die Auszahlungsquote (RTP) des Automaten, an dem du umsetzen willst.
+          96 % ist ein brauchbarer Standardwert; die Spanne im Markt reicht etwa
+          von 94 % bis 97 %, einzelne Automaten liegen darunter. Der Wert steht in
+          der Spielinfo, nicht in den Bonusbedingungen – der Betreiber legt ihn
+          nicht fest, der Spielehersteller tut es. Der Unterschied zwischen 94 %
+          und 97 % verdoppelt den erwarteten Verlust: Der Hausvorteil geht von
+          6 % auf 3 %, und er ist der Faktor, mit dem der gesamte Umsatz
+          multipliziert wird.
+        </p>
+
+        <h2 id="bezugsgroesse">Warum ein „40×“ zwei völlig verschiedene Dinge bedeuten kann</h2>
+        <p>
+          Wenn du aus diesem Rechner nur eine Sache mitnimmst, dann diese: Die
+          Umsatzbedingung allein sagt fast nichts, solange du nicht weißt, worauf
+          sie sich bezieht. Dieselbe Zahl kann die doppelte Aufgabe bedeuten.
+        </p>
+        <div class="tabellen-huelle">
+          <table class="vergleich vergleich--text">
+            <caption class="nur-screenreader">Vergleich der Bezugsgröße bei identischem Umsatzfaktor</caption>
+            <thead>
+              <tr><th scope="col">100 € Einzahlung, 100 % Bonus, 40×</th><th scope="col">Bezug: Bonus</th><th scope="col">Bezug: Einzahlung + Bonus</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Bonusbetrag</th><td class="zahl">100 €</td><td class="zahl">100 €</td></tr>
+              <tr><th scope="row">Bezugsgröße</th><td class="zahl">100 €</td><td class="zahl">200 €</td></tr>
+              <tr><th scope="row">Nötiger Umsatz</th><td class="zahl">4.000 €</td><td class="zahl">8.000 €</td></tr>
+              <tr><th scope="row">Erwarteter Verlust bei 96 %</th><td class="zahl">160 €</td><td class="zahl">320 €</td></tr>
+              <tr><th scope="row">Verhältnis zum Bonus</th><td class="zahl">1,6</td><td class="zahl">3,2</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          Zwei Angebote, die beide „40-fache Umsatzbedingung“ bewerben, können sich
+          also um den Faktor zwei unterscheiden. Umgekehrt gilt: Ein Angebot mit
+          <strong>50× auf den Bonus</strong> ist besser als eines mit
+          <strong>30× auf Einzahlung plus Bonus</strong> – 50 gegen faktisch 60.
+          Wer nur die vordere Zahl vergleicht, entscheidet sich systematisch falsch.
+          Die vollständige Erklärung mit weiteren Varianten steht unter
+          <a href="/ratgeber/umsatzbedingung/">Die Umsatzbedingung verstehen</a>.
+        </p>
+
+        <h2 id="spielbeitrag">Spielbeitrag: den Umsatzfaktor selbst korrigieren</h2>
+        <p>
+          Der Rechner kennt den Spielbeitrag nicht, weil er pro Spielkategorie
+          unterschiedlich ist und in den Bedingungen selten vollständig steht. Du
+          kannst ihn aber selbst einrechnen, und zwar mit einer einzigen Division:
+          <strong>tatsächlicher Faktor = Umsatzfaktor ÷ Spielbeitrag</strong>.
+          Trage das Ergebnis als Umsatzfaktor ein.
+        </p>
+        <div class="tabellen-huelle">
+          <table class="vergleich vergleich--text">
+            <caption class="nur-screenreader">Wirksamer Umsatzfaktor bei unterschiedlichem Spielbeitrag, Ausgangswert 45-fach</caption>
+            <thead>
+              <tr><th scope="col">Spielbeitrag</th><th scope="col">Typische Kategorie</th><th scope="col">Aus 45× wird faktisch</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">100 %</th><td>Spielautomaten, Standardfall</td><td class="zahl">45×</td></tr>
+              <tr><th scope="row">50 %</th><td>manche Automaten mit Jackpot oder hoher Volatilität</td><td class="zahl">90×</td></tr>
+              <tr><th scope="row">20 %</th><td>Video Poker, einzelne Tischspiele</td><td class="zahl">225×</td></tr>
+              <tr><th scope="row">10 %</th><td>Roulette, Blackjack, Live-Tische</td><td class="zahl">450×</td></tr>
+              <tr><th scope="row">5 %</th><td>Baccarat, einzelne Live-Formate</td><td class="zahl">900×</td></tr>
+              <tr><th scope="row">0 %</th><td>ausgeschlossene Spiele</td><td>Bedingung nicht erfüllbar</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="hinweis hinweis--achtung">
+          <p class="hinweis__titel">Die Kombination, die den größten Schaden macht</p>
+          <p>
+            Ein Bonus mit 10 % Spielbeitrag an Tischspielen und einer Frist von
+            drei Tagen ist nicht „schwer“, sondern in der verfügbaren Zeit
+            rechnerisch nicht zu erfüllen. Genau diese Kombination steht
+            überraschend oft in Bedingungen, weil beide Werte getrennt harmlos
+            aussehen. Wer an Roulette umsetzen will, sollte deshalb zuerst die
+            Frist prüfen, nicht die Prozentzahl im Werbebanner.
+          </p>
+        </div>
+
+        <h2 id="fristrunden">Die Frist in Spielrunden umrechnen</h2>
+        <p>
+          Ein Umsatzbetrag ist abstrakt. Wie viel Arbeit dahintersteckt, merkst du
+          erst, wenn du ihn durch den Höchsteinsatz teilst – denn während der
+          Umsatzphase ist der Einsatz pro Runde gedeckelt, typischerweise auf 5 €.
+          Beispiel: 200 € Bonus, 45-fach, also 9.000 € Umsatz. Bei 5 € pro Runde
+          sind das <strong>1.800 Spielrunden</strong>, unabhängig von der Frist.
+        </p>
+        <div class="tabellen-huelle">
+          <table class="vergleich vergleich--text">
+            <caption class="nur-screenreader">Tagespensum bei 9.000 Euro Umsatz und unterschiedlichen Fristen</caption>
+            <thead>
+              <tr><th scope="col">Frist</th><th scope="col">Umsatz pro Tag</th><th scope="col">Runden pro Tag bei 5 € Einsatz</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">3 Tage</th><td class="zahl">3.000 €</td><td class="zahl">600</td></tr>
+              <tr><th scope="row">5 Tage</th><td class="zahl">1.800 €</td><td class="zahl">360</td></tr>
+              <tr><th scope="row">7 Tage</th><td class="zahl">1.286 €</td><td class="zahl">257</td></tr>
+              <tr><th scope="row">14 Tage</th><td class="zahl">643 €</td><td class="zahl">129</td></tr>
+              <tr><th scope="row">30 Tage</th><td class="zahl">300 €</td><td class="zahl">60</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          Bei einer Frist von drei Tagen bedeutet das rund 600 Spielrunden täglich.
+          Wer das ernsthaft vorhat, spielt nicht mehr zur Unterhaltung, sondern
+          arbeitet eine Bedingung ab – und tut das unter Zeitdruck, was die
+          häufigste Vorstufe zu Einsätzen ist, die man vorher nicht geplant hatte.
+          Deshalb bewerten wir kurze Fristen streng: Sie verschieben das Verhalten,
+          nicht nur die Rechnung. Wenn du merkst, dass genau das passiert, brich ab –
+          <a href="/verantwortungsvolles-spielen/">hier stehen Rufnummern und
+          Sperrmöglichkeiten</a>.
+        </p>
+
+        <h2 id="vergleich">Die vier Angebote im Test durchgerechnet</h2>
+        <p>
+          Jeweils bei 100 € Einzahlung und 96 % Auszahlungsquote, gerechnet auf die
+          erste Einzahlungsstufe. So sieht der Vergleich aus, wenn man nicht die
+          Werbezahl, sondern das Ergebnis nebeneinanderstellt.
+        </p>
+        <div class="tabellen-huelle">
+          <table class="vergleich vergleich--text">
+            <caption class="nur-screenreader">Durchgerechneter Vergleich der vier geprüften Willkommensangebote bei 100 Euro Einzahlung</caption>
+            <thead>
+              <tr><th scope="col">Angebot</th><th scope="col">Bonus</th><th scope="col">Umsatz</th><th scope="col">Erwarteter Verlust</th><th scope="col">Verhältnis</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row"><a href="/casinos/oshi-casino/">Oshi</a>, 100 % bis 1.000 €, 40×</th><td class="zahl">100 €</td><td class="zahl">4.000 €</td><td class="zahl">160 €</td><td class="zahl">1,6</td></tr>
+              <tr><th scope="row"><a href="/casinos/spirit-casino/">Spirit</a>, 100 % bis 2.000 €, 40×</th><td class="zahl">100 €</td><td class="zahl">4.000 €</td><td class="zahl">160 €</td><td class="zahl">1,6</td></tr>
+              <tr><th scope="row"><a href="/casinos/crocoslots/">Crocoslots</a> CS200, 200 % bis 200 €, 45×</th><td class="zahl">200 €</td><td class="zahl">9.000 €</td><td class="zahl">360 €</td><td class="zahl">1,8</td></tr>
+              <tr><th scope="row"><a href="/casinos/bitkingz-casino/">Bitkingz</a> BK200, 200 % bis 200 €, 45×</th><td class="zahl">200 €</td><td class="zahl">9.000 €</td><td class="zahl">360 €</td><td class="zahl">1,8</td></tr>
+              <tr><th scope="row">Spirit Live-Reload, 50 % bis 1.000 €, 5×</th><td class="zahl">50 €</td><td class="zahl">250 €</td><td class="zahl">10 €</td><td class="zahl">0,2</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          Die letzte Zeile ist die eigentliche Erkenntnis dieser Seite. Der
+          kleinste Bonus im Vergleich – 50 € statt 200 € – ist der einzige mit einem
+          Verhältnis unter 1. Er wird nirgends beworben, weil sich „50 % bis
+          1.000 €“ schlechter verkauft als „200 % bis 200 €“, obwohl er das
+          rechnerisch deutlich bessere Angebot ist. Wer nach solchen Angeboten
+          sucht, findet sie unter
+          <a href="/bonus-ohne-umsatzbedingung/">Bonus ohne Umsatzbedingung</a> –
+          fast immer bei Bestandskundenaktionen, fast nie im Willkommenspaket.
+        </p>
+        <div class="hinweis">
+          <p class="hinweis__titel">Warum Willkommenspakete systematisch schlechter rechnen</p>
+          <p>
+            Ein Willkommensbonus muss eine Anmeldung auslösen, und dafür braucht er
+            eine große Zahl in der Überschrift. Ein Reload für Bestandskunden muss
+            niemanden überzeugen, der noch nicht da ist – er darf deshalb klein und
+            fair sein. Das ist kein Wohlwollen, sondern Marketinglogik: Die
+            Umsatzbedingung ist der Preis, den die große Zahl kostet.
+          </p>
+        </div>
+
+        <h2 id="einzahlungshoehe">Wie viel einzahlen? Dieselbe Aktion, fünf Beträge</h2>
+        <p>
+          Eine Frage, die der Rechner beantwortet und die kaum jemand stellt: Bei
+          welcher Einzahlung ist ein prozentualer Bonus am effizientesten? Hier
+          dasselbe Angebot – 200 % bis 200 €, 45-fach – bei fünf verschiedenen
+          Einzahlungen.
+        </p>
+        <div class="tabellen-huelle">
+          <table class="vergleich vergleich--text">
+            <caption class="nur-screenreader">Wirkung der Einzahlungshöhe bei gedeckeltem Prozentbonus</caption>
+            <thead>
+              <tr><th scope="col">Einzahlung</th><th scope="col">Bonus</th><th scope="col">Bonus je € Einzahlung</th><th scope="col">Nötiger Umsatz</th><th scope="col">Erwarteter Verlust</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">25 €</th><td class="zahl">50 €</td><td class="zahl">2,00 €</td><td class="zahl">2.250 €</td><td class="zahl">90 €</td></tr>
+              <tr><th scope="row">50 €</th><td class="zahl">100 €</td><td class="zahl">2,00 €</td><td class="zahl">4.500 €</td><td class="zahl">180 €</td></tr>
+              <tr><th scope="row">100 €</th><td class="zahl">200 €</td><td class="zahl">2,00 €</td><td class="zahl">9.000 €</td><td class="zahl">360 €</td></tr>
+              <tr><th scope="row">200 €</th><td class="zahl">200 €</td><td class="zahl">1,00 €</td><td class="zahl">9.000 €</td><td class="zahl">360 €</td></tr>
+              <tr><th scope="row">500 €</th><td class="zahl">200 €</td><td class="zahl">0,40 €</td><td class="zahl">9.000 €</td><td class="zahl">360 €</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          Zwei Beobachtungen. <strong>Erstens</strong> bleibt das Verhältnis von
+          erwartetem Verlust zu Bonus in allen fünf Zeilen bei 1,8 – die Höhe der
+          Einzahlung verbessert die Bonusmathematik nicht, nicht um ein Prozent.
+          <strong>Zweitens</strong> bricht die Effizienz genau an der Stelle ein, an
+          der der Deckel greift: Ab 100 € Einzahlung wächst der Bonus nicht mehr,
+          dein eingesetztes Geld aber schon. Wer 500 € einzahlt, um „den Bonus
+          voll auszuschöpfen“, hat einen Bonus von 200 € und ein eigenes Risiko von
+          500 € – die Rechnung, die im Werbebanner mit „bis 200 €“ genau umgekehrt
+          erscheint.
+        </p>
+        <p>
+          Die praktische Regel daraus: <strong>Zahl höchstens den Betrag ein, bei
+          dem der Deckel erreicht wird</strong> – bei 200 % und 200 € Deckel also
+          100 €. Jeder Euro darüber ist Einsatz ohne Gegenleistung. Und wenn du
+          diesen Betrag nicht einzahlen willst, ist eine kleinere Einzahlung nicht
+          schlechter: Der Bonus je Euro bleibt derselbe, nur die absolute Höhe
+          sinkt – und mit ihr die Umsatzaufgabe.
+        </p>
+
+        <h2 id="fehler">Sechs Rechenfehler, die fast alle machen</h2>
+        <p>
+          <strong>1. Die Prozentzahl für den Wert des Angebots halten.</strong>
+          200 % klingt doppelt so gut wie 100 %. Entscheidend ist aber der Bonus in
+          Euro nach Deckel und die Umsatzbedingung darauf. Im Vergleich oben ist
+          das 200-%-Angebot das schlechtere.
+        </p>
+        <p>
+          <strong>2. Den Deckel überlesen.</strong> „200 % bis 200 €“ heißt: ab
+          100 € Einzahlung passiert nichts mehr. Das Wort „bis“ trägt die gesamte
+          Einschränkung und steht meist in kleinerer Schrift als die Prozentzahl.
+        </p>
+        <p>
+          <strong>3. Die Bezugsgröße nicht prüfen.</strong> Der häufigste Fehler
+          mit der größten Wirkung – er verdoppelt die Aufgabe, ohne dass sich die
+          beworbene Zahl ändert.
+        </p>
+        <p>
+          <strong>4. Den Spielbeitrag ignorieren.</strong> Wer an Roulette umsetzt,
+          das zu 10 % zählt, hat aus 45× faktisch 450× gemacht. Kein Rechner der
+          Welt korrigiert das nachträglich.
+        </p>
+        <p>
+          <strong>5. Die Höchstauszahlung erst nach dem Umsetzen lesen.</strong>
+          Sie greift ganz am Ende und schneidet den Gewinn ab. Bei einem Angebot
+          ohne Einzahlung mit 50 € Deckel ist alles, was du darüber gewinnst,
+          rechnerisch nicht existent – auch dann, wenn das Guthaben im Konto
+          kurzzeitig höher stand. Was danach kommt, steht unter
+          <a href="/ratgeber/auszahlung-und-verifizierung/">Auszahlung und
+          Verifizierung</a>.
+        </p>
+        <p>
+          <strong>6. Freispiele ohne Einsatzwert bewerten.</strong> „100
+          Freispiele“ ist keine Wertangabe. Erst der Einsatzwert pro Spiel macht
+          daraus eine Zahl: 100 × 0,10 € sind 10 €, 100 × 0,50 € sind 50 €. Wenn
+          dieser Wert in den Bedingungen fehlt – und er fehlt oft –, ist der Wert
+          des Angebots unbekannt, nicht hoch.
+        </p>
+
+        <h2 id="haeufig">Häufige Fragen zum Rechner</h2>
+        <div class="faq">
+          <details>
+            <summary>Werden meine Eingaben irgendwohin übertragen?</summary>
+            <p>
+              Nein. Der Rechner läuft vollständig in deinem Browser, es gibt keinen
+              Serveraufruf, keine Speicherung und kein Analysewerkzeug auf dieser
+              Seite. Wenn du die Seite verlässt, sind die Zahlen weg. Details unter
+              <a href="/datenschutz/">Datenschutz</a> und
+              <a href="/cookies/">Cookies</a>.
+            </p>
+          </details>
+          <details>
+            <summary>Warum steht bei den meisten Angeboten ein Verhältnis über 1?</summary>
+            <p>
+              Weil die Kippstelle bei 25-fachem Umsatz liegt und im Markt für
+              Willkommenspakete kaum Angebote darunter existieren. Ein Verhältnis
+              über 1 heißt nicht, dass man nichts gewinnen kann – es heißt, dass
+              der Durchschnitt aus sehr vielen Versuchen negativ ist. Einzelne
+              Bonusrunden gehen deutlich besser aus, andere schlechter.
+            </p>
+          </details>
+          <details>
+            <summary>Kann ich den Rechner auch für Freispiele ohne Einzahlung nutzen?</summary>
+            <p>
+              Ja. Setze die Einzahlung auf 0 und trage als Bonusbetrag den
+              geschätzten Gesamtwert der Freispiele ein – bei 100 Freispielen zu
+              0,10 € sind das 10 €. Wichtig ist dann das Feld Höchstauszahlung: Bei
+              Angeboten ohne Einzahlung liegt sie oft bei 50 €, und dieser Deckel
+              ist bei solchen Angeboten der bestimmende Wert, nicht die
+              Umsatzbedingung. Der Voreinstellungsknopf „Angebot ohne Einzahlung“
+              lädt genau diese Konstellation.
+            </p>
+          </details>
+          <details>
+            <summary>Welche Auszahlungsquote soll ich eintragen, wenn ich sie nicht kenne?</summary>
+            <p>
+              96 % ist der brauchbare Standard. Rechne zusätzlich mit 94 %, um zu
+              sehen, wie empfindlich das Ergebnis auf diesen Wert reagiert – die
+              Differenz ist größer, als die zwei Prozentpunkte vermuten lassen,
+              weil sich der Hausvorteil dabei um die Hälfte erhöht.
+            </p>
+          </details>
+          <details>
+            <summary>Berücksichtigt der Rechner den Höchsteinsatz?</summary>
+            <p>
+              Nicht in der Verlustrechnung, denn der erwartete Verlust hängt vom
+              Gesamtumsatz ab und nicht von der Einsatzhöhe pro Runde. Für die
+              Frage, ob eine Bedingung in der Frist überhaupt zu schaffen ist,
+              ist der Höchsteinsatz aber entscheidend – dafür ist die
+              Umrechnungstabelle im Abschnitt
+              <a href="#fristrunden">Die Frist in Spielrunden umrechnen</a> gedacht.
+            </p>
+          </details>
+          <details>
+            <summary>Lohnt es sich, mehrere Einzahlungsstufen eines Pakets mitzunehmen?</summary>
+            <p>
+              Rechnerisch nur dann, wenn die Umsatzbedingung pro Stufe gleich bleibt
+              und du die Frist jeder Stufe einzeln einhalten kannst. Bei
+              Vier-Stufen-Paketen mit fünf Tagen Frist pro Stufe läuft die Uhr für
+              Stufe 1 weiter, während du Stufe 2 einzahlst – der Zeitdruck addiert
+              sich. Trage die Stufen deshalb einzeln in den Rechner ein und addiere
+              die Ergebnisse, statt das Paket als einen großen Bonus zu behandeln.
+            </p>
+          </details>
+          <details>
+            <summary>Was bedeutet ein Verhältnis von genau 1?</summary>
+            <p>
+              Dass der erwartete Verlust während der Umsatzphase genau so hoch ist
+              wie der Bonus. Im Durchschnitt endest du dort, wo du ohne Bonus
+              gestanden hättest – der Bonus hat dich also nichts gekostet, aber auch
+              nichts eingebracht. Diese Kippstelle liegt bei 96 % Auszahlungsquote
+              bei 25-fachem Umsatz. Alles darunter arbeitet für dich, alles darüber
+              gegen dich.
+            </p>
+          </details>
+          <details>
+            <summary>Warum ist ein Bonus mit niedrigem Prozentsatz manchmal besser?</summary>
+            <p>
+              Weil der Prozentsatz nur die Höhe des Bonus bestimmt, die
+              Umsatzbedingung aber die Kosten. Ein Bonus von 50 € mit 5-facher
+              Bedingung kostet im Erwartungswert 10 € und lässt 40 € übrig. Ein
+              Bonus von 200 € mit 45-facher Bedingung kostet 360 € und lässt im
+              Mittel nichts übrig. Die Prozentzahl im Werbebanner ist die am
+              wenigsten aussagekräftige Zahl des gesamten Angebots.
+            </p>
+          </details>
+        </div>
+
+        <h2 id="grenzen">Was der Rechner nicht kann</h2>
+        <p>
+          <strong>Er sagt keine Ergebnisse voraus.</strong> Der erwartete Verlust
+          ist ein Durchschnitt über sehr viele Runden. Eine einzelne Bonusrunde
+          kann deutlich besser oder schlechter ausgehen – genau darauf beruht der
+          Reiz und das Risiko.
+        </p>
+        <p>
+          <strong>Er kennt den Spielbeitrag nicht.</strong> Wenn du an
+          Tischspielen umsetzt, die nur zu 10 % zählen, brauchst du das Zehnfache
+          an Einsätzen. Rechne dann mit dem entsprechend höheren Umsatzfaktor.
+        </p>
+        <p>
+          <strong>Er berücksichtigt keine Regelverstöße.</strong> Ein
+          überschrittener Höchsteinsatz oder ein ausgeschlossener Automat kann den
+          gesamten Gewinn kosten – unabhängig davon, was hier steht. Die
+          häufigsten Fallen stehen unter
+          <a href="/ratgeber/was-sind-freispiele/#stolperfallen">Was sind Freispiele</a>.
+        </p>
+        <div class="hinweis hinweis--achtung">
+          <p class="hinweis__titel">Wofür der Rechner gedacht ist</p>
+          <p>
+            Um zwei Angebote zu vergleichen und um ein Gefühl dafür zu bekommen,
+            wann eine große Werbezahl klein wird. Er ist kein Werkzeug, um
+            Glücksspiel planbar zu machen – das ist es nicht und wird es nicht.
+            Wenn du merkst, dass du Verluste zurückholen willst, hilft kein
+            Rechner: <a href="/verantwortungsvolles-spielen/">Hier stehen
+            Rufnummern</a>.
+          </p>
+        </div>
+
+        <h2 id="beispiele">Drei Rechnungen zum Nachvollziehen</h2>
+        <p>
+          <strong>Klein und exklusiv.</strong> 50 € Einzahlung, 200 % Bonus bis
+          200 €, 45-facher Umsatz. Bonus 100 €, nötiger Umsatz 4.500 €,
+          erwarteter Verlust 180 €. Verhältnis 1,8 – im Mittel bleibt nichts.
+        </p>
+        <p>
+          <strong>Der Live-Bonus bei Spirit.</strong> 200 € Einzahlung, 50 % bis
+          1.000 €, aber nur 5-facher Umsatz. Bonus 100 €, nötiger Umsatz 500 €,
+          erwarteter Verlust 20 €. Verhältnis 0,2 – hier bleiben im Mittel 80 €.
+          Derselbe Bonusbetrag, ein Neuntel der Kosten.
+        </p>
+        <p>
+          <strong>Das große Paket.</strong> 2.000 € Einzahlung, 100 % bis 2.000 €,
+          40-facher Umsatz, Auszahlung auf das Fünffache des Bonus gedeckelt.
+          Bonus 2.000 €, nötiger Umsatz 80.000 €, erwarteter Verlust 3.200 €.
+          Verhältnis 1,6 – und selbst im Glücksfall sind höchstens 10.000 €
+          auszahlbar, bei einem Wochenlimit von 3.000 €.
+        </p>
+
+        <div class="aufmacher__knoepfe">
+          <a class="knopf knopf--gold" href="/casinos/">Die geprüften Angebote</a>
+          <a class="knopf knopf--rand" href="/ratgeber/was-sind-freispiele/">Grundlagen nachlesen</a>
+        </div>
+      </div>
+
+      <aside class="randspalte">
+        <h2>Auf dieser Seite</h2>
+        <ul>
+          <li><a href="#formel">Die Formel</a></li>
+          <li><a href="#anleitung">Feld für Feld ausfüllen</a></li>
+          <li><a href="#bezugsgroesse">Worauf sich 40× bezieht</a></li>
+          <li><a href="#spielbeitrag">Spielbeitrag einrechnen</a></li>
+          <li><a href="#fristrunden">Frist in Runden</a></li>
+          <li><a href="#vergleich">Die vier Angebote</a></li>
+          <li><a href="#einzahlungshoehe">Wie viel einzahlen?</a></li>
+          <li><a href="#fehler">Sechs Rechenfehler</a></li>
+          <li><a href="#haeufig">Häufige Fragen</a></li>
+          <li><a href="#grenzen">Was er nicht kann</a></li>
+          <li><a href="#beispiele">Drei Rechnungen</a></li>
+        </ul>
+        <h2 style="margin-top:1.25rem">Merksatz</h2>
+        <ul>
+          <li>Hausvorteil × Umsatzfaktor</li>
+          <li>über 1 = schlecht</li>
+          <li>Kippstelle bei 25×</li>
+          <li>alle Pakete im Test: 40–45×</li>
+        </ul>
+        <h2 style="margin-top:1.25rem">Datenschutz</h2>
+        <ul>
+          <li>Rechnet im Browser</li>
+          <li>Keine Übertragung</li>
+          <li>Keine Speicherung</li>
+          <li><a href="/datenschutz/">Details</a></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===================== FUSS ===================== -->
+<footer class="fuss">
+  <div class="huelle">
+    <div class="fuss-raster">
+      <div>
+        <h2>Frei Spiele</h2>
+        <p>
+          Unabhängiger Vergleich von Freispiel-Angeboten für deutschsprachige
+          Spielerinnen und Spieler in Deutschland, Österreich und der Schweiz.
+          Wir prüfen Bonusbedingungen, nicht Werbeversprechen.
+        </p>
+        <div class="hilfe-kasten">
+          <p class="hinweis__titel" style="color:#fff">Hilfe bei Spielsucht</p>
+          <p class="telefon">0800 137 27 00</p>
+          <p style="font-size:.8125rem">
+            Deutschland, BZgA – kostenlos und anonym.<br>
+            Österreich: 0800 20 52 42 · Schweiz: 0800 040 080
+          </p>
+        </div>
+      </div>
+
+      <div>
+        <h2>Freispiele</h2>
+        <ul>
+          <li><a href="/freispiele-ohne-einzahlung/">Ohne Einzahlung</a></li>
+          <li><a href="/freispiele-mit-einzahlung/">Mit Einzahlung</a></li>
+            <li><a href="/casinos/">Casino-Testberichte</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2>Wissen</h2>
+        <ul>
+          <li><a href="/ratgeber/">Ratgeber</a></li>
+          <li><a href="/ratgeber/was-sind-freispiele/">Was sind Freispiele?</a></li>
+          <li><a href="/verantwortungsvolles-spielen/">Verantwortungsvolles Spielen</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2>Rechtliches</h2>
+        <ul>
+          <li><a href="/impressum/">Impressum</a></li>
+          <li><a href="/datenschutz/">Datenschutzerklärung</a></li>
+          <li><a href="/ueber-uns/">Über uns</a></li>
+          <li><a href="/kontakt/">Kontakt</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="fuss-schluss">
+      <span>© <span data-jahr>2026</span> freispiele.online</span>
+      <span>18+ · Glücksspiel kann süchtig machen · Spiele mit Verstand</span>
+    </div>
+  </div>
+</footer>
+
+<script src="/assets/js/app.js" defer></script>
+<script src="/assets/js/rechner.js" defer></script>
+</body>
+</html>

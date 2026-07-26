@@ -1,0 +1,274 @@
+/* ==========================================================================
+   Frei Spiele – Kopf, Navigation, Fuß
+   ========================================================================== */
+
+/* --- Pflichtband: steht immer zuoberst, gehört zur Identität ------------- */
+.pflichtband {
+  background: var(--tinte);
+  color: #fff;
+  font-family: var(--schrift-daten);
+  font-size: var(--tg-xs);
+  letter-spacing: 0.04em;
+  padding-block: var(--r2);
+}
+.pflichtband .huelle {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--r2) var(--r4);
+  justify-content: center;
+  text-align: center;
+}
+.pflichtband strong {
+  background: var(--signal);
+  color: #fff;
+  padding: 1px 7px;
+  font-weight: 700;
+}
+.pflichtband a { color: var(--gold); }
+
+/* --- Kopf --------------------------------------------------------------- */
+.kopf {
+  background: var(--tiefblau);
+  color: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  border-bottom: 3px solid var(--gold);
+}
+.kopf .huelle {
+  display: flex;
+  align-items: center;
+  gap: var(--r5);
+  min-height: 68px;
+}
+
+.marke {
+  display: flex;
+  align-items: baseline;
+  gap: 0.4rem;
+  font-family: var(--schrift-display);
+  font-weight: 800;
+  font-size: 1.35rem;
+  letter-spacing: -0.03em;
+  text-transform: uppercase;
+  color: #fff;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+.marke span { color: var(--gold); }
+.marke small {
+  font-family: var(--schrift-daten);
+  font-size: 0.5rem;
+  letter-spacing: 0.2em;
+  color: rgba(255,255,255,.55);
+  text-transform: uppercase;
+  font-weight: 400;
+}
+
+.hauptnavigation { margin-left: auto; }
+.hauptnavigation ul {
+  display: flex;
+  align-items: center;
+  gap: var(--r5);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.hauptnavigation a {
+  color: rgba(255,255,255,.86);
+  text-decoration: none;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  padding-block: var(--r2);
+  border-bottom: 2px solid transparent;
+  white-space: nowrap;
+}
+.hauptnavigation a:hover,
+.hauptnavigation a[aria-current="page"] {
+  color: #fff;
+  border-bottom-color: var(--gold);
+}
+
+/* --- Zweistufige Navigation ---------------------------------------------
+   Ohne JavaScript: am Desktop oeffnet :hover und :focus-within, auf schmalen
+   Bildschirmen stehen die Untermenues dauerhaft offen.
+------------------------------------------------------------------------ */
+.hauptnavigation li { position: relative; }
+.hauptnavigation .nav-gruppe > a::after {
+  content: "";
+  display: inline-block;
+  width: 0.42em; height: 0.42em;
+  margin-left: 0.45em;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: translateY(-0.15em) rotate(45deg);
+  opacity: .65;
+}
+.hauptnavigation .nav-unter {
+  display: none;
+  align-items: stretch;
+  text-align: left;
+  position: absolute;
+  top: calc(100% + 0.55rem);
+  left: -0.9rem;
+  min-width: 16rem;
+  flex-direction: column;
+  gap: 0 !important;
+  background: var(--karte);
+  border: 1px solid var(--linie);
+  border-top: 3px solid var(--gold);
+  border-radius: var(--kante);
+  box-shadow: 0 14px 34px rgba(8,18,32,.22);
+  padding: 0.4rem;
+  z-index: 60;
+}
+.hauptnavigation .nav-gruppe:hover > .nav-unter,
+.hauptnavigation .nav-gruppe:focus-within > .nav-unter { display: flex; }
+/* Unsichtbare Bruecke, damit der Zeiger die Luecke ueberqueren kann */
+.hauptnavigation .nav-gruppe::after {
+  content: ""; position: absolute; left: 0; right: 0; top: 100%; height: 0.6rem;
+}
+.hauptnavigation .nav-unter a {
+  display: block;
+  color: var(--tinte);
+  padding: 0.5rem 0.7rem;
+  border-bottom: 0;
+  border-radius: 4px;
+  white-space: normal;
+  line-height: 1.3;
+}
+.hauptnavigation .nav-unter a small {
+  display: block;
+  font-family: var(--schrift-daten);
+  font-size: 0.6875rem;
+  letter-spacing: .04em;
+  color: var(--tinte-leise);
+  margin-top: .1rem;
+}
+.hauptnavigation .nav-unter a:hover,
+.hauptnavigation .nav-unter a:focus-visible,
+.hauptnavigation .nav-unter a[aria-current="page"] {
+  background: var(--tiefblau-flach);
+  color: var(--tiefblau);
+  border-bottom: 0;
+}
+.hauptnavigation .nav-unter a[aria-current="page"] { font-weight: 600; }
+
+.menue-schalter {
+  display: none;
+  margin-left: auto;
+  background: none;
+  border: 1px solid rgba(255,255,255,.35);
+  color: #fff;
+  font-family: var(--schrift-daten);
+  font-size: var(--tg-xs);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 0.5rem 0.75rem;
+  cursor: pointer;
+}
+
+@media (max-width: 900px) {
+  .menue-schalter { display: block; }
+  .hauptnavigation {
+    display: none;
+    position: absolute;
+    inset: 68px 0 auto;
+    background: var(--tiefblau);
+    border-bottom: 3px solid var(--gold);
+    padding: var(--r4) var(--r5) var(--r5);
+    margin: 0;
+  }
+  .hauptnavigation[data-offen="true"] { display: block; }
+  .hauptnavigation ul { flex-direction: column; align-items: stretch; gap: 0; }
+  .hauptnavigation li + li { border-top: 1px solid rgba(255,255,255,.12); }
+  .hauptnavigation a { display: block; padding: var(--r3) 0; border-bottom: 0; }
+  /* Untermenues auf schmalen Bildschirmen dauerhaft offen und eingerueckt */
+  .hauptnavigation .nav-unter {
+    display: flex !important;
+    position: static;
+    min-width: 0;
+    background: transparent;
+    border: 0;
+    border-left: 2px solid rgba(255,255,255,.18);
+    border-radius: 0;
+    box-shadow: none;
+    margin: .2rem 0 .6rem .35rem;
+    padding: 0 0 0 .8rem;
+  }
+  .hauptnavigation .nav-unter a { color: rgba(255,255,255,.78); padding: .34rem 0; font-size: .875rem; }
+  .hauptnavigation .nav-unter a small { color: rgba(255,255,255,.5); }
+  .hauptnavigation .nav-unter a:hover, .hauptnavigation .nav-unter a:focus-visible, .hauptnavigation .nav-unter a[aria-current="page"] {
+    background: transparent; color: #fff;
+  }
+  .hauptnavigation .nav-gruppe > a::after { display: none; }
+  .hauptnavigation .nav-gruppe::after { display: none; }
+  .hauptnavigation ul { align-items: stretch; }
+
+}
+
+/* --- Brotkrumen --------------------------------------------------------- */
+.brotkrumen {
+  font-family: var(--schrift-daten);
+  font-size: var(--tg-xs);
+  color: var(--tinte-leise);
+  padding-block: var(--r4) 0;
+}
+.brotkrumen ol { list-style: none; display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0; padding: 0; }
+.brotkrumen li + li::before { content: "/"; margin-right: 0.4rem; color: var(--linie-stark); }
+
+/* --- Fuß ---------------------------------------------------------------- */
+.fuss {
+  background: var(--tiefblau);
+  color: rgba(255,255,255,.72);
+  padding-block: var(--r7) var(--r5);
+  font-size: 0.9375rem;
+}
+.fuss h2 {
+  color: #fff;
+  font-size: var(--tg-xs);
+  font-family: var(--schrift-daten);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  margin-bottom: var(--r3);
+}
+.fuss a { color: rgba(255,255,255,.8); text-decoration: none; }
+.fuss a:hover { color: var(--gold); text-decoration: underline; }
+.fuss ul { list-style: none; margin: 0; padding: 0; }
+.fuss li { margin-bottom: 0.45rem; }
+
+.fuss-raster {
+  display: grid;
+  gap: var(--r5);
+  grid-template-columns: 1.4fr repeat(3, 1fr);
+}
+@media (max-width: 820px) { .fuss-raster { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 520px) { .fuss-raster { grid-template-columns: 1fr; } }
+
+.hilfe-kasten {
+  border: 1px solid rgba(255,255,255,.2);
+  border-left: 3px solid var(--signal);
+  padding: var(--r4);
+  margin-top: var(--r5);
+}
+.hilfe-kasten p { margin-bottom: 0.35rem; }
+.hilfe-kasten .telefon {
+  font-family: var(--schrift-daten);
+  font-size: var(--tg-md);
+  color: #fff;
+  font-weight: 600;
+}
+
+.fuss-schluss {
+  border-top: 1px solid rgba(255,255,255,.15);
+  margin-top: var(--r6);
+  padding-top: var(--r4);
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--r3) var(--r5);
+  justify-content: space-between;
+  font-size: var(--tg-xs);
+  font-family: var(--schrift-daten);
+  color: rgba(255,255,255,.5);
+}

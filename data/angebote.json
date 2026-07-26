@@ -1,0 +1,814 @@
+{
+  "_hinweis": "GEPRUEFTE ECHTDATEN. Enthält nur Angebote, die wir in den Bonus- und Auszahlungsbedingungen des Betreibers selbst nachgelesen haben. Die früheren Platzhalter-Casinos (Kurhaus, Nordstern, Hansa, Waldeck) wurden am 26.07.2026 entfernt. Ausrichtung: allgemein deutschsprachig (DE, AT, CH), kein Deutschland-Targeting. Jedes neue Angebot vor Veröffentlichung auf der Seite des Betreibers verifizieren und 'geprueft_am' setzen.",
+  "_felder": {
+    "typ": "ohne-einzahlung | mit-einzahlung | bestandskunden",
+    "umsatz": "Umsatzbedingung als Faktor, z. B. 35 = 35x Gewinne aus Freispielen",
+    "note": "Redaktionelle Bewertung 1,0–6,0 nach deutschem Schulnotensystem",
+    "gesperrte_laender": "ISO-Codes, in denen der Betreiber keine Konten annimmt",
+    "bonus_ausgeschlossene_laender": "ISO-Codes, deren Profilland vom Willkommenspaket ausgeschlossen ist",
+    "exklusiv": "Angebote, die nur über unseren Partnerlink laufen und auf der offenen Webseite des Betreibers nicht stehen",
+    "frist_tage": "Gültigkeit der Umsatzbedingung in Tagen, 'k. A.' wenn der Betreiber sie nicht dokumentiert",
+    "umsatz_widerspruch": "Gesetzt, wenn Angebotstext und allgemeine Bedingungen unterschiedliche Umsatzfaktoren nennen"
+  },
+  "angebote": [
+    {
+      "id": "oshi",
+      "betreiber": "Oshi Casino",
+      "logo": "/assets/img/logos/platzhalter.svg",
+      "webseite": "https://www.oshi.io/",
+      "testbericht": "/casinos/oshi-casino/",
+      "typ": [
+        "mit-einzahlung"
+      ],
+      "freispiele": 450,
+      "einzahlung": 20,
+      "umsatz": 40,
+      "max_gewinn": "k. A.",
+      "frist_tage": 5,
+      "slot": "Sugar Rush 1000, Gates of Olympus 1000, Big Bass Splash, CULT., Sanatorium Secrets (Pragmatic Play) oder Elvis Frog in Vegas, Aloha King Elvis, Elvis Frog TRUEWAYS (BGaming), je nach Standort",
+      "lizenz": "Tobique, Anjouan",
+      "deutsche_lizenz": false,
+      "note": 2.3,
+      "geprueft_am": "2026-07-26",
+      "partnerlink": "https://oshilinks.com/abba8506a",
+      "affiliate_programm": "Oshi Partners – https://oshipartners.com/",
+      "betreiber_gesellschaft": "Dama N.V., Reg.-Nr. 152125, Scharlooweg 39, Willemstad, Curaçao",
+      "gegruendet": 2015,
+      "anzahl_spiele": "14000+",
+      "sprachen": [
+        "DE",
+        "EN",
+        "FR",
+        "NO",
+        "IT",
+        "AR"
+      ],
+      "support": "24/7 per Live-Chat und E-Mail (support@oshi.io), Supportsprachen DE, EN, RU",
+      "min_einzahlung_text": "20 EUR/USD · 30 AUD/CAD/NZD · 200 NOK",
+      "auszahlungslimits": {
+        "tag": "4.000 €",
+        "woche": "8.000 €",
+        "monat": "30.000 €"
+      },
+      "auszahlungsdauer": {
+        "pruefzeit": "0–2 Std.",
+        "ewallet_krypto": "0–1 Std.",
+        "karte": "1–5 Tage",
+        "bank": "1–5 Tage"
+      },
+      "gesperrte_laender": [
+        "DE"
+      ],
+      "hinweis_geo": "Ausrichtung Österreich und Schweiz. Die Länderliste des Betreibers führt Deutschland als gesperrt, die Bonusregel nennt dagegen nur FI/SE/BY/RU/UA. Wir folgen der strengeren Angabe (DE gesperrt), bis Oshi Partners das schriftlich anders bestätigt.",
+      "willkommenspaket": [
+        {
+          "stufe": 1,
+          "bonus": "100 %",
+          "max_bonus_eur": 1000,
+          "freispiele": 150,
+          "pakete": "3 × 50",
+          "umsatz": 40,
+          "frist_tage": 5
+        },
+        {
+          "stufe": 2,
+          "bonus": "75 %",
+          "max_bonus_eur": 1000,
+          "freispiele": 100,
+          "pakete": "2 × 50",
+          "umsatz": 40,
+          "frist_tage": 5
+        },
+        {
+          "stufe": 3,
+          "bonus": "50 %",
+          "max_bonus_eur": 1000,
+          "freispiele": 100,
+          "pakete": "2 × 50",
+          "umsatz": 40,
+          "frist_tage": 5
+        },
+        {
+          "stufe": 4,
+          "bonus": "100 %",
+          "max_bonus_eur": 1000,
+          "freispiele": 100,
+          "pakete": "2 × 50",
+          "umsatz": 40,
+          "frist_tage": 5
+        }
+      ],
+      "agb": "Nur für Neukunden ab 18 Jahren. Mindesteinzahlung 20 €. Vier Einzahlungsboni: 100 % bis 1.000 € + 150 Freispiele, 75 % bis 1.000 € + 100 Freispiele, 50 % bis 1.000 € + 100 Freispiele, 100 % bis 1.000 € + 100 Freispiele. Jeder Bonus mit 40-facher Umsatzbedingung, gültig fünf Tage. Freispiele werden in Paketen von 50 Stück gutgeschrieben; das erste sofort nach der Einzahlung, die weiteren an den Folgetagen nach erneuter Anmeldung. Vom Willkommenspaket ausgeschlossen sind Konten mit Profilland Finnland, Schweden, Belarus, Russland oder Ukraine. Es gelten die vollständigen Bonusbedingungen des Betreibers.",
+      "offene_punkte": [
+        "Maximale Auszahlung aus Freispielgewinnen ist in den vorliegenden Bedingungen nicht dokumentiert – vor Veröffentlichung beim Partnermanager bestätigen lassen.",
+        "Einsatzwert pro Freispiel fehlt in den vorliegenden Unterlagen und bestimmt den realen Wert der 450 Freispiele.",
+        "Widerspruch in den Rohdaten: die Zeile 'Welcome package' nennt 200 FS, die Aufschlüsselung der vier Stufen ergibt 450 FS. Wir rechnen mit 450 – bitte gegenprüfen.",
+        "Die vom Betreiber gelieferte 'Restricted countries'-Liste nennt Deutschland, die Bonusregel dagegen nur FI/SE/BY/RU/UA. Wir folgen der Bonusregel. Vor dem Livegang schriftlich von Oshi Partners bestätigen lassen."
+      ],
+      "bonus_ausgeschlossene_laender": [
+        "FI",
+        "SE",
+        "BY",
+        "RU",
+        "UA"
+      ]
+    },
+    {
+      "id": "crocoslots",
+      "betreiber": "Crocoslots",
+      "logo": "/assets/img/logos/platzhalter.svg",
+      "webseite": "https://crocoslots.com/",
+      "testbericht": "/casinos/crocoslots/",
+      "typ": [
+        "ohne-einzahlung",
+        "mit-einzahlung",
+        "bestandskunden"
+      ],
+      "freispiele": 100,
+      "freispiele_exklusiv_einzahlung": 200,
+      "freispiele_paket_regulaer": 400,
+      "einzahlung": 0,
+      "umsatz": 45,
+      "umsatz_ohne_einzahlung": 45,
+      "max_gewinn": "50 €",
+      "max_gewinn_ohne_einzahlung_eur": 50,
+      "frist_tage": "k. A.",
+      "slot": "Big Atlantis Frenzy (ohne Einzahlung), John Hunter and the Mayan Gods (Pragmatic Play) oder Cultist (Popiplay), Ze Zeus 92 (Hacksaw Gaming), San Quentin 2DX2 (Nolimit City)",
+      "lizenz": "Curaçao Gaming Control Board, Nr. OGL/2023/176/0095",
+      "deutsche_lizenz": false,
+      "note": 2.6,
+      "geprueft_am": "2026-07-26",
+      "partnerlink": "https://crocoslotsmedia.com/atkvmogv0",
+      "affiliate_programm": "Wolfpack Partners – https://wolfpack.partners/ (affiliates@wolfpack.partners)",
+      "betreiber_gesellschaft": "Hollycorn N.V., Reg.-Nr. 144359, Scharlooweg 39, Willemstad, Curaçao",
+      "gegruendet": 2022,
+      "plattform": "SoftSwiss",
+      "anzahl_spiele": "rund 75 Studios",
+      "sprachen": [
+        "DE",
+        "EN",
+        "FR",
+        "NO",
+        "PT-BR",
+        "AR"
+      ],
+      "waehrungen": [
+        "EUR",
+        "USD",
+        "CAD",
+        "AUD",
+        "NZD",
+        "NOK",
+        "PLN",
+        "JPY",
+        "BRL",
+        "ZAR",
+        "RUB",
+        "INR",
+        "BTC",
+        "ETH",
+        "LTC",
+        "DOGE",
+        "XRP"
+      ],
+      "kein_chf": true,
+      "support": "Live-Chat und E-Mail (support@crocoslots.com), VIP über vip@crocoslots.com, keine Telefonnummer. Supportsprachen DE, EN, FR, NO, PT, AR, SV, DA, NL",
+      "min_einzahlung_text": "20 EUR · 30 AUD/CAD/NZD · 250 NOK",
+      "auszahlungslimits": {
+        "tag": "2.500 €",
+        "woche": "5.000 €",
+        "monat": "20.000 €"
+      },
+      "auszahlungsdauer": {
+        "pruefzeit": "Betreiberangabe: sofort",
+        "ewallet_krypto": "Betreiberangabe: sofort",
+        "karte": "Betreiberangabe: sofort",
+        "bank": "Betreiberangabe: sofort"
+      },
+      "zahlungswege_dach": [
+        "Visa",
+        "Mastercard",
+        "Maestro",
+        "Skrill",
+        "Neteller",
+        "Neosurf",
+        "Ecopayz",
+        "Banküberweisung",
+        "CoinsPaid (Krypto)"
+      ],
+      "zahlungswege_fehlen": [
+        "PayPal",
+        "Klarna/Sofort",
+        "Giropay",
+        "Trustly",
+        "paysafecard",
+        "Twint (CH)",
+        "EPS (AT)"
+      ],
+      "gesperrte_laender": [],
+      "hinweis_geo": "DE, AT und CH stehen nicht auf der Sperrliste und zählen zu den acht Hauptmärkten. Die Sperrliste umfasst rund 180 Jurisdiktionen, darunter UK, FR, ES, NL, BE, PT, GR, CZ, SK, HU, RO, BG, HR, CY, EE, LT, LV – und Curaçao selbst, den Sitz und Lizenzort des Betreibers. Eine Konzession für DE, AT oder CH besteht nicht.",
+      "exklusiv": [
+        {
+          "art": "ohne-einzahlung",
+          "titel": "100 Freispiele ohne Einzahlung",
+          "code": "FS100",
+          "slot": "Big Atlantis Frenzy",
+          "bedingung": "Registrierung und Bestätigung der E-Mail-Adresse",
+          "umsatz": 45,
+          "max_auszahlung_eur": 50,
+          "frist": "k. A.",
+          "anmerkung": "Bedingungen vollständig dokumentiert. Erwarteter Verlust über 45x Umsatz bei 96 % RTP = 1,8x des Gewinns, das Guthaben ist im Erwartungswert vorher aufgebraucht."
+        },
+        {
+          "art": "mit-einzahlung",
+          "titel": "200 % bis 200 € + 200 Freispiele",
+          "code": "CS200",
+          "ersetzt": "reguläre Stufe 1 CS1 (150 % bis 1.000 € + 100 FS)",
+          "umsatz": "k. A. – reguläres Paket 45×",
+          "lohnt_sich_bis_eur": 133
+        }
+      ],
+      "willkommenspaket": [
+        {
+          "stufe": 1,
+          "bonus": "150 %",
+          "max_bonus_eur": 1000,
+          "einzahlung_fuer_max_eur": 667,
+          "freispiele": 100,
+          "pakete": "2 × 50",
+          "umsatz": 45,
+          "code": "CS1",
+          "slots": "John Hunter and the Mayan Gods (Pragmatic Play) oder Cultist (Popiplay)"
+        },
+        {
+          "stufe": 2,
+          "bonus": "100 %",
+          "max_bonus_eur": 3000,
+          "einzahlung_fuer_max_eur": 3000,
+          "freispiele": 150,
+          "pakete": "3 × 50",
+          "umsatz": 45,
+          "code": "CS2",
+          "slots": "Ze Zeus 92 (Hacksaw Gaming) oder Cultist (Popiplay)"
+        },
+        {
+          "stufe": 3,
+          "bonus": "50 %",
+          "max_bonus_eur": 4000,
+          "einzahlung_fuer_max_eur": 8000,
+          "freispiele": 150,
+          "pakete": "3 × 50",
+          "umsatz": 45,
+          "code": "CS3",
+          "slots": "San Quentin 2DX2 (Nolimit City) oder Cultist (Popiplay)"
+        }
+      ],
+      "einzahlung_fuer_volles_paket_eur": 11667,
+      "umsatz_volles_paket_eur": 360000,
+      "vip_stufen": [
+        "Bronze",
+        "Silber",
+        "Gold",
+        "Diamant"
+      ],
+      "vip_reloads": [
+        {
+          "stufe": "Silber",
+          "bonus": "25 %",
+          "max_eur": 100,
+          "umsatz": 45,
+          "code": "RELOAD",
+          "min_einzahlung_eur": 20
+        },
+        {
+          "stufe": "Gold",
+          "bonus": "35 %",
+          "max_eur": 200,
+          "umsatz": 35,
+          "code": "BOOST",
+          "min_einzahlung_eur": 20
+        },
+        {
+          "stufe": "Diamant",
+          "bonus": "50 %",
+          "max_eur": 500,
+          "umsatz": 25,
+          "code": "BOOST",
+          "min_einzahlung_eur": 20
+        }
+      ],
+      "bonuscodes": {
+        "ohne_einzahlung": "FS100",
+        "exklusiv_erste_einzahlung": "CS200",
+        "regulaer_1": "CS1",
+        "regulaer_2": "CS2",
+        "regulaer_3": "CS3",
+        "vip_silber": "RELOAD",
+        "vip_gold": "BOOST",
+        "vip_diamant": "BOOST"
+      },
+      "agb": "Nur für Neukunden ab 18 Jahren. Ohne Einzahlung, Code FS100: 100 Freispiele auf Big Atlantis Frenzy nach Registrierung und E-Mail-Bestätigung, maximale Auszahlung 50 €, Umsatz 45× auf die Gewinne. Exklusives Erstangebot über Partnerlink, Code CS200: 200 % bis 200 € plus 200 Freispiele. Reguläres Willkommenspaket über drei Einzahlungen ab je 20 €: 150 % bis 1.000 € + 100 FS (CS1), 100 % bis 3.000 € + 150 FS (CS2), 50 % bis 4.000 € + 150 FS (CS3), alle mit 45-facher Umsatzbedingung. VIP-Reloads: Silber 25 % bis 100 € mit 45×, Gold 35 % bis 200 € mit 35×, Diamant 50 % bis 500 € mit 25×. Auszahlung mindestens 20 €, maximal 2.500 € pro Tag, 5.000 € pro Woche, 20.000 € pro Monat. Es gelten die vollständigen Bonusbedingungen des Betreibers.",
+      "offene_punkte": [
+        "Frist der 45-fachen Umsatzbedingung ist nicht dokumentiert – bei Wolfpack Partners anfragen.",
+        "Einsatzwert pro Freispiel fehlt und bestimmt, wie viel Spielwert 100 bzw. 400 Freispiele haben.",
+        "Umsatzbedingung des CS200-Angebots ist nicht angegeben. Wir nehmen 45× an, weil das der Wert des regulären Pakets ist.",
+        "Unklar, ob sich die 45-fache Bedingung auf den Bonus allein oder auf Einzahlung plus Bonus bezieht. Wir rechnen auf den Bonus allein.",
+        "Maximaler Einsatz während der Umsatzphase ist nicht dokumentiert – häufiger Grund für nachträglich gestrichene Gewinne.",
+        "Gold- und Diamant-Reload tragen laut Datenblatt denselben Code BOOST. Klären, wie der jeweilige Bonus zugeordnet wird.",
+        "Aufstiegskriterien für die VIP-Stufen Bronze bis Diamant sind nicht dokumentiert – ohne sie ist der 25×-Reload für Leser nicht planbar."
+      ],
+      "bonus_ausgeschlossene_laender": []
+    },
+    {
+      "id": "bitkingz",
+      "betreiber": "Bitkingz Casino",
+      "logo": "/assets/img/logos/platzhalter.svg",
+      "webseite": "https://www.bitkingz.com/",
+      "testbericht": "/casinos/bitkingz-casino/",
+      "typ": [
+        "ohne-einzahlung",
+        "mit-einzahlung",
+        "bestandskunden"
+      ],
+      "freispiele": 100,
+      "freispiele_exklusiv_einzahlung": 200,
+      "freispiele_paket_regulaer": 500,
+      "einzahlung": 0,
+      "umsatz": 45,
+      "umsatz_ohne_einzahlung": "k. A.",
+      "max_gewinn": "k. A.",
+      "frist_tage": "k. A.",
+      "slot": "Big Atlantis Frenzy (ohne Einzahlung), Area 51 (Exklusivbonus), John Hunter (Pragmatic Play) oder Cultist (Popiplay), Pink Elephants (Thunderkick), Gates of Olympus (Pragmatic Play), Sugar Rush (Pragmatic Play), Fish and Cash (Popiplay)",
+      "lizenz": "Tobique Gaming Commission, Nr. 0000002",
+      "deutsche_lizenz": false,
+      "note": 2.8,
+      "geprueft_am": "2026-07-26",
+      "partnerlink": "https://www.bitkingzmedia.com/a8lavvsmu",
+      "affiliate_programm": "Wolfpack Partners – https://wolfpack.partners/ (affiliates@wolfpack.partners)",
+      "betreiber_gesellschaft": "Novatrix SRL, Reg.-Nr. 3-102-893958, Provinz Cartago, Bezirk Oreamuno, Potrero Cerrado, Costa Rica",
+      "gegruendet": 2020,
+      "plattform": "SoftSwiss",
+      "anzahl_spiele": "rund 90 Studios",
+      "sprachen": [
+        "DE",
+        "EN",
+        "FR",
+        "NO",
+        "PT-BR",
+        "AR"
+      ],
+      "waehrungen": [
+        "EUR",
+        "USD",
+        "CAD",
+        "AUD",
+        "NOK",
+        "NZD",
+        "PLN",
+        "RUB",
+        "JPY",
+        "BRL",
+        "INR",
+        "BTC",
+        "BCH",
+        "ETH",
+        "LTC",
+        "DOGE",
+        "USDT"
+      ],
+      "kein_chf": true,
+      "support": "Live-Chat und E-Mail (support@bitkingz.com), VIP über vip@bitkingz.com, keine Telefonnummer. Supportsprachen DE, EN, FR, NO, PT, AR, SV, DA, NL",
+      "min_einzahlung_text": "20 EUR · 30 AUD/CAD/NZD · 250 NOK",
+      "auszahlungslimits": {
+        "tag": "2.500 €",
+        "woche": "5.000 €",
+        "monat": "20.000 €"
+      },
+      "auszahlungsdauer": {
+        "pruefzeit": "Betreiberangabe: sofort",
+        "ewallet_krypto": "Betreiberangabe: sofort",
+        "karte": "Betreiberangabe: sofort",
+        "bank": "Betreiberangabe: sofort"
+      },
+      "zahlungswege_dach": [
+        "Visa",
+        "Mastercard",
+        "Maestro",
+        "Skrill",
+        "Neteller",
+        "Neosurf",
+        "Ecopayz",
+        "Banküberweisung",
+        "CoinsPaid (Krypto)"
+      ],
+      "zahlungswege_fehlen": [
+        "PayPal",
+        "Klarna/Sofort",
+        "Giropay",
+        "Trustly",
+        "paysafecard",
+        "Twint (CH)",
+        "EPS (AT)"
+      ],
+      "gesperrte_laender": [],
+      "hinweis_geo": "DE, AT und CH stehen nicht auf der Sperrliste und werden vom Betreiber selbst als Hauptmärkte genannt. Die Sperrliste umfasst rund 180 andere Jurisdiktionen, darunter UK, FR, ES, NL, BE, PT, GR, CZ, SK, HU, RO, BG, HR, CY, EE, LT, LV – und Costa Rica, den Sitz der Betreibergesellschaft. Eine Konzession für DE, AT oder CH besteht nicht.",
+      "exklusiv": [
+        {
+          "art": "ohne-einzahlung",
+          "titel": "100 Freispiele ohne Einzahlung",
+          "code": "FS100",
+          "slot": "Big Atlantis Frenzy",
+          "bedingung": "Registrierung und Bestätigung der E-Mail-Adresse",
+          "umsatz": "k. A.",
+          "frist": "k. A.",
+          "max_auszahlung": "k. A."
+        },
+        {
+          "art": "mit-einzahlung",
+          "titel": "200 % bis 200 € + 200 Freispiele",
+          "code": "BK200",
+          "slot": "Area 51",
+          "ersetzt": "reguläre Stufe 1 (150 % bis 1.000 € + 100 FS)",
+          "umsatz": "k. A. – reguläres Paket 45×",
+          "lohnt_sich_bis_eur": 133
+        }
+      ],
+      "willkommenspaket": [
+        {
+          "stufe": 1,
+          "bonus": "150 %",
+          "max_bonus_eur": 1000,
+          "einzahlung_fuer_max_eur": 667,
+          "freispiele": 100,
+          "pakete": "2 × 50",
+          "umsatz": 45,
+          "code": "BK1",
+          "slots": "John Hunter (Pragmatic Play) oder Cultist (Popiplay)"
+        },
+        {
+          "stufe": 2,
+          "bonus": "100 %",
+          "max_bonus_eur": 1500,
+          "einzahlung_fuer_max_eur": 1500,
+          "freispiele": 150,
+          "pakete": "3 × 50",
+          "umsatz": 45,
+          "code": "BK2",
+          "slots": "Pink Elephants (Thunderkick) oder Cultist (Popiplay)"
+        },
+        {
+          "stufe": 3,
+          "bonus": "50 %",
+          "max_bonus_eur": 2500,
+          "einzahlung_fuer_max_eur": 5000,
+          "freispiele": 250,
+          "pakete": "5 × 50",
+          "umsatz": 45,
+          "code": "BK3",
+          "slots": "Gates of Olympus (Pragmatic Play) oder Cultist (Popiplay)"
+        }
+      ],
+      "daueraktionen": [
+        {
+          "name": "Daily Cash",
+          "leistung": "10 % zurück, bis 100 €",
+          "min_einzahlung_eur": 50,
+          "umsatz": 0,
+          "code": "CASH",
+          "anmerkung": "Beste Aktion im Angebot – keine Umsatzbedingung"
+        },
+        {
+          "name": "King'z Chest",
+          "leistung": "Überraschungspreis, bis 10.000 €",
+          "min_einzahlung_eur": 30,
+          "umsatz": 10,
+          "code": "LOOT"
+        },
+        {
+          "name": "Daily Reload",
+          "leistung": "40 % Bonus, bis 500 €",
+          "min_einzahlung_eur": 20,
+          "umsatz": 45,
+          "code": "RELOAD"
+        },
+        {
+          "name": "Daily Free Spins",
+          "leistung": "bis 100 Super Spins",
+          "min_einzahlung_eur": 20,
+          "umsatz": 45,
+          "code": "SPINS",
+          "slots": "Sugar Rush (Pragmatic Play) oder Fish and Cash (Popiplay)"
+        },
+        {
+          "name": "Lucky Spin",
+          "leistung": "Glücksrad, bis 25.000 €",
+          "min_einzahlung_eur": 20,
+          "umsatz": 45,
+          "code": null
+        },
+        {
+          "name": "Lucky Drops",
+          "leistung": "Sammelpakete, Überraschungspreis",
+          "min_einzahlung_eur": 20,
+          "umsatz": 45,
+          "code": null
+        }
+      ],
+      "vip_stufen": [
+        "Settler",
+        "Merchant",
+        "Guard",
+        "Captain",
+        "Earl",
+        "King"
+      ],
+      "agb": "Nur für Neukunden ab 18 Jahren. Angebot ohne Einzahlung: 100 Freispiele auf Big Atlantis Frenzy mit Code FS100 nach Registrierung und E-Mail-Bestätigung. Exklusives Erstangebot über Partnerlink mit Code BK200: 200 % bis 200 € plus 200 Freispiele auf Area 51. Reguläres Willkommenspaket über drei Einzahlungen ab je 20 €: 150 % bis 1.000 € + 100 FS (BK1), 100 % bis 1.500 € + 150 FS (BK2), 50 % bis 2.500 € + 250 FS (BK3). Alle drei Einzahlungsboni mit 45-facher Umsatzbedingung. Freispiele in Paketen von 50 Stück. Auszahlung mindestens 20 €, maximal 2.500 € pro Tag, 5.000 € pro Woche, 20.000 € pro Monat. Es gelten die vollständigen Bonusbedingungen des Betreibers.",
+      "offene_punkte": [
+        "Frist der 45-fachen Umsatzbedingung ist nicht dokumentiert. Ohne diese Zahl lässt sich das Paket nicht abschließend bewerten – bei Wolfpack Partners anfragen.",
+        "Maximale Auszahlung aus Freispielgewinnen fehlt für alle Angebote, besonders kritisch beim Angebot ohne Einzahlung (marktüblich 50–100 €).",
+        "Einsatzwert pro Freispiel fehlt und bestimmt den realen Wert von 100, 200 bzw. 500 Freispielen.",
+        "Unklar, ob sich die 45-fache Bedingung auf den Bonus allein oder auf Einzahlung plus Bonus bezieht. Wir rechnen auf den Bonus allein, also die günstigere Lesart.",
+        "Umsatzbedingung der beiden Exklusivangebote ist nicht angegeben. Wir nehmen 45× an, weil das der Wert des regulären Pakets ist – bestätigen lassen.",
+        "Maximaler Einsatz während der Umsatzphase ist nicht dokumentiert – ein häufiger Grund für nachträglich gestrichene Gewinne.",
+        "Widerspruch in den Rohdaten zur dritten Stufe: Feld 'Free Spins' nennt 50 FS, Titel und Aufteilung (5 × 50) ergeben 250 FS. Wir rechnen mit 250.",
+        "Gewinnwahrscheinlichkeiten für King'z Chest, Lucky Spin und Lucky Drops sind nicht veröffentlicht, obwohl mit 'bis 10.000 €' und 'bis 25.000 €' geworben wird."
+      ],
+      "bonus_ausgeschlossene_laender": [],
+      "einzahlung_fuer_volles_paket_eur": 7167,
+      "bonuscodes": {
+        "ohne_einzahlung": "FS100",
+        "exklusiv_erste_einzahlung": "BK200",
+        "regulaer_1": "BK1",
+        "regulaer_2": "BK2",
+        "regulaer_3": "BK3",
+        "daily_reload": "RELOAD",
+        "daily_cash": "CASH",
+        "daily_free_spins": "SPINS",
+        "kingz_chest": "LOOT"
+      }
+    },
+    {
+      "id": "spirit",
+      "betreiber": "Spirit Casino",
+      "logo": "/assets/img/logos/platzhalter.svg",
+      "webseite": "https://www.spiritcasino.com/",
+      "testbericht": "/casinos/spirit-casino/",
+      "typ": [
+        "mit-einzahlung",
+        "bestandskunden"
+      ],
+      "freispiele": 200,
+      "freispiele_paket_gesamt": 350,
+      "einzahlung": 20,
+      "umsatz": 40,
+      "umsatz_widerspruch": "Angebotstexte nennen 40x, Ziffer 3 der allgemeinen Bonusbedingungen nennt 50x.",
+      "max_gewinn": "5× Bonus",
+      "max_gewinn_regel": "Auszahlung auf das 5-Fache des Bonusbetrags begrenzt, gilt laut Betreiber auch nach Erfüllung der Umsatzbedingung. Freispiele ohne Einzahlung: 50 €. Freispiele der 3. Stufe: 1.000 €.",
+      "frist_tage": 3,
+      "frist_hinweis": "3 Tage bei 1. und 3. Einzahlung, 7 Tage bei 2. und 4. Ziffer 4 der AGB nennt dagegen durchgehend 7 Tage.",
+      "hoechsteinsatz_im_bonus": "kein Höchsteinsatz – ausdrücklich geregelt",
+      "slot": "Big Bass Splash (Pragmatic Play) für das Willkommenspaket, Gold Rush with Johnny Cash (BGaming) für Dienstag und Mittwoch, Snoop Dogg Dollars (BGaming) für Freitag",
+      "lizenz": "Curaçao Gaming Control Board, Nr. OGL/2023/174/0082",
+      "deutsche_lizenz": false,
+      "note": 2.9,
+      "geprueft_am": "2026-07-26",
+      "partnerlink": "https://spiritcasinomedia.com/n1a8bdfbb5",
+      "affiliate_programm": "Direkt über spiritcasinomedia.com",
+      "betreiber_gesellschaft": "Dama N.V., Reg.-Nr. 152125, Scharlooweg 39, Willemstad, Curaçao",
+      "betreiber_hinweis": "Identisch mit dem Betreiber von Oshi Casino (gleiche Reg.-Nr. 152125). Hollycorn N.V. (Crocoslots) nutzt dieselbe Adresse.",
+      "plattform": "k. A.",
+      "anzahl_spiele": "k. A.",
+      "sprachen": [
+        "DE",
+        "EN"
+      ],
+      "waehrungen": [
+        "EUR",
+        "USD",
+        "AUD",
+        "NOK",
+        "CAD",
+        "NZD",
+        "JPY",
+        "BRL",
+        "BTC",
+        "ETH",
+        "LTC",
+        "BCH",
+        "DOGE",
+        "USDT",
+        "BNB",
+        "ADA",
+        "TRX"
+      ],
+      "kein_chf": true,
+      "support": "E-Mail support@spiritcasino.com, Support rund um die Uhr nach Betreiberangabe, keine Telefonnummer für Spieler. Der Betreiber behält sich Anrufe zur Verifizierung vor.",
+      "min_einzahlung_text": "20 EUR/USD · 30 CAD/NZD/AUD · 200 NOK",
+      "auszahlungslimits": {
+        "tag": "k. A.",
+        "woche": "3.000 €",
+        "monat": "15.000 €",
+        "vip_woche": "5.000 €",
+        "vip_monat": "20.000 €",
+        "mystery_drops_tag": "2.500 €",
+        "mystery_drops_monat": "12.000 €"
+      },
+      "auszahlungsdauer": {
+        "pruefzeit": "bis 72 Std. bei Identitätsprüfung",
+        "bearbeitung": "0–24 Std.",
+        "ewallet_krypto": "bis 1 Tag",
+        "bank": "3 Bankarbeitstage"
+      },
+      "min_auszahlung_eur": 20,
+      "zahlungswege_dach": [
+        "Visa",
+        "Mastercard",
+        "Maestro",
+        "Banküberweisung",
+        "paysafecard",
+        "Skrill",
+        "Neteller",
+        "Ecopayz",
+        "Neosurf",
+        "MuchBetter",
+        "MiFinity",
+        "iDebit",
+        "Pay4Fun",
+        "BTC/ETH/LTC/BCH/DOGE/USDT"
+      ],
+      "zahlungswege_fehlen": [
+        "PayPal",
+        "Klarna/Sofort",
+        "Giropay",
+        "Trustly",
+        "Twint (CH)",
+        "EPS (AT)"
+      ],
+      "gebuehren": "Ein- und Auszahlung gebührenfrei. Bei Banküberweisung können Zwischenbanken bis ca. 16 € erheben. Kontogebühr 25 € pro Monat nach 12 Monaten Inaktivität, solange Guthaben vorhanden ist.",
+      "gesperrte_laender": [],
+      "hinweis_geo": "DE, AT und CH stehen nicht auf der Sperrliste und erhalten alle Bonusangebote. Gesperrt sind u. a. UK, ES, PT, NL, PL, CZ, SK, HU, RO, BG, HR, GR, EE, LV, LT, CY, BR, JP, USA, TR sowie Curaçao selbst. Bonusangebote generell ausgeschlossen für IL, ES, SE, UK, USA; Willkommenspaket und Reloads zusätzlich nicht für FI und SE.",
+      "spielesperren_nach_land": {
+        "DE": [
+          "Play'n GO"
+        ],
+        "AT": [
+          "Amatic"
+        ],
+        "CH": [
+          "Play'n GO",
+          "NetEnt"
+        ]
+      },
+      "willkommenspaket": [
+        {
+          "stufe": 1,
+          "bonus": "100 %",
+          "max_bonus_eur": 2000,
+          "einzahlung_fuer_max_eur": 2000,
+          "freispiele": 200,
+          "pakete": "40 × 5 Tage",
+          "umsatz": 40,
+          "frist_tage": 3,
+          "code": "SPIRIT",
+          "slot": "Big Bass Splash (Pragmatic Play)"
+        },
+        {
+          "stufe": 2,
+          "bonus": "100 %",
+          "max_bonus_eur": 3000,
+          "einzahlung_fuer_max_eur": 3000,
+          "freispiele": 0,
+          "umsatz": 40,
+          "frist_tage": 7,
+          "code": "GHOST"
+        },
+        {
+          "stufe": 3,
+          "bonus": "50 %",
+          "max_bonus_eur": 6000,
+          "einzahlung_fuer_max_eur": 12000,
+          "freispiele": "50 ab 20 €, 100 ab 100 €, 150 ab 150 €",
+          "umsatz": 40,
+          "frist_tage": 3,
+          "code": "BUSTER",
+          "slot": "Big Bass Splash (Pragmatic Play)",
+          "max_gewinn_fs_eur": 1000
+        },
+        {
+          "stufe": 4,
+          "bonus": "100 %",
+          "max_bonus_eur": 4000,
+          "einzahlung_fuer_max_eur": 4000,
+          "freispiele": 0,
+          "umsatz": 40,
+          "frist_tage": 7,
+          "code": "HAUNT"
+        }
+      ],
+      "einzahlung_fuer_volles_paket_eur": 21000,
+      "bonus_volles_paket_eur": 15000,
+      "umsatz_volles_paket_eur": 600000,
+      "umsatz_volles_paket_bei_50x_eur": 750000,
+      "daueraktionen": [
+        {
+          "name": "Krypto-Bonus",
+          "leistung": "5 % auf jede Krypto-Einzahlung, keine Obergrenze",
+          "umsatz": 0,
+          "code": null,
+          "anmerkung": "Bester Wert: keine Umsatzbedingung. Nicht mit anderen Boni kombinierbar."
+        },
+        {
+          "name": "Live-Reload",
+          "leistung": "50 % bis 1.000 € für Live-Casino",
+          "min_einzahlung_eur": 50,
+          "umsatz": 5,
+          "code": "LIVE",
+          "anmerkung": "Niedrigste Umsatzbedingung im gesamten Vergleich."
+        },
+        {
+          "name": "Wildin' Sunday",
+          "leistung": "100 % bis 1.000 €",
+          "min_einzahlung_eur": 30,
+          "umsatz": 35,
+          "code": "SUNDAY",
+          "anmerkung": "Erst ab der 2. Einzahlung am Sonntag."
+        },
+        {
+          "name": "Montag",
+          "leistung": "30/50/100 % bis 500 €",
+          "min_einzahlung_eur": 30,
+          "umsatz": 40,
+          "code": "MONDAY"
+        },
+        {
+          "name": "Dienstag",
+          "leistung": "50/100/200 Freispiele, unbegrenzt oft",
+          "min_einzahlung_eur": 30,
+          "umsatz": 40,
+          "code": "TUESDAY",
+          "slot": "Gold Rush with Johnny Cash (BGaming)"
+        },
+        {
+          "name": "Mittwoch",
+          "leistung": "20/50/100 Freispiele",
+          "min_einzahlung_eur": 30,
+          "umsatz": 40,
+          "code": "WEDNESDAY",
+          "slot": "Gold Rush with Johnny Cash (BGaming)",
+          "widerspruch": "Aktionsseite nennt bis 220 FS (20/50/150), AGB nennen 20/50/100 und Gesamtmenge 100."
+        },
+        {
+          "name": "Freitag",
+          "leistung": "Freispiel-Leiter 20/25/30/35/40/50, zusammen 200",
+          "umsatz": 40,
+          "code": "FRIDAY",
+          "slot": "Snoop Dogg Dollars (BGaming)"
+        },
+        {
+          "name": "Wochenende",
+          "leistung": "25 % bis 500 €, unbegrenzt oft",
+          "min_einzahlung_eur": 30,
+          "umsatz": 40,
+          "code": "UNLIM25",
+          "anmerkung": "Laufender Bonus muss vor dem nächsten umgesetzt sein."
+        }
+      ],
+      "reload_voraussetzung": "Fast alle Wochentags-Reloads setzen mindestens vier getätigte Einzahlungen voraus.",
+      "freispielwert_eur": 0.1,
+      "bonuscodes": {
+        "einzahlung_1": "SPIRIT",
+        "einzahlung_2": "GHOST",
+        "einzahlung_3": "BUSTER",
+        "einzahlung_4": "HAUNT",
+        "live": "LIVE",
+        "montag": "MONDAY",
+        "dienstag": "TUESDAY",
+        "mittwoch": "WEDNESDAY",
+        "freitag": "FRIDAY",
+        "wochenende": "UNLIM25",
+        "sonntag": "SUNDAY"
+      },
+      "agb": "Nur für Neukunden ab 18 Jahren, Mindesteinzahlung 20 €. Vier Einzahlungsboni: 100 % bis 2.000 € + 200 FS (SPIRIT, Frist 3 Tage), 100 % bis 3.000 € (GHOST, 7 Tage), 50 % bis 6.000 € + bis 150 FS (BUSTER, 3 Tage, max. Gewinn aus FS 1.000 €), 100 % bis 4.000 € (HAUNT, 7 Tage). Umsatzbedingung nach Angebotstext 40-fach, kein Höchsteinsatz während des Bonusspiels. Auszahlung auf das 5-Fache des Bonusbetrags begrenzt, auch nach Erfüllung der Umsatzbedingung; bei Freispielen ohne Einzahlung 50 €. Jede Einzahlung muss einmal umgesetzt werden. Auszahlungslimit 3.000 € pro Woche und 15.000 € pro Monat (VIP: 5.000 / 20.000). Kontogebühr 25 € monatlich nach 12 Monaten Inaktivität. Umfangreiche Liste vom Bonusspiel ausgeschlossener Automaten inklusive aller Jackpot-Slots. Übersetzungsfehler werden laut AGB zugunsten des Casinos ausgelegt. Stand Bonusbedingungen 20.01.2026, AGB 29.09.2025.",
+      "offene_punkte": [
+        "WIDERSPRUCH Umsatzbedingung: Angebotstexte nennen durchgehend 40x, Ziffer 3 der allgemeinen Bonusbedingungen nennt 50x. Vor Veröffentlichung klären lassen – der Unterschied beträgt bei 100 € Bonus 1.000 € Umsatz.",
+        "WIDERSPRUCH Bonusfrist: Angebotstexte nennen 3 Tage für Stufe 1 und 3, Ziffer 4 der AGB nennt durchgehend 7 Tage.",
+        "WIDERSPRUCH Mittwoch-Freispiele: Aktionsseite nennt bis 220 FS (Staffel 20/50/150), AGB nennen Staffel 20/50/100 und ausdrücklich Gesamtmenge 100.",
+        "WIDERSPRUCH Währungen: Ziffer 4.1 listet PLN und RUB nicht als Kontowährungen, Ziffer 11.1 nennt aber Mindestauszahlungen in PLN und RUB. Eine Bonusregel nennt zudem einen CHF-Betrag, obwohl CHF keine Kontowährung ist.",
+        "Betreiber Dama N.V. ist identisch mit dem von Oshi Casino. Die Unterlagen nennen für Oshi Tobique/Anjouan, für Spirit die Curaçao-GCB-Lizenz. Klären, welche Lizenz für welche Marke tatsächlich gilt.",
+        "Oshi führt Deutschland als gesperrt, Spirit nimmt deutsche Konten an – bei identischem Betreiber. Bestätigen lassen.",
+        "Einsatzwert pro Freispiel ist nur für die Wochenaktionen dokumentiert (0,10 €), nicht für die 200 bzw. 150 Freispiele des Willkommenspakets.",
+        "Kein Tageslimit für Auszahlungen dokumentiert, nur Wochen- und Monatslimit.",
+        "Plattform und Anzahl der Spieleanbieter sind in den vorliegenden Unterlagen nicht angegeben.",
+        "Kein Angebot ohne Einzahlung geliefert, obwohl die AGB eine Höchstauszahlung für Anmelde-Freispiele (50 €) nennen. Falls ein solches Angebot existiert, Code anfragen."
+      ],
+      "bonus_ausgeschlossene_laender": [
+        "FI",
+        "SE",
+        "IL",
+        "ES",
+        "GB",
+        "US"
+      ]
+    }
+  ]
+}

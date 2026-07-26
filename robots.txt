@@ -1,0 +1,13 @@
+# freispiele.online
+# Statische Seite ohne Suchfunktion, ohne Parameter, ohne Nutzerkonten.
+
+User-agent: *
+Allow: /
+
+# Bewusst kein Disallow für Impressum, Kontakt und die interne Berichtsvorlage:
+# Diese Seiten tragen ein Meta-Robots-noindex. Ein Disallow würde das Auslesen
+# dieses Tags verhindern – die Seiten könnten dann trotzdem in den Index
+# geraten. Sobald die Pflichtangaben vollständig sind, wird das noindex
+# entfernt und die Seiten sind ohne weitere Änderung indexierbar.
+
+Sitemap: https://freispiele.online/sitemap.xml
