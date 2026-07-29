@@ -3,8 +3,28 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Datenschutz: keine Cookies, kein Tracking | Frei Spiele</title>
-<meta name="description" content="Diese Seite setzt keine Cookies, nutzt kein Tracking und lädt keine externen Inhalte. Was trotzdem verarbeitet wird: Server-Protokolle und Klicks auf Links.">
+<!-- Google tag (gtag.js) mit Consent Mode v2, Mess-ID G-FDZE1NVHWH.
+     Voreinstellung: alles abgelehnt. gtag.js wird von einwilligung.js erst
+     nach einer ausdruecklichen Zustimmung nachgeladen - vorher entsteht
+     keine Verbindung zu Google. -->
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('consent', 'default', {
+  'ad_storage': 'denied',
+  'ad_user_data': 'denied',
+  'ad_personalization': 'denied',
+  'analytics_storage': 'denied',
+  'functionality_storage': 'granted',
+  'security_storage': 'granted',
+  'wait_for_update': 500
+});
+gtag('js', new Date());
+window.FS_MESS_ID = 'G-FDZE1NVHWH';
+</script>
+<script src="/assets/js/einwilligung.js" defer></script>
+<title>Datenschutzerklärung von freispiele.online | Frei Spiele</title>
+<meta name="description" content="Server-Protokolle, Partnerlinks und Google Analytics nach Einwilligung. Ohne Zustimmung wird nichts von einem Drittanbieter geladen – nachprüfbar im Browser.">
 <link rel="canonical" href="https://freispiele.online/datenschutz/">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
 <meta property="og:type" content="website">
@@ -12,8 +32,8 @@
 <meta property="og:locale:alternate" content="de_AT">
 <meta property="og:locale:alternate" content="de_CH">
 <meta property="og:site_name" content="Frei Spiele">
-<meta property="og:title" content="Datenschutz: keine Cookies, kein Tracking">
-<meta property="og:description" content="Diese Seite setzt keine Cookies, nutzt kein Tracking und lädt keine externen Inhalte. Was trotzdem verarbeitet wird: Server-Protokolle und Klicks auf Links.">
+<meta property="og:title" content="Datenschutzerklärung von freispiele.online">
+<meta property="og:description" content="Server-Protokolle, Partnerlinks und Google Analytics nach Einwilligung. Ohne Zustimmung wird nichts von einem Drittanbieter geladen – nachprüfbar im Browser.">
 <meta property="og:url" content="https://freispiele.online/datenschutz/">
 <meta property="og:image" content="https://freispiele.online/assets/img/brand/og-bild.png">
 <meta property="og:image:width" content="1200">
@@ -86,7 +106,7 @@
       "@type": "WebPage",
       "@id": "https://freispiele.online/datenschutz/#seite",
       "url": "https://freispiele.online/datenschutz/",
-      "name": "Datenschutz: keine Cookies, kein Tracking | Frei Spiele",
+      "name": "Datenschutzerklärung von freispiele.online | Frei Spiele",
       "inLanguage": "de",
       "isPartOf": {
         "@id": "https://freispiele.online/#organisation"
@@ -94,18 +114,34 @@
       "publisher": {
         "@id": "https://freispiele.online/#organisation"
       },
-      "dateModified": "2026-07-26",
-      "description": "Diese Seite setzt keine Cookies, nutzt kein Tracking und lädt keine externen Inhalte. Was trotzdem verarbeitet wird: Server-Protokolle und Klicks auf Links."
+      "dateModified": "2026-07-29",
+      "description": "Server-Protokolle, Partnerlinks und Google Analytics nach Einwilligung. Ohne Zustimmung wird nichts von einem Drittanbieter geladen – nachprüfbar im Browser."
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
         {
           "@type": "Question",
+          "name": "Was passiert, wenn ich die Messung ablehne?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dann wird das Google-Skript gar nicht erst angefordert. Es entsteht keine Verbindung zu Google, deine IP-Adresse wird nicht übertragen und es wird kein Analyse-Cookie gesetzt. Gespeichert wird nur deine Antwort selbst, damit wir nicht erneut fragen. Die Seite funktioniert dabei vollständig – es fehlt keine Funktion."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie widerrufe ich meine Einwilligung?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Über „Cookie-Einstellungen“ im Fußbereich jeder Seite oder unter Deine Entscheidung. Der Widerruf wirkt sofort für alle weiteren Seitenaufrufe; die Rechtmäßigkeit der bis dahin erfolgten Verarbeitung bleibt davon unberührt. Bereits gesetzte Google-Cookies entfernst du zusätzlich über die Browsereinstellungen."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "Werden meine Eingaben im Bonus-Rechner gespeichert oder übertragen?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Nein. Die Rechnung läuft vollständig in deinem Browser, es findet kein Serveraufruf statt und es wird nichts gespeichert – auch nicht im Local Storage. Beim Neuladen der Seite sind die Zahlen weg. Nachprüfbar über den Netzwerk-Reiter der Entwicklerwerkzeuge, Anleitung unter Selbst nachprüfen."
+            "text": "Nein. Die Rechnung läuft vollständig in deinem Browser, es findet kein Serveraufruf statt und deine Beträge werden nicht gespeichert. Beim Neuladen der Seite sind die Zahlen weg. Auch nach einer Einwilligung in die Reichweitenmessung ändert sich das nicht: Google Analytics erfasst Seitenaufrufe, keine Formularinhalte. Nachprüfbar über den Netzwerk-Reiter, Anleitung unter Selbst nachprüfen."
           }
         },
         {
@@ -113,7 +149,7 @@
           "name": "Wird meine IP-Adresse gespeichert?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Sie fällt in den Server-Protokollen des Hosters an – technisch unvermeidbar, weil ohne sie keine Verbindung zustande käme – und wird nach kurzer Frist automatisch gelöscht. Zweck, Rechtsgrundlage, Speicherdauer und Empfänger stehen in Abschnitt 2. An Dritte fließt sie beim Betrachten dieser Seite nicht, weil keine externen Ressourcen eingebunden sind."
+            "text": "Sie fällt in den Server-Protokollen des Hosters an – technisch unvermeidbar, weil ohne sie keine Verbindung zustande käme – und wird nach kurzer Frist automatisch gelöscht. Zweck, Rechtsgrundlage, Speicherdauer und Empfänger stehen in Abschnitt 2. An Dritte fließt sie nur dann, wenn du der Reichweitenmessung zugestimmt hast: Google erhält sie dann beim Laden des Analyseskripts und kürzt sie vor der Speicherung. Ohne Zustimmung wird das Skript nicht angefordert, und es fließt nichts."
           }
         },
         {
@@ -121,7 +157,7 @@
           "name": "Erfährt ihr, welche Seiten ich hier gelesen habe?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Nicht personenbezogen. Es gibt keine Reichweitenmessung und keine Kennung, mit der Aufrufe einem Besucher zugeordnet werden könnten. Was technisch in den Server-Protokollen steht, ist nach kurzer Frist gelöscht und wird nicht zu Nutzungsprofilen ausgewertet."
+            "text": "Ohne deine Zustimmung nicht: Dann gibt es keine Reichweitenmessung und keine Kennung, mit der Aufrufe einem Besucher zugeordnet werden könnten. Mit deiner Zustimmung sehen wir aggregierte Auswertungen in Google Analytics – welche Seiten wie oft aufgerufen werden, über welche Quellen Leser kommen, wo sie abbrechen. Wir sehen dort keinen Namen, keine E-Mail-Adresse und keine ungekürzte IP-Adresse, und wir haben weder eine User-ID noch Werbefunktionen aktiviert, mit denen sich Sitzungen zu einer Person zusammenführen ließen."
           }
         },
         {
@@ -145,7 +181,7 @@
           "name": "Warum ist die Erklärung noch nicht vollständig?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Weil drei Angaben nur der Betreiber dieser Seite eintragen kann: Verantwortlicher, Hosting-Anbieter und die tatsächliche Speicherdauer der Protokolle. Wir schreiben lieber sichtbar in eckigen Klammern, was fehlt, als es mit plausibel klingenden Platzhaltern zu füllen – das ist derselbe Grundsatz, den wir bei Bonusbedingungen anwenden, wenn ein Betreiber eine Kennzahl nicht dokumentiert."
+            "text": "Weil drei Angaben nur der Betreiber dieser Seite eintragen kann: Verantwortlicher, Hosting-Anbieter und die tatsächliche Speicherdauer der Protokolle. Wir schreiben lieber sichtbar in eckigen Klammern, was fehlt, als es mit plausibel klingenden Platzhaltern zu füllen – das ist derselbe Grundsatz, den wir bei Bonusbedingungen anwenden, wenn ein Betreiber eine Kennzahl nicht dokumentiert. Für Google Analytics ist zusätzlich ein Auftragsverarbeitungsvertrag mit Google abzuschließen; er wird bei der Einrichtung des Kontos elektronisch akzeptiert."
           }
         }
       ],
@@ -246,7 +282,7 @@
       <nav class="brotkrumen" aria-label="Brotkrümelnavigation">
         <ol><li><a href="/">Start</a></li><li>Datenschutz</li></ol>
       </nav>
-      <p class="kennung">Stand 26. Juli 2026</p>
+      <p class="kennung">Stand 29. Juli 2026</p>
       <h1>Datenschutzerklärung</h1>
       <p class="lead">
         Kurz vorweg, weil es die meisten Leser interessiert: Diese Seite setzt
@@ -264,19 +300,26 @@
         <div class="hinweis hinweis--gut">
           <p class="hinweis__titel">Das Wichtigste in vier Punkten</p>
           <p>
-            <strong>Keine Cookies.</strong> Weder technisch notwendige noch
-            andere. <strong>Kein Tracking.</strong> Keine Reichweitenmessung, kein
-            Google Analytics, keine Pixel. <strong>Keine externen Ressourcen.</strong>
-            Schriften, Bilder und Stile liegen alle auf dem eigenen Server – auch
-            deshalb, damit keine IP-Adressen an Dritte fließen.
-            <strong>Keine Konten, keine Formulare.</strong> Du kannst dich hier
-            nicht registrieren und nichts eingeben.
+            <strong>Ohne deine Zustimmung wird nichts von einem Drittanbieter
+            geladen.</strong> Keine Reichweitenmessung, keine Pixel, keine
+            Werbenetzwerke, keine externen Schriften. Schriften, Bilder und Stile
+            liegen alle auf dem eigenen Server, damit keine IP-Adressen an Dritte
+            fließen. <strong>Keine Konten, keine Formulare.</strong> Du kannst dich
+            hier nicht registrieren und musst nichts eingeben.
           </p>
           <p>
-            Übrig bleibt genau eine Verarbeitung: die technischen Protokolle des
-            Servers, der diese Seite ausliefert. Und der Moment, in dem du auf
-            einen Partnerlink klickst und diese Seite verlässt. Beides steht
-            unten im Detail.
+            <strong>Mit deiner Zustimmung</strong> kommt genau ein Dienst hinzu:
+            Google Analytics 4 zur Reichweitenmessung. Er wird erst nach einem
+            ausdrücklichen Klick auf „Einverstanden“ nachgeladen – lehnst du ab
+            oder entscheidest du dich nicht, entsteht keinerlei Verbindung zu
+            Google. Werbe- und Remarketing-Funktionen sind auch nach einer
+            Zustimmung abgeschaltet.
+          </p>
+          <p>
+            Unabhängig davon bleiben zwei Verarbeitungen: die technischen
+            Protokolle des Servers, der diese Seite ausliefert, und der Moment, in
+            dem du auf einen Partnerlink klickst und diese Seite verlässt. Alles
+            steht unten im Detail.
           </p>
         </div>
 
@@ -325,22 +368,84 @@
 
         <h2 id="cookies">3. Cookies und ähnliche Techniken</h2>
         <p>
-          Diese Webseite setzt <strong>keine Cookies</strong> und nutzt weder
-          Local Storage noch Session Storage oder vergleichbare Verfahren zur
-          Speicherung von Informationen auf deinem Endgerät. Ein
-          Einwilligungsbanner nach § 25 TDDDG ist deshalb nicht erforderlich.
-          Ausführlich, auch zu Cookies der verlinkten Anbieter, steht das unter
+          <strong>Ohne deine Einwilligung</strong> speichert diese Webseite genau
+          einen Wert auf deinem Endgerät: den Local-Storage-Eintrag
+          <code>fs-einwilligung</code> mit dem Inhalt „erteilt“ oder „abgelehnt“.
+          Er hält deine Antwort auf das Einwilligungsbanner fest, damit wir nicht
+          bei jedem Seitenaufruf erneut fragen müssen. Er enthält keine Kennung und
+          nichts, womit sich ein Gerät wiedererkennen ließe. Die Speicherung ist
+          nach § 25 Abs. 2 Nr. 2 TDDDG einwilligungsfrei zulässig, weil sie für den
+          ausdrücklich gewünschten Dienst – das Respektieren deiner Entscheidung –
+          unbedingt erforderlich ist.
+        </p>
+        <p>
+          <strong>Mit deiner Einwilligung</strong> setzt zusätzlich Google
+          Analytics Cookies; Einzelheiten dazu in Abschnitt 4. Session Storage,
+          IndexedDB und Verfahren zur Wiedererkennung über Geräteeigenschaften
+          werden in keinem Fall eingesetzt. Eine Gegenüberstellung beider Zustände
+          mit Anleitung zum Selbstprüfen steht unter
           <a href="/cookies/">Cookies</a>.
         </p>
 
-        <h2 id="extern">4. Keine externen Inhalte</h2>
+        <h2 id="analyse">4. Reichweitenmessung mit Google Analytics</h2>
         <p>
-          Schriften, Bilder, Stylesheets und Skripte werden ausschließlich vom
-          eigenen Server geladen. Insbesondere sind <strong>keine Google Fonts,
-          keine Kartendienste, keine Videoeinbettungen, keine Social-Media-Elemente
-          und keine Content-Delivery-Netzwerke</strong> eingebunden. Beim bloßen
-          Betrachten dieser Seite entsteht damit keine Verbindung zu einem
-          Drittanbieter und keine Übermittlung deiner IP-Adresse an Dritte.
+          Wir nutzen Google Analytics 4, einen Webanalysedienst der Google Ireland
+          Limited, Gordon House, Barrow Street, Dublin 4, Irland, mit der Mess-ID
+          <code>G-FDZE1NVHWH</code>. Der Dienst hilft uns zu verstehen, welche
+          Inhalte gelesen werden und wo Leser abbrechen.
+        </p>
+        <div class="tabellen-huelle">
+          <table class="vergleich vergleich--text">
+            <caption class="nur-screenreader">Verarbeitung durch Google Analytics im Überblick</caption>
+            <tbody>
+              <tr><th scope="row">Rechtsgrundlage</th><td>Art. 6 Abs. 1 lit. a DSGVO – deine Einwilligung. Für die Speicherung auf dem Endgerät zusätzlich § 25 Abs. 1 TDDDG.</td></tr>
+              <tr><th scope="row">Ladezeitpunkt</th><td>Erst nach einem ausdrücklichen Klick auf „Einverstanden“. Vorher wird das Skript nicht angefordert; es entsteht keine Verbindung zu Google und keine Übertragung deiner IP-Adresse.</td></tr>
+              <tr><th scope="row">Verarbeitete Daten</th><td>Aufgerufene Seiten und Zeitpunkt, Verweisquelle, gekürzte IP-Adresse, Gerätetyp, Browser, Betriebssystem, ungefährer Standort auf Länder- oder Regionsebene, eine pseudonyme Kennung im Cookie.</td></tr>
+              <tr><th scope="row">Cookies</th><td>Üblicherweise <code>_ga</code> und <code>_ga_&lt;Mess-ID&gt;</code> mit einer Laufzeit von bis zu zwei Jahren.</td></tr>
+              <tr><th scope="row">Abgeschaltete Funktionen</th><td>Google-Signale, Werbe- und Remarketing-Funktionen, Verknüpfung mit Google Ads, geräteübergreifende Zusammenführung über eine User-ID. Im Consent Mode bleiben <code>ad_storage</code>, <code>ad_user_data</code> und <code>ad_personalization</code> auch nach deiner Zustimmung auf „abgelehnt“.</td></tr>
+              <tr><th scope="row">Empfänger</th><td>Google Ireland Limited als Auftragsverarbeiter nach Art. 28 DSGVO. Eine Übermittlung an die Google LLC in den USA ist nicht ausgeschlossen; Einzelheiten in Abschnitt 12.</td></tr>
+              <tr><th scope="row">Speicherdauer</th><td>Ereignis- und Nutzerdaten in Google Analytics werden nach der von uns gewählten kürzesten Aufbewahrungsfrist von zwei Monaten gelöscht. Die Cookie-Laufzeit auf deinem Gerät steuerst du über die Browsereinstellungen.</td></tr>
+              <tr><th scope="row">Widerruf</th><td>Jederzeit über „Cookie-Einstellungen“ im Fußbereich jeder Seite. Der Widerruf wirkt für die Zukunft; bereits gesetzte Cookies löschst du zusätzlich im Browser.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          Weitere Informationen stellt Google in seiner Datenschutzerklärung unter
+          <a href="https://policies.google.com/privacy" rel="noopener nofollow" target="_blank">policies.google.com/privacy</a>
+          bereit.
+        </p>
+        <div class="hinweis">
+          <p class="hinweis__titel">Was wir hier strenger halten als üblich</p>
+          <p>
+            Die verbreitete Einbindung lädt <code>gtag.js</code> sofort und stellt
+            lediglich den Consent Mode auf „abgelehnt“. Dabei entsteht trotzdem eine
+            Verbindung zu Google und deine IP-Adresse wird übertragen – nur eben
+            ohne Cookie. Bei uns wird das Skript vor der Einwilligung überhaupt
+            nicht angefordert. Für Besucher, die ablehnen oder nicht entscheiden,
+            findet damit keine Datenverarbeitung durch Google statt. Das lässt sich
+            im Netzwerk-Reiter des Browsers nachprüfen; die Anleitung steht unter
+            <a href="/cookies/#pruefen">Selbst nachprüfen</a>.
+          </p>
+        </div>
+
+        <h2 id="extern">5. Externe Inhalte</h2>
+        <p>
+          Schriften, Bilder, Stylesheets und die eigenen Skripte werden
+          ausschließlich vom eigenen Server geladen. Insbesondere sind
+          <strong>keine Google Fonts, keine Kartendienste, keine
+          Videoeinbettungen, keine Social-Media-Elemente und keine
+          Content-Delivery-Netzwerke</strong> eingebunden. Auch die Logos der
+          vorgestellten Anbieter liegen lokal und werden nicht von deren Servern
+          nachgeladen.
+        </p>
+        <p>
+          Der einzige externe Inhalt ist das Analyseskript aus Abschnitt 4 – und
+          es wird ausschließlich nach deiner Einwilligung angefordert.
+          <strong>Ohne Einwilligung entsteht beim Betrachten dieser Seite keine
+          Verbindung zu einem Drittanbieter und keine Übermittlung deiner
+          IP-Adresse an Dritte.</strong> Das vollständige Verzeichnis der geladenen
+          Dateien steht weiter unten unter
+          <a href="#verzeichnis">Verzeichnis aller geladenen Dateien</a>.
         </p>
         <p>
           Das ist eine bewusste Entscheidung: Externe Schriftdienste übertragen
@@ -349,7 +454,7 @@
           ohnehin installiert sind.
         </p>
 
-        <h2 id="partnerlinks">5. Partnerlinks zu Glücksspielanbietern</h2>
+        <h2 id="partnerlinks">6. Partnerlinks zu Glücksspielanbietern</h2>
         <p>
           Die Knöpfe „Zum Anbieter“ sind Partnerlinks. Solange du sie nicht
           anklickst, passiert nichts – es werden weder Daten übertragen noch
@@ -386,7 +491,7 @@
           entfallen – und dass wir nichts verdienen.
         </p>
 
-        <h2 id="ausgehend">6. Weitere ausgehende Links</h2>
+        <h2 id="ausgehend">7. Weitere ausgehende Links</h2>
         <p>
           Bei Beratungsstellen und Behörden verlinken wir auf deren Angebote,
           etwa unter <a href="/verantwortungsvolles-spielen/">Verantwortungsvolles
@@ -398,11 +503,12 @@
         <h2 id="minimal">Was diese Erklärung nicht enthält – und warum das ein gutes Zeichen ist</h2>
         <p>
           In vergleichbaren Erklärungen finden sich üblicherweise Abschnitte zu
-          Reichweitenmessung, Werbenetzwerken, Social-Media-Plugins, Newsletter-Versand,
-          Nutzerkonten, Gewinnspielen, Bewerbungsverfahren und
-          Einwilligungsverwaltung. Keiner dieser Abschnitte steht hier – nicht, weil
-          er vergessen wurde, sondern weil die zugehörige Verarbeitung nicht
-          existiert.
+          Werbenetzwerken, Social-Media-Plugins, Newsletter-Versand, Nutzerkonten,
+          Gewinnspielen, Bewerbungsverfahren, Chat-Fenstern und eingebetteten
+          Schriften. Keiner dieser Abschnitte steht hier – nicht, weil er vergessen
+          wurde, sondern weil die zugehörige Verarbeitung nicht existiert. Die
+          einzige Verarbeitung durch einen Dritten ist die Reichweitenmessung aus
+          Abschnitt 4, und sie setzt deine Einwilligung voraus.
         </p>
         <p>
           Das ist ein brauchbarer Prüfmaßstab für jede Datenschutzerklärung: Ihre
@@ -428,9 +534,12 @@
           eine Speicherung ohne Einwilligung ist „unbedingt erforderlich für den vom
           Nutzer gewünschten Dienst“ – nicht „nützlich für den Betreiber“.
           Reichweitenmessung ist nützlich, aber nicht erforderlich; deshalb braucht
-          sie eine Einwilligung. Diese Unterscheidung ist der Grund, warum die
-          Kategorie „technisch notwendige Cookies“ auf vielen Seiten deutlich mehr
-          enthält, als der Begriff hergibt – und warum sie hier leer ist.
+          sie eine Einwilligung, und deshalb fragen wir. Diese Unterscheidung ist
+          auch der Grund, warum die Kategorie „technisch notwendig“ auf vielen
+          Seiten deutlich mehr enthält, als der Begriff hergibt. Bei uns steht dort
+          genau ein Eintrag: der gespeicherte Wert deiner Antwort auf das Banner.
+          Ohne ihn müssten wir bei jedem Seitenaufruf erneut fragen – das ist der
+          Prüfmaßstab, an dem sich „erforderlich“ messen lässt.
         </p>
 
         <h2 id="verzeichnis">Verzeichnis aller geladenen Dateien</h2>
@@ -454,18 +563,23 @@
               <tr><th scope="row">favicon.svg</th><td>eigener Server</td><td>Symbol im Browser-Reiter.</td></tr>
               <tr><th scope="row">og-bild.png</th><td>eigener Server</td><td>Vorschaubild beim Teilen eines Links. Wird beim normalen Betrachten nicht geladen.</td></tr>
               <tr><th scope="row">Logos der vier Anbieter, platzhalter.svg</th><td>eigener Server</td><td>Bildmarken in den Datenblättern. Auch diese liegen lokal und werden nicht von den Anbietern nachgeladen.</td></tr>
+              <tr><th scope="row">einwilligung.js</th><td>eigener Server</td><td>Das Einwilligungsbanner und die Verwaltung deiner Entscheidung. Lädt das Analyseskript nach – aber nur, wenn du zugestimmt hast.</td></tr>
               <tr><th scope="row">Schriften</th><td>dein Gerät</td><td>Es wird keine Schriftdatei geladen. Die Seite verwendet ausschließlich Schriften, die auf deinem Betriebssystem vorhanden sind.</td></tr>
+              <tr><th scope="row">gtag.js</th><td><strong>googletagmanager.com</strong></td><td>Google Analytics 4. Die <em>einzige</em> Datei in dieser Liste, die nicht vom eigenen Server kommt – und die einzige, die erst nach deiner ausdrücklichen Einwilligung angefordert wird. Ohne Zustimmung erscheint sie im Netzwerk-Reiter nicht.</td></tr>
             </tbody>
           </table>
         </div>
         <p>
           <strong>Was in dieser Liste bewusst nicht steht:</strong> kein
-          Schriftdienst, kein Content-Delivery-Netzwerk, kein Analysewerkzeug, kein
-          Zählpixel, kein Chat-Fenster, keine Kartenanwendung, keine
-          Videoeinbettung, kein Social-Media-Element, kein Icon-Netzwerk, keine
-          Einwilligungsverwaltung. Jeder dieser Dienste würde beim Aufruf deine
-          IP-Adresse an einen Dritten übertragen – und mehrere davon werden
-          regelmäßig zum Anlass datenschutzrechtlicher Beanstandungen.
+          Schriftdienst, kein Content-Delivery-Netzwerk, kein Zählpixel, kein
+          Chat-Fenster, keine Kartenanwendung, keine Videoeinbettung, kein
+          Social-Media-Element, kein Icon-Netzwerk und kein
+          Einwilligungsdienstleister – das Banner ist selbst gebaut und lädt nichts
+          nach. Jeder dieser Dienste würde beim Aufruf deine IP-Adresse an einen
+          Dritten übertragen, ohne dass du gefragt wirst; mehrere davon sind
+          regelmäßig Anlass datenschutzrechtlicher Beanstandungen. Die eine
+          Ausnahme, das Analyseskript, steht in der Liste und hängt an deiner
+          Zustimmung.
         </p>
         <p>
           Auch die Logos der Anbieter sind ein Punkt, der leicht übersehen wird:
@@ -477,7 +591,7 @@
           unter <a href="/cookies/#pruefen">Selbst nachprüfen</a>.
         </p>
 
-        <h2 id="rechte">7. Deine Rechte</h2>
+        <h2 id="rechte">8. Deine Rechte</h2>
         <p>
           Du hast gegenüber dem Verantwortlichen die folgenden Rechte bezogen auf
           deine personenbezogenen Daten:
@@ -546,14 +660,14 @@
           ließen – ausgenommen die Server-Protokolle für ihre kurze Speicherdauer.
         </p>
 
-        <h2 id="pflicht">8. Keine Pflicht zur Bereitstellung</h2>
+        <h2 id="pflicht">9. Keine Pflicht zur Bereitstellung</h2>
         <p>
           Du musst keine personenbezogenen Daten bereitstellen, um diese Seite zu
           nutzen. Es findet keine automatisierte Entscheidungsfindung und kein
           Profiling nach Art. 22 DSGVO statt.
         </p>
 
-        <h2 id="minderjaehrige">9. Minderjährige</h2>
+        <h2 id="minderjaehrige">10. Minderjährige</h2>
         <p>
           Dieses Angebot richtet sich ausschließlich an volljährige Personen.
           Inhalte zu Glücksspiel sind für Personen unter 18 Jahren nicht bestimmt.
@@ -571,10 +685,9 @@
           Der Ausgangspunkt war eine Frage: Welche Daten braucht diese Seite
           wirklich, um ihre Aufgabe zu erfüllen? Die Aufgabe ist, Bonusbedingungen
           zu erklären und nachzurechnen. Dafür braucht es keine Anmeldung, keinen
-          Warenkorb, keine Personalisierung, keine Reichweitenmessung und keine
-          eingebetteten Dienste. Alles, was nicht gebraucht wird, ist nicht
-          eingebaut – und deshalb muss es hier nicht beschrieben, nicht
-          eingewilligt und nicht abgesichert werden.
+          Warenkorb, keine Personalisierung und keine eingebetteten Dienste. Alles,
+          was nicht gebraucht wird, ist nicht eingebaut – und muss hier deshalb
+          nicht beschrieben und nicht abgesichert werden.
         </p>
         <p>
           <strong>Das ist auf einer Seite über Glücksspiel keine Nebensache.</strong>
@@ -587,14 +700,21 @@
           <a href="/cookies/#ohne">Arbeiten ohne Analysewerkzeug</a>.
         </p>
         <p>
-          Zwei Verarbeitungen bleiben übrig, und über beide entscheidest du selbst
-          oder sie sind technisch unvermeidbar: die Protokolle des Servers, der die
-          Seite ausliefert, und der Moment, in dem du einen Partnerlink anklickst
-          und diese Seite verlässt. Beide sind oben beschrieben. Eine dritte kommt
-          hinzu, wenn du uns schreibst – dazu der folgende Abschnitt.
+          Eine Ausnahme haben wir gemacht: die Reichweitenmessung. Sie ist für
+          dich nicht erforderlich, sondern für uns nützlich – und deshalb das
+          Einzige auf dieser Seite, wofür vorher gefragt werden muss und gefragt
+          wird. Wer ablehnt, bekommt exakt die Seite, die es vor Juli 2026 gab:
+          keine Verbindung nach außen, kein Cookie, nichts.
+        </p>
+        <p>
+          Damit bleiben drei Verarbeitungen: die Protokolle des Servers, der die
+          Seite ausliefert; der Moment, in dem du einen Partnerlink anklickst und
+          diese Seite verlässt; und die Messung, sofern du zustimmst. Alle drei
+          sind oben beschrieben. Eine vierte kommt hinzu, wenn du uns schreibst –
+          dazu der folgende Abschnitt.
         </p>
 
-        <h2 id="kontaktaufnahme">10. Wenn du uns schreibst</h2>
+        <h2 id="kontaktaufnahme">11. Wenn du uns schreibst</h2>
         <p>
           Diese Webseite enthält kein Kontaktformular. Nimmst du über die im
           <a href="/impressum/">Impressum</a> oder auf der
@@ -623,14 +743,28 @@
           nötig – Anbieter, betroffene Angabe und Datum genügen.
         </p>
 
-        <h2 id="drittland">11. Übermittlung in Drittländer</h2>
+        <h2 id="drittland">12. Übermittlung in Drittländer</h2>
         <p>
-          Beim bloßen Betrachten dieser Seite findet <strong>keine Übermittlung
+          <strong>Ohne deine Einwilligung findet keine Übermittlung
           personenbezogener Daten in Länder außerhalb des Europäischen
-          Wirtschaftsraums</strong> statt. Es sind keine externen Dienste, Schriften,
-          Skripte oder Netzwerke eingebunden, die eine solche Übermittlung auslösen
-          könnten – das ist der wesentliche praktische Grund für den Verzicht auf
-          externe Ressourcen.
+          Wirtschaftsraums statt.</strong> Es werden dann keine externen Dienste,
+          Schriften, Skripte oder Netzwerke geladen, die eine solche Übermittlung
+          auslösen könnten.
+        </p>
+        <p>
+          <strong>Mit deiner Einwilligung</strong> in die Reichweitenmessung ist
+          eine Übermittlung an die Google LLC in den Vereinigten Staaten nicht
+          auszuschließen. Vertragspartner ist die Google Ireland Limited im EWR;
+          für Übermittlungen in die USA stützt sich Google auf seine Zertifizierung
+          nach dem EU-US Data Privacy Framework sowie ergänzend auf
+          Standardvertragsklauseln nach Art. 46 Abs. 2 lit. c DSGVO. Ein
+          Schutzniveau, das dem europäischen in jeder Hinsicht entspricht, lässt
+          sich damit nicht garantieren – insbesondere bestehen Zugriffsmöglichkeiten
+          US-amerikanischer Behörden, gegen die europäische Betroffene nur
+          eingeschränkt vorgehen können. Deine Einwilligung nach Art. 6 Abs. 1
+          lit. a und Art. 49 Abs. 1 lit. a DSGVO umfasst ausdrücklich auch dieses
+          Risiko. Du kannst sie jederzeit über „Cookie-Einstellungen“ im
+          Fußbereich widerrufen.
         </p>
         <p>
           Anders verhält es sich, sobald du einen Partnerlink anklickst. Die
@@ -645,7 +779,7 @@
           <a href="/casinos/">Testberichts</a>.
         </p>
 
-        <h2 id="sicherheit">12. Technische und organisatorische Maßnahmen</h2>
+        <h2 id="sicherheit">13. Technische und organisatorische Maßnahmen</h2>
         <p>
           Die Seite wird ausschließlich über eine verschlüsselte Verbindung (TLS,
           erkennbar am <code>https://</code> in der Adresszeile) ausgeliefert.
@@ -660,12 +794,21 @@
           Der <a href="/bonus-rechner/">Bonus-Rechner</a> arbeitet vollständig im
           Browser. Die von dir eingetragenen Beträge werden nicht übertragen, nicht
           gespeichert und nicht ausgewertet; sie verschwinden beim Neuladen der
-          Seite. Nachprüfen kannst du das im Netzwerk-Reiter der
-          Entwicklerwerkzeuge – die Anleitung dazu steht unter
-          <a href="/cookies/#pruefen">Selbst nachprüfen</a>.
+          Seite. Das gilt auch nach einer Einwilligung in die Reichweitenmessung:
+          Google Analytics erfasst Seitenaufrufe, keine Formularinhalte. Wir haben
+          keine Ereignisse eingerichtet, die Eingaben oder Klickpfade innerhalb des
+          Rechners übermitteln würden.
+        </p>
+        <p>
+          Nachprüfen kannst du all das im Netzwerk-Reiter der Entwicklerwerkzeuge –
+          die Anleitung dazu steht unter
+          <a href="/cookies/#pruefen">Selbst nachprüfen</a>. Sie ist der
+          eigentliche Beleg für die Aussagen dieser Erklärung: Eine
+          Datenschutzerklärung kann man schreiben, eine leere Anfrageliste nicht
+          vortäuschen.
         </p>
 
-        <h2 id="aufsicht">13. Aufsichtsbehörden</h2>
+        <h2 id="aufsicht">14. Aufsichtsbehörden</h2>
         <p>
           Du kannst dich jederzeit bei einer Datenschutz-Aufsichtsbehörde
           beschweren, ohne dich vorher an uns zu wenden. Zuständig ist in der Regel
@@ -686,7 +829,7 @@
           </table>
         </div>
 
-        <h2 id="dach">14. Hinweise für Nutzer in Österreich und der Schweiz</h2>
+        <h2 id="dach">15. Hinweise für Nutzer in Österreich und der Schweiz</h2>
         <p>
           Diese Erklärung ist an der Datenschutz-Grundverordnung ausgerichtet, weil
           sie in Deutschland und Österreich unmittelbar gilt und den strengsten der
@@ -714,7 +857,7 @@
           anwaltliche Beratung erforderlich.
         </p>
 
-        <h2 id="anbieterseite">15. Was beim verlinkten Anbieter passiert</h2>
+        <h2 id="anbieterseite">16. Was beim verlinkten Anbieter passiert</h2>
         <p>
           Zur Vollständigkeit, weil dieser Schritt für dich der folgenreichste ist:
           Eröffnest du bei einem verlinkten Anbieter ein Konto, entsteht dort eine
@@ -735,9 +878,9 @@
           <a href="/cookies/#beimanbieter">Was beim Anbieter passiert</a>.
         </p>
 
-        <h2 id="aenderungen">16. Änderungen dieser Erklärung</h2>
+        <h2 id="aenderungen">17. Änderungen dieser Erklärung</h2>
         <p>
-          Diese Erklärung beschreibt den Stand vom 26. Juli 2026. Sollten sich die
+          Diese Erklärung beschreibt den Stand vom 29. Juli 2026. Sollten sich die
           technischen Grundlagen der Seite ändern – etwa durch Einbindung eines
           Analysewerkzeugs oder externer Inhalte –, wird sie vorher angepasst und
           das Datum aktualisiert.
@@ -746,13 +889,36 @@
         <h2 id="haeufig">Häufige Fragen zum Datenschutz auf dieser Seite</h2>
         <div class="faq">
           <details>
+            <summary>Was passiert, wenn ich die Messung ablehne?</summary>
+            <p>
+              Dann wird das Google-Skript gar nicht erst angefordert. Es entsteht
+              keine Verbindung zu Google, deine IP-Adresse wird nicht übertragen und
+              es wird kein Analyse-Cookie gesetzt. Gespeichert wird nur deine
+              Antwort selbst, damit wir nicht erneut fragen. Die Seite funktioniert
+              dabei vollständig – es fehlt keine Funktion.
+            </p>
+          </details>
+          <details>
+            <summary>Wie widerrufe ich meine Einwilligung?</summary>
+            <p>
+              Über „Cookie-Einstellungen“ im Fußbereich jeder Seite oder unter
+              <a href="/cookies/#einwilligung">Deine Entscheidung</a>. Der Widerruf
+              wirkt sofort für alle weiteren Seitenaufrufe; die Rechtmäßigkeit der
+              bis dahin erfolgten Verarbeitung bleibt davon unberührt. Bereits
+              gesetzte Google-Cookies entfernst du zusätzlich über die
+              Browsereinstellungen.
+            </p>
+          </details>
+          <details>
             <summary>Werden meine Eingaben im Bonus-Rechner gespeichert oder übertragen?</summary>
             <p>
               Nein. Die Rechnung läuft vollständig in deinem Browser, es findet kein
-              Serveraufruf statt und es wird nichts gespeichert – auch nicht im
-              Local Storage. Beim Neuladen der Seite sind die Zahlen weg.
-              Nachprüfbar über den Netzwerk-Reiter der Entwicklerwerkzeuge, Anleitung
-              unter <a href="/cookies/#pruefen">Selbst nachprüfen</a>.
+              Serveraufruf statt und deine Beträge werden nicht gespeichert. Beim
+              Neuladen der Seite sind die Zahlen weg. Auch nach einer Einwilligung
+              in die Reichweitenmessung ändert sich das nicht: Google Analytics
+              erfasst Seitenaufrufe, keine Formularinhalte. Nachprüfbar über den
+              Netzwerk-Reiter, Anleitung unter
+              <a href="/cookies/#pruefen">Selbst nachprüfen</a>.
             </p>
           </details>
           <details>
@@ -762,17 +928,23 @@
               unvermeidbar, weil ohne sie keine Verbindung zustande käme – und wird
               nach kurzer Frist automatisch gelöscht. Zweck, Rechtsgrundlage,
               Speicherdauer und Empfänger stehen in Abschnitt 2. An Dritte fließt sie
-              beim Betrachten dieser Seite nicht, weil keine externen Ressourcen
-              eingebunden sind.
+              nur dann, wenn du der Reichweitenmessung zugestimmt hast: Google
+              erhält sie dann beim Laden des Analyseskripts und kürzt sie vor der
+              Speicherung. Ohne Zustimmung wird das Skript nicht angefordert, und
+              es fließt nichts.
             </p>
           </details>
           <details>
             <summary>Erfährt ihr, welche Seiten ich hier gelesen habe?</summary>
             <p>
-              Nicht personenbezogen. Es gibt keine Reichweitenmessung und keine
-              Kennung, mit der Aufrufe einem Besucher zugeordnet werden könnten. Was
-              technisch in den Server-Protokollen steht, ist nach kurzer Frist
-              gelöscht und wird nicht zu Nutzungsprofilen ausgewertet.
+              Ohne deine Zustimmung nicht: Dann gibt es keine Reichweitenmessung und
+              keine Kennung, mit der Aufrufe einem Besucher zugeordnet werden
+              könnten. Mit deiner Zustimmung sehen wir aggregierte Auswertungen in
+              Google Analytics – welche Seiten wie oft aufgerufen werden, über
+              welche Quellen Leser kommen, wo sie abbrechen. Wir sehen dort keinen
+              Namen, keine E-Mail-Adresse und keine ungekürzte IP-Adresse, und wir
+              haben weder eine User-ID noch Werbefunktionen aktiviert, mit denen
+              sich Sitzungen zu einer Person zusammenführen ließen.
             </p>
           </details>
           <details>
@@ -802,7 +974,10 @@
               der Protokolle. Wir schreiben lieber sichtbar in eckigen Klammern, was
               fehlt, als es mit plausibel klingenden Platzhaltern zu füllen – das
               ist derselbe Grundsatz, den wir bei Bonusbedingungen anwenden, wenn
-              ein Betreiber eine Kennzahl nicht dokumentiert.
+              ein Betreiber eine Kennzahl nicht dokumentiert. Für Google Analytics
+              ist zusätzlich ein Auftragsverarbeitungsvertrag mit Google
+              abzuschließen; er wird bei der Einrichtung des Kontos elektronisch
+              akzeptiert.
             </p>
           </details>
         </div>
@@ -825,23 +1000,24 @@
           <li><a href="#verantwortlich">1. Verantwortlicher</a></li>
           <li><a href="#server">2. Server-Protokolle</a></li>
           <li><a href="#cookies">3. Cookies</a></li>
-          <li><a href="#extern">4. Keine externen Inhalte</a></li>
-          <li><a href="#partnerlinks">5. Partnerlinks</a></li>
-          <li><a href="#ausgehend">6. Weitere Links</a></li>
+          <li><a href="#analyse">4. Google Analytics</a></li>
+          <li><a href="#extern">5. Externe Inhalte</a></li>
+          <li><a href="#partnerlinks">6. Partnerlinks</a></li>
+          <li><a href="#ausgehend">7. Weitere Links</a></li>
           <li><a href="#minimal">Was hier nicht steht</a></li>
           <li><a href="#begriffe">Zwei Begriffe</a></li>
           <li><a href="#verzeichnis">Alle geladenen Dateien</a></li>
-          <li><a href="#rechte">7. Deine Rechte</a></li>
-          <li><a href="#pflicht">8. Keine Pflicht</a></li>
-          <li><a href="#minderjaehrige">9. Minderjährige</a></li>
+          <li><a href="#rechte">8. Deine Rechte</a></li>
+          <li><a href="#pflicht">9. Keine Pflicht</a></li>
+          <li><a href="#minderjaehrige">10. Minderjährige</a></li>
           <li><a href="#grundsatz">Der Grundsatz dahinter</a></li>
-          <li><a href="#kontaktaufnahme">10. Kontaktaufnahme</a></li>
-          <li><a href="#drittland">11. Drittländer</a></li>
-          <li><a href="#sicherheit">12. Technische Maßnahmen</a></li>
-          <li><a href="#aufsicht">13. Aufsichtsbehörden</a></li>
-          <li><a href="#dach">14. AT und CH</a></li>
-          <li><a href="#anbieterseite">15. Beim Anbieter</a></li>
-          <li><a href="#aenderungen">16. Änderungen</a></li>
+          <li><a href="#kontaktaufnahme">11. Kontaktaufnahme</a></li>
+          <li><a href="#drittland">12. Drittländer</a></li>
+          <li><a href="#sicherheit">13. Technische Maßnahmen</a></li>
+          <li><a href="#aufsicht">14. Aufsichtsbehörden</a></li>
+          <li><a href="#dach">15. AT und CH</a></li>
+          <li><a href="#anbieterseite">16. Beim Anbieter</a></li>
+          <li><a href="#aenderungen">17. Änderungen</a></li>
           <li><a href="#haeufig">Häufige Fragen</a></li>
         </ul>
         <h2 style="margin-top:1.25rem">Kurzfassung</h2>
@@ -910,6 +1086,7 @@
           <li><a href="/impressum/">Impressum</a></li>
           <li><a href="/datenschutz/">Datenschutzerklärung</a></li>
           <li><a href="/cookies/">Cookies</a></li>
+          <li><a href="/cookies/#einwilligung" data-einwilligung-oeffnen>Cookie-Einstellungen</a></li>
           <li><a href="/ueber-uns/">Über uns</a></li>
           <li><a href="/kontakt/">Kontakt</a></li>
         </ul>

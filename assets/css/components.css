@@ -387,3 +387,60 @@
   padding-block: var(--r4);
 }
 .transparenz p { margin: 0; max-width: 820px; }
+
+/* --- Einwilligungsbanner ------------------------------------------------ */
+.einwilligung {
+  position: fixed;
+  inset: auto 0 0 0;
+  z-index: 60;
+  background: var(--tiefblau);
+  color: #fff;
+  border-top: 3px solid var(--gold);
+  box-shadow: 0 -10px 30px rgba(0, 0, 0, 0.28);
+}
+.einwilligung__innen {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+  justify-content: space-between;
+  padding-block: 1.05rem;
+}
+.einwilligung__text { max-width: 68ch; }
+.einwilligung__titel {
+  font-weight: 700;
+  margin-bottom: 0.3rem;
+  font-size: 1.02rem;
+}
+.einwilligung__text p { font-size: 0.905rem; line-height: 1.55; margin: 0; }
+.einwilligung__links { display: flex; flex-wrap: wrap; gap: 0.4rem 1.1rem; margin-top: 0.4rem !important; }
+.einwilligung__links a { font-weight: 600; }
+.einwilligung__text a { color: var(--gold); text-underline-offset: 2px; }
+.einwilligung__knoepfe {
+  display: flex;
+  gap: 0.7rem;
+  flex-shrink: 0;
+}
+/* Ablehnen und Zustimmen sind gleich groß, gleich fett und gleich erreichbar. */
+.knopf--gleich {
+  min-width: 11.5rem;
+  justify-content: center;
+  font-size: 0.95rem;
+  padding: 0.72rem 1.2rem;
+  border: 2px solid var(--gold);
+}
+.knopf--nein { background: transparent; color: #fff; }
+.knopf--nein:hover, .knopf--nein:focus-visible { background: rgba(255, 255, 255, 0.12); color: #fff; }
+.knopf--ja { background: var(--gold); color: var(--tiefblau); }
+.knopf--ja:hover, .knopf--ja:focus-visible { background: #f2c440; color: var(--tiefblau); }
+.einwilligung .knopf:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+
+/* Platz schaffen, damit das Banner den Fußbereich nicht dauerhaft verdeckt */
+.hat-einwilligungsbanner body { padding-bottom: 11rem; }
+
+@media (max-width: 60rem) {
+  .einwilligung__innen { flex-direction: column; align-items: stretch; gap: 0.9rem; }
+  .einwilligung__knoepfe { flex-direction: column; }
+  .einwilligung__innen { padding-block: 0.85rem; }
+  .knopf--gleich { width: 100%; }
+  .hat-einwilligungsbanner body { padding-bottom: 19rem; }
+}

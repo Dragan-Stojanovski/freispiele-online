@@ -3,8 +3,28 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cookies: diese Seite setzt keine | Frei Spiele</title>
-<meta name="description" content="Kein Cookie, kein Local Storage, kein Tracking – und deshalb kein Einwilligungsbanner. Wie du das in vier Browsern selbst nachprüfst, Schritt für Schritt.">
+<!-- Google tag (gtag.js) mit Consent Mode v2, Mess-ID G-FDZE1NVHWH.
+     Voreinstellung: alles abgelehnt. gtag.js wird von einwilligung.js erst
+     nach einer ausdruecklichen Zustimmung nachgeladen - vorher entsteht
+     keine Verbindung zu Google. -->
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('consent', 'default', {
+  'ad_storage': 'denied',
+  'ad_user_data': 'denied',
+  'ad_personalization': 'denied',
+  'analytics_storage': 'denied',
+  'functionality_storage': 'granted',
+  'security_storage': 'granted',
+  'wait_for_update': 500
+});
+gtag('js', new Date());
+window.FS_MESS_ID = 'G-FDZE1NVHWH';
+</script>
+<script src="/assets/js/einwilligung.js" defer></script>
+<title>Cookies und Einwilligung auf dieser Seite | Frei Spiele</title>
+<meta name="description" content="Ohne Zustimmung wird nichts von Google geladen – das Skript wird gar nicht erst angefordert. Was mit und ohne Einwilligung gespeichert wird, und wie du es prüfst.">
 <link rel="canonical" href="https://freispiele.online/cookies/">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
 <meta property="og:type" content="website">
@@ -12,8 +32,8 @@
 <meta property="og:locale:alternate" content="de_AT">
 <meta property="og:locale:alternate" content="de_CH">
 <meta property="og:site_name" content="Frei Spiele">
-<meta property="og:title" content="Cookies: diese Seite setzt keine">
-<meta property="og:description" content="Kein Cookie, kein Local Storage, kein Tracking – und deshalb kein Einwilligungsbanner. Wie du das in vier Browsern selbst nachprüfst, Schritt für Schritt.">
+<meta property="og:title" content="Cookies und Einwilligung auf dieser Seite">
+<meta property="og:description" content="Ohne Zustimmung wird nichts von Google geladen – das Skript wird gar nicht erst angefordert. Was mit und ohne Einwilligung gespeichert wird, und wie du es prüfst.">
 <meta property="og:url" content="https://freispiele.online/cookies/">
 <meta property="og:image" content="https://freispiele.online/assets/img/brand/og-bild.png">
 <meta property="og:image:width" content="1200">
@@ -86,7 +106,7 @@
       "@type": "WebPage",
       "@id": "https://freispiele.online/cookies/#seite",
       "url": "https://freispiele.online/cookies/",
-      "name": "Cookies: diese Seite setzt keine | Frei Spiele",
+      "name": "Cookies und Einwilligung auf dieser Seite | Frei Spiele",
       "inLanguage": "de",
       "isPartOf": {
         "@id": "https://freispiele.online/#organisation"
@@ -94,18 +114,34 @@
       "publisher": {
         "@id": "https://freispiele.online/#organisation"
       },
-      "dateModified": "2026-07-26",
-      "description": "Kein Cookie, kein Local Storage, kein Tracking – und deshalb kein Einwilligungsbanner. Wie du das in vier Browsern selbst nachprüfst, Schritt für Schritt."
+      "dateModified": "2026-07-29",
+      "description": "Ohne Zustimmung wird nichts von Google geladen – das Skript wird gar nicht erst angefordert. Was mit und ohne Einwilligung gespeichert wird, und wie du es prüfst."
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Ist eine Seite ohne Cookies überhaupt möglich?",
+          "name": "Was passiert, wenn ich das Banner ignoriere oder wegklicke?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Für eine reine Informationsseite ja, und diese ist eine. Cookies braucht man, sobald ein Zustand über Seitenaufrufe hinweg erhalten bleiben muss: Anmeldung, Warenkorb, Spracheinstellung, Personalisierung. Nichts davon existiert hier. Der Filter und der Rechner behalten ihren Zustand nur, solange die Seite offen ist – das ist eine bewusste Einschränkung und kein technisches Versehen."
+            "text": "Dann wird nichts geladen und nichts gemessen. Es gibt keine Voreinstellung zu unseren Gunsten und kein „Weitersurfen gilt als Zustimmung“ – ohne einen ausdrücklichen Klick auf „Einverstanden“ bleibt die Verbindung zu Google aus. Beim nächsten Besuch fragen wir wieder, weil ohne gespeicherte Antwort nichts da ist, woran wir uns erinnern könnten."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie widerrufe ich meine Zustimmung?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Über „Cookie-Einstellungen“ im Fußbereich jeder Seite oder oben auf dieser Seite unter Deine Entscheidung. Der Widerruf wirkt sofort für alle weiteren Seitenaufrufe. Bereits gesetzte Google-Cookies löschst du zusätzlich über die Browsereinstellungen – siehe Cookies im Browser verwalten."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ist eine Seite ganz ohne Cookies möglich?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Für eine reine Informationsseite ja, und diese war bis Juli 2026 eine. Klassische Cookies braucht man erst, sobald ein Zustand über Seitenaufrufe hinweg erhalten bleiben muss: Anmeldung, Warenkorb, Personalisierung. Nichts davon existiert hier. Neu hinzugekommen ist allein die Reichweitenmessung – und die nur mit deiner Zustimmung."
           }
         },
         {
@@ -113,7 +149,7 @@
           "name": "Warum haben andere Vergleichsseiten ein Cookie-Banner?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Weil sie in der Regel Reichweitenmessung, Werbenetzwerke, eingebettete Schriften oder Chat-Fenster einsetzen – jedes einzelne davon macht eine Einwilligung erforderlich. Das ist nicht vorwerfbar, sondern die Folge einer Entscheidung über Werkzeuge. Ein Banner ist also kein Zeichen für Sorglosigkeit, sondern für vorhandene Drittdienste."
+            "text": "Weil sie Reichweitenmessung, Werbenetzwerke, eingebettete Schriften oder Chat-Fenster einsetzen – jedes einzelne davon macht eine Einwilligung erforderlich. Seit wir Google Analytics nutzen, gilt das auch für uns. Aussagekräftiger als die bloße Existenz eines Banners ist, wie es gebaut ist: ob „Ablehnen“ genauso leicht erreichbar ist wie „Zustimmen“ – und ob eine Ablehnung tatsächlich verhindert, dass geladen wird, oder nur das Cookie unterdrückt."
           }
         },
         {
@@ -121,7 +157,7 @@
           "name": "Speichert der Bonus-Rechner meine Eingaben?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Nein, in keiner Form. Die Rechnung findet im Browser statt, es gibt keinen Serveraufruf und keine Speicherung. Beim Neuladen der Seite sind die Zahlen weg. Nachprüfbar über den Netzwerk-Reiter der Entwicklerwerkzeuge – siehe Selbst nachprüfen."
+            "text": "Nein, in keiner Form. Die Rechnung findet im Browser statt, es gibt keinen Serveraufruf und keine Speicherung deiner Beträge. Das gilt auch nach einer Zustimmung zur Messung: Google Analytics zählt Seitenaufrufe, es liest keine Formularfelder aus. Nachprüfbar über den Netzwerk-Reiter – siehe Selbst nachprüfen."
           }
         },
         {
@@ -145,7 +181,7 @@
           "name": "Nutzt ihr Google Fonts oder ein Content-Delivery-Netzwerk?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Nein. Die Seite verwendet ausschließlich Schriften, die auf deinem Gerät bereits vorhanden sind, und lädt alle Dateien von ihrer eigenen Domain. Deshalb entsteht beim Aufruf keine Verbindung zu einem Drittanbieter – der Punkt, an dem eingebettete Schriften rechtlich regelmäßig zum Problem werden."
+            "text": "Nein. Die Seite verwendet ausschließlich Schriften, die auf deinem Gerät bereits vorhanden sind, und lädt alle eigenen Dateien von ihrer eigenen Domain. Die einzige mögliche Verbindung nach außen ist Google Analytics, und die entsteht nur nach deiner Zustimmung. Eingebettete Schriften, die schon beim bloßen Aufruf die IP-Adresse weitergeben, gibt es hier nicht – genau daran scheitern Datenschutzprüfungen am häufigsten."
           }
         },
         {
@@ -161,7 +197,7 @@
           "name": "Kann ich diese Seite ohne JavaScript nutzen?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Fast vollständig. Alle Texte, Tabellen, Datenblätter und die Navigation funktionieren ohne JavaScript. Nur der Bonus-Rechner und der Filter auf der Startseite brauchen es – die Formel des Rechners steht auf derselben Seite ausgeschrieben, sodass du sie auch von Hand anwenden kannst."
+            "text": "Fast vollständig. Alle Texte, Tabellen, Datenblätter und die Navigation funktionieren ohne JavaScript. Nur der Bonus-Rechner und der Filter auf der Startseite brauchen es – die Formel des Rechners steht auf derselben Seite ausgeschrieben. Ohne JavaScript erscheint auch kein Banner und wird nichts gemessen: Das Nachladen des Analyseskripts hängt vollständig an JavaScript. Wer es abgeschaltet hat, ist damit automatisch in der sparsamsten Variante unterwegs."
           }
         }
       ],
@@ -262,13 +298,14 @@
       <nav class="brotkrumen" aria-label="Brotkrümelnavigation">
         <ol><li><a href="/">Start</a></li><li>Cookies</li></ol>
       </nav>
-      <p class="kennung">Stand 26. Juli 2026</p>
+      <p class="kennung">Stand 29. Juli 2026</p>
       <h1>Cookies auf dieser Seite</h1>
       <p class="lead">
-        Es gibt keine. Diese Seite setzt weder Cookies noch vergleichbare
-        Speichertechniken – deshalb siehst du hier auch kein Einwilligungsbanner.
-        Weil das inzwischen die Ausnahme ist, erklären wir auf dieser Seite, was
-        das genau bedeutet und wo trotzdem Cookies ins Spiel kommen können.
+        Ohne deine Zustimmung: keine. Diese Seite lädt vor einer ausdrücklichen
+        Einwilligung nichts von einem Drittanbieter – auch das Analysewerkzeug
+        nicht. Stimmst du zu, kommt Google Analytics dazu. Diese Seite sagt
+        genau, was in beiden Fällen passiert, und du kannst deine Entscheidung
+        hier jederzeit ändern.
       </p>
     </div>
   </section>
@@ -277,52 +314,84 @@
     <div class="huelle textseite">
       <div class="fliesstext">
 
+        <div class="hinweis" id="einwilligung" data-einwilligung-status>
+          <p class="hinweis__titel">Deine Entscheidung</p>
+          <p>
+            Diese Anzeige braucht JavaScript. Ohne JavaScript wird ohnehin kein
+            Analysewerkzeug geladen – dann ist der Zustand immer „nichts wird
+            geladen“.
+          </p>
+        </div>
+
         <h2 id="status">Was diese Seite speichert</h2>
+        <p>
+          Die Tabelle hat zwei Spalten, weil es zwei Zustände gibt. Der linke gilt,
+          solange du nicht zugestimmt hast – das ist auch der Zustand, wenn du das
+          Banner einfach ignorierst. Der rechte gilt nach einer Zustimmung.
+        </p>
         <div class="tabellen-huelle">
           <table class="vergleich vergleich--text">
-            <caption class="nur-screenreader">Übersicht der Speichertechniken auf dieser Webseite</caption>
+            <caption class="nur-screenreader">Speichertechniken vor und nach der Einwilligung</caption>
             <thead>
-              <tr><th scope="col">Technik</th><th scope="col">Eingesetzt?</th><th scope="col">Anmerkung</th></tr>
+              <tr><th scope="col">Technik</th><th scope="col">Ohne Zustimmung</th><th scope="col">Mit Zustimmung</th></tr>
             </thead>
             <tbody>
-              <tr><th scope="row">Notwendige Cookies</th><td>Nein</td><td>Es gibt keine Anmeldung, keinen Warenkorb und keine Sitzung, die erhalten bleiben müsste.</td></tr>
-              <tr><th scope="row">Analyse-Cookies</th><td>Nein</td><td>Keine Reichweitenmessung, kein Google Analytics, kein Matomo, keine Zählpixel.</td></tr>
-              <tr><th scope="row">Marketing-Cookies</th><td>Nein</td><td>Keine Werbenetzwerke, kein Retargeting, keine Conversion-Pixel.</td></tr>
-              <tr><th scope="row">Local Storage</th><td>Nein</td><td>Der Filter auf der Startseite arbeitet allein im Arbeitsspeicher und vergisst seine Einstellung beim Neuladen.</td></tr>
-              <tr><th scope="row">Session Storage</th><td>Nein</td><td>Wird nicht verwendet.</td></tr>
-              <tr><th scope="row">Fingerprinting</th><td>Nein</td><td>Es findet keine Wiedererkennung über Geräteeigenschaften statt.</td></tr>
+              <tr><th scope="row">Analyse-Cookies</th><td>Nein</td><td>Ja – Google Analytics 4 setzt Cookies, üblicherweise <code>_ga</code> und <code>_ga_&lt;ID&gt;</code>, Laufzeit bis zu zwei Jahre.</td></tr>
+              <tr><th scope="row">Marketing-Cookies</th><td>Nein</td><td>Nein. Keine Werbenetzwerke, kein Retargeting, keine Conversion-Pixel.</td></tr>
+              <tr><th scope="row">Local Storage</th><td>Nur ein Eintrag: <code>fs-einwilligung</code> mit dem Wert „erteilt“ oder „abgelehnt“.</td><td>Derselbe Eintrag.</td></tr>
+              <tr><th scope="row">Session Storage</th><td>Nein</td><td>Nein</td></tr>
+              <tr><th scope="row">Verbindung zu Google</th><td><strong>Keine.</strong> Das Skript wird nicht angefordert.</td><td>Ja – <code>googletagmanager.com</code> wird geladen, dabei wird deine IP-Adresse übertragen.</td></tr>
+              <tr><th scope="row">Fingerprinting</th><td>Nein</td><td>Nein. Es findet keine Wiedererkennung über Geräteeigenschaften durch uns statt.</td></tr>
             </tbody>
           </table>
         </div>
-        <p>
-          Du kannst das selbst nachprüfen: Öffne in deinem Browser die
-          Entwicklerwerkzeuge, meist mit <kbd>F12</kbd>, und sieh unter
-          <em>Anwendung</em> beziehungsweise <em>Storage</em> nach. Für
-          freispiele.online bleiben die Bereiche Cookies, Local Storage und
-          Session Storage leer.
-        </p>
+        <div class="hinweis">
+          <p class="hinweis__titel">Der eine Eintrag, der auch ohne Zustimmung entsteht</p>
+          <p>
+            <code>fs-einwilligung</code> merkt sich deine Antwort auf das Banner –
+            sonst müssten wir bei jedem Seitenaufruf erneut fragen. Er enthält ein
+            einziges Wort, keine Kennung und nichts, womit sich ein Gerät
+            wiedererkennen ließe. Für genau diesen Zweck ist eine Speicherung nach
+            § 25 Abs. 2 TDDDG ohne Einwilligung zulässig, weil sie für den von dir
+            gewünschten Dienst – nämlich das Respektieren deiner Wahl – unbedingt
+            erforderlich ist. Löschst du ihn, fragen wir wieder.
+          </p>
+        </div>
 
-        <h2 id="warum">Warum kein Einwilligungsbanner?</h2>
+        <h2 id="warum">Warum es jetzt ein Banner gibt</h2>
         <p>
           Nach § 25 TDDDG und Art. 5 Abs. 3 der ePrivacy-Richtlinie ist eine
           Einwilligung erforderlich, sobald Informationen auf dem Endgerät
           gespeichert oder ausgelesen werden, die nicht unbedingt erforderlich
-          sind. Genau das passiert hier nicht. Ein Banner, das um Erlaubnis für
-          etwas bittet, das gar nicht stattfindet, wäre irreführend – und ein
-          zusätzlicher Klick ohne Nutzen für dich.
+          sind. Reichweitenmessung fällt darunter: Sie ist nützlich für uns, aber
+          nicht erforderlich für dich. Deshalb fragen wir vorher.
+        </p>
+        <p>
+          Bis zum Sommer 2026 stand an dieser Stelle das Gegenteil – diese Seite
+          kam ohne Analysewerkzeug und ohne Banner aus. Wir schreiben das
+          hin, statt es stillschweigend auszutauschen, weil ein Datenschutzhinweis,
+          der seine eigene Geschichte glättet, wenig wert ist. Die Änderung steht
+          auch im
+          <a href="/redaktionelle-grundsaetze/#protokoll">Korrekturprotokoll</a>.
         </p>
         <div class="hinweis">
-          <p class="hinweis__titel">Warum das hier möglich ist</p>
+          <p class="hinweis__titel">Was wir strenger machen als nötig</p>
           <p>
-            Diese Seite besteht aus statischen HTML-Dateien. Es gibt keine
-            Datenbank, kein Redaktionssystem im Hintergrund, keine
-            Personalisierung und keine eingebetteten Fremdinhalte – auch die
-            Schriften kommen nicht von einem externen Dienst, sondern von deinem
-            eigenen Gerät. Was nicht existiert, muss auch nicht eingewilligt
-            werden. Details stehen in der
-            <a href="/datenschutz/">Datenschutzerklärung</a>.
+            Üblich ist, das Google-Skript sofort zu laden und lediglich per
+            Consent Mode auf „abgelehnt“ zu stellen. Dabei entsteht trotzdem eine
+            Verbindung zu Google, und deine IP-Adresse wird übertragen – nur eben
+            ohne Cookie. <strong>Wir laden das Skript gar nicht erst.</strong> Erst
+            wenn du auf „Einverstanden“ klickst, wird es nachgeladen. Wer ablehnt
+            oder das Banner ignoriert, hat mit Google keinerlei Kontakt. Das ist im
+            Netzwerk-Reiter nachprüfbar, die Anleitung dazu steht weiter unten.
           </p>
         </div>
+        <p>
+          Und das Banner selbst: „Ablehnen“ und „Einverstanden“ sind gleich groß,
+          gleich prominent und mit einem Klick erreichbar. Es gibt keinen
+          versteckten Ablehnen-Weg über ein Untermenü und keine Voreinstellung zu
+          unseren Gunsten – wer nichts anklickt, wird nicht gemessen.
+        </p>
 
         <h2 id="partner">Wo doch Cookies entstehen: Partnerlinks</h2>
         <p>
@@ -420,31 +489,58 @@
           kann.
         </p>
         <p>
-          Auf dieser Seite kommt keines dieser Verfahren zum Einsatz. Der
+          Von diesen Verfahren nutzen wir nur den Local Storage, und dort nur den
+          einen Eintrag mit deiner Antwort auf das Banner. IndexedDB, Session
+          Storage, Cache-Tricks und Fingerprinting kommen nicht vor. Der
           <a href="/bonus-rechner/">Bonus-Rechner</a> und der Filter auf der
-          Startseite arbeiten ausschließlich im Arbeitsspeicher: Deine Eingaben
-          existieren, solange die Seite offen ist, und verschwinden beim Neuladen.
-          Das ist bei einem Rechner, in den man Einzahlungsbeträge einträgt, keine
-          Nebensächlichkeit.
+          Startseite arbeiten weiterhin ausschließlich im Arbeitsspeicher: Deine
+          Eingaben existieren, solange die Seite offen ist, und verschwinden beim
+          Neuladen. Das ist bei einem Rechner, in den man Einzahlungsbeträge
+          einträgt, keine Nebensächlichkeit – und es gilt unabhängig davon, ob du
+          der Messung zugestimmt hast.
         </p>
 
-        <h2 id="warumdoch">Der häufigste Einwand: „Ohne Daten kann man keine gute Seite bauen“</h2>
+        <h2 id="warumdoch">Was wir mit den Daten machen – und was nicht</h2>
         <p>
-          Er ist nicht falsch, nur unvollständig. Ohne Nutzungsdaten fehlt uns die
-          Rückmeldung darüber, was funktioniert – das steht offen im Abschnitt
-          weiter unten. Was dabei übersehen wird: Nutzungsdaten beantworten immer
-          nur die Frage, was Leser <em>tun</em>, nie die Frage, ob eine Angabe
-          <em>stimmt</em>. Und die zweite ist auf einer Seite über
-          Bonusbedingungen die wichtigere.
+          Wenn du zustimmst, sehen wir aggregierte Reichweitenzahlen: welche Seiten
+          gelesen werden, über welche Suchbegriffe Leser kommen, an welcher Stelle
+          sie abbrechen, ob die Tabellen auf dem Telefon benutzbar sind. Das ist
+          die Rückmeldung, die einer Seite ohne Messung schlicht fehlt – wir haben
+          zwei Jahre ohne sie gearbeitet und wissen, was daran unbequem ist.
         </p>
         <p>
-          Der Ersatz, den wir haben, ist deshalb bewusst ein anderer: nachrechenbare
-          Zahlen, offengelegte Gewichtung und ein Korrekturprotokoll. Eine
-          Reichweitenmessung hätte den Additionsfehler in unserem
-          Bitkingz-Testbericht nicht gefunden. Ein Skript, das jede Zahl im Text
-          gegen die Einzelwerte nachrechnet, hat ihn gefunden – nachzulesen im
-          <a href="/redaktionelle-grundsaetze/#protokoll">Korrekturprotokoll</a>.
+          <strong>Was wir bewusst nicht einrichten.</strong> Keine Werbe- oder
+          Remarketing-Funktionen, keine Verknüpfung mit Google Ads, keine
+          Zielgruppenlisten, keine User-ID, mit der sich Sitzungen über Geräte
+          hinweg zusammenführen ließen, und keine benutzerdefinierten Ereignisse,
+          die einzelne Leser nachverfolgbar machen. In der Sprache von Consent
+          Mode heißt das: Auch nach deiner Zustimmung bleiben
+          <code>ad_storage</code>, <code>ad_user_data</code> und
+          <code>ad_personalization</code> in unserer Voreinstellung auf
+          „abgelehnt“ – aktiviert wird ausschließlich
+          <code>analytics_storage</code>.
         </p>
+        <p>
+          Der Grund ist derselbe, aus dem diese Seite vorher gar nicht gemessen
+          hat: Wer hier liest, informiert sich über ein Produkt, das mit Geld,
+          Kontrollverlust und im ungünstigen Fall mit einer anerkannten Erkrankung
+          zu tun hat. Ein Werbeprofil darüber, wer wie lange auf welcher Seite über
+          Umsatzbedingungen gelesen hat, wäre für Werbetreibende wertvoll und für
+          die betroffene Person unangenehm. Reichweitenzahlen brauchen wir,
+          Werbeprofile nicht.
+        </p>
+        <div class="hinweis">
+          <p class="hinweis__titel">Was eine Messung nicht ersetzt</p>
+          <p>
+            Nutzungsdaten beantworten immer nur, was Leser <em>tun</em> – nie, ob
+            eine Angabe <em>stimmt</em>. Und die zweite Frage ist auf einer Seite
+            über Bonusbedingungen die wichtigere. Eine Reichweitenmessung hätte den
+            Additionsfehler in unserem Bitkingz-Testbericht nicht gefunden; ein
+            Skript, das jede Zahl im Text gegen die Einzelwerte nachrechnet, hat
+            ihn gefunden. Nachzulesen im
+            <a href="/redaktionelle-grundsaetze/#protokoll">Korrekturprotokoll</a>.
+          </p>
+        </div>
 
         <h2 id="pruefen">Selbst nachprüfen – in vier Browsern</h2>
         <p>
@@ -457,8 +553,11 @@
           drücken, Reiter <em>Application</em> beziehungsweise
           <em>Anwendung</em> öffnen, links unter <em>Storage</em> die Punkte
           <em>Cookies</em>, <em>Local Storage</em>, <em>Session Storage</em> und
-          <em>IndexedDB</em> anklicken. Alle vier müssen für freispiele.online leer
-          sein.
+          <em>IndexedDB</em> anklicken. Solange du nicht zugestimmt hast, müssen
+          <em>Cookies</em>, <em>Session Storage</em> und <em>IndexedDB</em> für
+          freispiele.online leer sein; im Local Storage steht dann höchstens der
+          Eintrag <code>fs-einwilligung</code>. Nach einer Zustimmung kommen die
+          Google-Analytics-Cookies dazu, erkennbar am Präfix <code>_ga</code>.
         </p>
         <p>
           <strong>Firefox.</strong> <kbd>F12</kbd>, Reiter <em>Speicher</em>. Die
@@ -474,11 +573,13 @@
           <strong>Der aussagekräftigere zweite Test.</strong> Wechsle im selben
           Fenster in den Reiter <em>Netzwerk</em> und lade die Seite mit
           <kbd>Strg</kbd>&nbsp;+&nbsp;<kbd>R</kbd> neu. Sortiere die Liste nach
-          Domain. Es darf keine einzige Anfrage an eine andere Domain als
-          freispiele.online erscheinen – keine Schriftdienste, keine
-          Content-Delivery-Netzwerke, keine Analyse. Diese Liste ist schwerer zu
-          beschönigen als eine Cookie-Tabelle, weil sie zeigt, mit wem deine
-          Verbindung tatsächlich spricht.
+          Domain. <strong>Solange du nicht zugestimmt hast, darf keine einzige
+          Anfrage an eine andere Domain als freispiele.online erscheinen</strong> –
+          auch keine an <code>googletagmanager.com</code>. Keine Schriftdienste,
+          keine Content-Delivery-Netzwerke, keine Analyse. Das ist der eigentliche
+          Test: Er zeigt, ob eine Ablehnung tatsächlich wirkt oder ob das Skript
+          nur so tut. Diese Liste ist schwerer zu beschönigen als eine
+          Cookie-Tabelle, weil sie zeigt, mit wem deine Verbindung wirklich spricht.
         </p>
         <div class="hinweis">
           <p class="hinweis__titel">Der dritte Test, für den Rechner</p>
@@ -648,10 +749,13 @@
           Maßstab gemessen.
         </p>
         <p>
-          Der Grund, warum das für diese Seite folgenlos bleibt, ist derselbe in
-          allen drei Ländern: Es findet keine Speicherung statt, die einwilligungs-
-          oder hinweispflichtig wäre. Was an personenbezogenen Daten dennoch anfällt –
-          im Wesentlichen die Server-Protokolle des Hosters – steht in der
+          Praktisch heißt das für diese Seite: Die Reichweitenmessung ist in
+          Deutschland und Österreich einwilligungspflichtig, deshalb das Banner.
+          In der Schweiz wäre eine Einwilligung nicht zwingend, wohl aber
+          Transparenz – wir fragen dort trotzdem, weil eine Seite mit zwei
+          verschiedenen Datenschutzniveaus je nach Wohnsitz weder erklärbar noch
+          vertrauenswürdig wäre. Was unabhängig von deiner Entscheidung anfällt,
+          sind die Server-Protokolle des Hosters; sie stehen in der
           <a href="/datenschutz/">Datenschutzerklärung</a>.
         </p>
 
@@ -673,81 +777,105 @@
           angenommen wird.
         </p>
 
-        <h2 id="ohne">Wie wir ohne Analysewerkzeug arbeiten – und was uns dadurch fehlt</h2>
+        <h2 id="ohne">Warum diese Seite zwei Jahre ohne Messung ausgekommen ist</h2>
         <p>
-          Eine Webseite ohne Reichweitenmessung zu betreiben ist unbequem, und es
-          wäre unaufrichtig, das als reinen Gewinn darzustellen. Was uns fehlt,
-          fehlt wirklich.
+          Bis Juli 2026 lief freispiele.online ohne jedes Analysewerkzeug. Das war
+          keine Nachlässigkeit, sondern eine Entscheidung – und der Abschnitt bleibt
+          hier stehen, weil er erklärt, warum die jetzige Lösung so eng geschnitten
+          ist.
         </p>
         <p>
-          Wir wissen nicht, welche Seiten wie oft gelesen werden. Wir wissen nicht,
-          an welcher Stelle eines Testberichts Leser abbrechen, welche Überschrift
-          besser funktioniert oder ob die Tabellen auf dem Telefon benutzbar sind.
-          Wir können keine zwei Fassungen einer Seite gegeneinander testen und
-          keinen Verlauf von der Startseite bis zum Klick nachvollziehen. Für eine
-          Seite, die von Vermittlungen lebt, ist das ein echter Nachteil – es ist
-          genau die Information, mit der man die Vermittlungsquote erhöht.
+          <strong>Was ohne Messung wirklich fehlt.</strong> Man weiß nicht, welche
+          Seiten gelesen werden, an welcher Stelle eines Testberichts Leser
+          abbrechen, welche Überschrift trägt oder ob eine Tabelle auf dem Telefon
+          benutzbar ist. Man kann zwei Fassungen nicht gegeneinander stellen und
+          keinen Weg von der Startseite bis zum Klick nachvollziehen. Für eine
+          Seite, die von Vermittlungen lebt, ist das ein echter Nachteil.
         </p>
         <p>
-          <strong>Was wir stattdessen haben.</strong> Aggregierte Zahlen aus den
-          Partnerprogrammen, also wie viele Anmeldungen zustande gekommen sind – ohne
-          Bezug zu einzelnen Personen und ohne Angabe, von welcher Seite sie kamen.
-          Die Server-Protokolle des Hosters, die technisch anfallen und nach kurzer
-          Frist gelöscht werden; was darin steht, beschreibt die
-          <a href="/datenschutz/">Datenschutzerklärung</a>. Und Rückmeldungen über
-          <a href="/kontakt/">Kontakt</a> – die einzige Quelle, aus der wir
-          erfahren, dass ein Bonuscode nicht angenommen wurde oder eine
-          Kontoeröffnung an einem Land gescheitert ist.
+          <strong>Was in dieser Zeit als Ersatz diente.</strong> Aggregierte Zahlen
+          aus den Partnerprogrammen – wie viele Anmeldungen zustande gekommen sind,
+          ohne Bezug zu einzelnen Personen. Die Server-Protokolle des Hosters, die
+          technisch anfallen und nach kurzer Frist gelöscht werden. Und
+          Rückmeldungen über <a href="/kontakt/">Kontakt</a>, bis heute die einzige
+          Quelle dafür, dass ein Bonuscode nicht angenommen oder eine
+          Kontoeröffnung an einem Land gescheitert ist. Diese drei gibt es
+          weiterhin, unabhängig von deiner Entscheidung zur Messung.
         </p>
         <p>
-          <strong>Warum wir es trotzdem so machen.</strong> Weil auf einer Seite
-          über Glücksspiel besonders wenig dafür spricht, Nutzungsverhalten zu
-          speichern. Wer hier liest, informiert sich über ein Produkt, das mit Geld,
-          Kontrollverlust und im schlechten Fall mit einer Erkrankung zu tun hat.
-          Ein Profil darüber, wer wie lange auf welcher Seite über
-          Umsatzbedingungen gelesen hat, ist eine Datensammlung, die wir nicht
-          anlegen wollen – und die, einmal vorhanden, für Werbezwecke wertvoll
-          wäre. Der einfachste Weg, sie nicht zu missbrauchen, ist, sie nicht zu
-          erzeugen.
+          <strong>Was sich geändert hat und was nicht.</strong> Geändert hat sich,
+          dass wir Reichweitenzahlen erheben, wenn du zustimmst. Nicht geändert hat
+          sich die Regel dahinter: keine Werbeprofile, keine Verknüpfung mit
+          Werbekonten, keine Zusammenführung über Geräte hinweg, und vor der
+          Zustimmung überhaupt keine Verbindung zu Google. Ein Analysewerkzeug ist
+          ein Werkzeug – die Frage ist, wie weit man es aufdreht.
         </p>
-        <p>
-          Der Nebeneffekt ist technisch: Ohne externe Skripte, Schriften und
-          Zählpixel lädt die Seite schneller und funktioniert auch bei
-          eingeschränkter Verbindung. Das war nicht der Anlass, ist aber ein
-          brauchbares Argument für alle, die den Datenschutzteil überzeugend finden.
-        </p>
+        <div class="hinweis">
+          <p class="hinweis__titel">Der technische Nebeneffekt, der bleibt</p>
+          <p>
+            Wer ablehnt oder nicht entscheidet, lädt weiterhin ausschließlich
+            Dateien von freispiele.online: keine externen Schriften, keine
+            Content-Delivery-Netzwerke, keine Zählpixel. Die Seite ist damit für
+            diese Leser exakt so schnell und so sparsam wie vorher. Das
+            vollständige Verzeichnis der geladenen Dateien steht in der
+            <a href="/datenschutz/#verzeichnis">Datenschutzerklärung</a>.
+          </p>
+        </div>
 
         <h2 id="haeufig">Häufige Fragen zu Cookies auf dieser Seite</h2>
         <div class="faq">
           <details>
-            <summary>Ist eine Seite ohne Cookies überhaupt möglich?</summary>
+            <summary>Was passiert, wenn ich das Banner ignoriere oder wegklicke?</summary>
             <p>
-              Für eine reine Informationsseite ja, und diese ist eine. Cookies
-              braucht man, sobald ein Zustand über Seitenaufrufe hinweg erhalten
-              bleiben muss: Anmeldung, Warenkorb, Spracheinstellung,
-              Personalisierung. Nichts davon existiert hier. Der Filter und der
-              Rechner behalten ihren Zustand nur, solange die Seite offen ist – das
-              ist eine bewusste Einschränkung und kein technisches Versehen.
+              Dann wird nichts geladen und nichts gemessen. Es gibt keine
+              Voreinstellung zu unseren Gunsten und kein „Weitersurfen gilt als
+              Zustimmung“ – ohne einen ausdrücklichen Klick auf „Einverstanden“
+              bleibt die Verbindung zu Google aus. Beim nächsten Besuch fragen wir
+              wieder, weil ohne gespeicherte Antwort nichts da ist, woran wir uns
+              erinnern könnten.
+            </p>
+          </details>
+          <details>
+            <summary>Wie widerrufe ich meine Zustimmung?</summary>
+            <p>
+              Über „Cookie-Einstellungen“ im Fußbereich jeder Seite oder oben auf
+              dieser Seite unter <a href="#einwilligung">Deine Entscheidung</a>.
+              Der Widerruf wirkt sofort für alle weiteren Seitenaufrufe. Bereits
+              gesetzte Google-Cookies löschst du zusätzlich über die
+              Browsereinstellungen – siehe
+              <a href="#verwalten">Cookies im Browser verwalten</a>.
+            </p>
+          </details>
+          <details>
+            <summary>Ist eine Seite ganz ohne Cookies möglich?</summary>
+            <p>
+              Für eine reine Informationsseite ja, und diese war bis Juli 2026 eine.
+              Klassische Cookies braucht man erst, sobald ein Zustand über
+              Seitenaufrufe hinweg erhalten bleiben muss: Anmeldung, Warenkorb,
+              Personalisierung. Nichts davon existiert hier. Neu hinzugekommen ist
+              allein die Reichweitenmessung – und die nur mit deiner Zustimmung.
             </p>
           </details>
           <details>
             <summary>Warum haben andere Vergleichsseiten ein Cookie-Banner?</summary>
             <p>
-              Weil sie in der Regel Reichweitenmessung, Werbenetzwerke,
-              eingebettete Schriften oder Chat-Fenster einsetzen – jedes einzelne
-              davon macht eine Einwilligung erforderlich. Das ist nicht
-              vorwerfbar, sondern die Folge einer Entscheidung über Werkzeuge. Ein
-              Banner ist also kein Zeichen für Sorglosigkeit, sondern für
-              vorhandene Drittdienste.
+              Weil sie Reichweitenmessung, Werbenetzwerke, eingebettete Schriften
+              oder Chat-Fenster einsetzen – jedes einzelne davon macht eine
+              Einwilligung erforderlich. Seit wir Google Analytics nutzen, gilt das
+              auch für uns. Aussagekräftiger als die bloße Existenz eines Banners
+              ist, wie es gebaut ist: ob „Ablehnen“ genauso leicht erreichbar ist
+              wie „Zustimmen“ – und ob eine Ablehnung tatsächlich verhindert, dass
+              geladen wird, oder nur das Cookie unterdrückt.
             </p>
           </details>
           <details>
             <summary>Speichert der Bonus-Rechner meine Eingaben?</summary>
             <p>
               Nein, in keiner Form. Die Rechnung findet im Browser statt, es gibt
-              keinen Serveraufruf und keine Speicherung. Beim Neuladen der Seite
-              sind die Zahlen weg. Nachprüfbar über den Netzwerk-Reiter der
-              Entwicklerwerkzeuge – siehe <a href="#pruefen">Selbst nachprüfen</a>.
+              keinen Serveraufruf und keine Speicherung deiner Beträge. Das gilt
+              auch nach einer Zustimmung zur Messung: Google Analytics zählt
+              Seitenaufrufe, es liest keine Formularfelder aus. Nachprüfbar über
+              den Netzwerk-Reiter – siehe <a href="#pruefen">Selbst nachprüfen</a>.
             </p>
           </details>
           <details>
@@ -773,10 +901,12 @@
             <summary>Nutzt ihr Google Fonts oder ein Content-Delivery-Netzwerk?</summary>
             <p>
               Nein. Die Seite verwendet ausschließlich Schriften, die auf deinem
-              Gerät bereits vorhanden sind, und lädt alle Dateien von ihrer eigenen
-              Domain. Deshalb entsteht beim Aufruf keine Verbindung zu einem
-              Drittanbieter – der Punkt, an dem eingebettete Schriften rechtlich
-              regelmäßig zum Problem werden.
+              Gerät bereits vorhanden sind, und lädt alle eigenen Dateien von ihrer
+              eigenen Domain. Die einzige mögliche Verbindung nach außen ist
+              Google Analytics, und die entsteht nur nach deiner Zustimmung.
+              Eingebettete Schriften, die schon beim bloßen Aufruf die IP-Adresse
+              weitergeben, gibt es hier nicht – genau daran scheitern
+              Datenschutzprüfungen am häufigsten.
             </p>
           </details>
           <details>
@@ -797,18 +927,25 @@
               Navigation funktionieren ohne JavaScript. Nur der
               <a href="/bonus-rechner/">Bonus-Rechner</a> und der Filter auf der
               Startseite brauchen es – die Formel des Rechners steht auf derselben
-              Seite ausgeschrieben, sodass du sie auch von Hand anwenden kannst.
+              Seite ausgeschrieben. Ohne JavaScript erscheint auch kein Banner und
+              wird nichts gemessen: Das Nachladen des Analyseskripts hängt
+              vollständig an JavaScript. Wer es abgeschaltet hat, ist damit
+              automatisch in der sparsamsten Variante unterwegs.
             </p>
           </details>
         </div>
 
         <h2 id="aenderungen">Wenn sich das ändert</h2>
         <p>
-          Sollte diese Seite künftig ein Analysewerkzeug oder externe Inhalte
-          einbinden, wird vorher diese Seite aktualisiert, die
-          <a href="/datenschutz/">Datenschutzerklärung</a> angepasst und – falls
-          nötig – ein echtes Einwilligungsbanner eingerichtet. Ein solches Banner
-          würde dann eine Ablehnung genauso einfach machen wie eine Zustimmung.
+          Am 29. Juli 2026 wurde Google Analytics 4 mit der Mess-ID
+          G-FDZE1NVHWH aufgenommen – einwilligungspflichtig, mit Banner und mit
+          gleichwertiger Ablehnung. Das ist die erste und bislang einzige
+          Verbindung zu einem Drittanbieter auf dieser Seite. Sollten weitere
+          Dienste dazukommen, werden vorher diese Seite und die
+          <a href="/datenschutz/">Datenschutzerklärung</a> aktualisiert und das
+          Banner erweitert. Was wir nicht tun werden: einen Dienst still
+          nachschieben, weil er unter eine bereits erteilte Einwilligung zu passen
+          scheint. Jede Erweiterung setzt die Einwilligung zurück und fragt neu.
         </p>
 
         <div class="aufmacher__knoepfe">
@@ -820,17 +957,18 @@
       <aside class="randspalte">
         <h2>Auf dieser Seite</h2>
         <ul>
+          <li><a href="#einwilligung">Deine Entscheidung</a></li>
           <li><a href="#status">Was gespeichert wird</a></li>
-          <li><a href="#warum">Warum kein Banner</a></li>
+          <li><a href="#warum">Warum es ein Banner gibt</a></li>
           <li><a href="#partner">Cookies bei Partnerlinks</a></li>
           <li><a href="#technik">Was ein Cookie ist</a></li>
-          <li><a href="#warumdoch">Der häufigste Einwand</a></li>
+          <li><a href="#warumdoch">Was wir messen</a></li>
           <li><a href="#pruefen">Selbst nachprüfen</a></li>
           <li><a href="#affiliate">Klickverfolgung erklärt</a></li>
           <li><a href="#beimanbieter">Was beim Anbieter passiert</a></li>
           <li><a href="#dritteanbieter">Andere Seiten prüfen</a></li>
           <li><a href="#rechtslage">Rechtslage in DE, AT, CH</a></li>
-          <li><a href="#ohne">Arbeiten ohne Analyse</a></li>
+          <li><a href="#ohne">Zwei Jahre ohne Messung</a></li>
           <li><a href="#haeufig">Häufige Fragen</a></li>
           <li><a href="#verwalten">Im Browser verwalten</a></li>
           <li><a href="#aenderungen">Wenn sich das ändert</a></li>
@@ -901,6 +1039,7 @@
           <li><a href="/impressum/">Impressum</a></li>
           <li><a href="/datenschutz/">Datenschutzerklärung</a></li>
           <li><a href="/cookies/">Cookies</a></li>
+          <li><a href="/cookies/#einwilligung" data-einwilligung-oeffnen>Cookie-Einstellungen</a></li>
           <li><a href="/ueber-uns/">Über uns</a></li>
           <li><a href="/kontakt/">Kontakt</a></li>
         </ul>

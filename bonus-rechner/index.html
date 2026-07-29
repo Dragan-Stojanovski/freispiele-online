@@ -3,6 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google tag (gtag.js) mit Consent Mode v2, Mess-ID G-FDZE1NVHWH.
+     Voreinstellung: alles abgelehnt. gtag.js wird von einwilligung.js erst
+     nach einer ausdruecklichen Zustimmung nachgeladen - vorher entsteht
+     keine Verbindung zu Google. -->
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('consent', 'default', {
+  'ad_storage': 'denied',
+  'ad_user_data': 'denied',
+  'ad_personalization': 'denied',
+  'analytics_storage': 'denied',
+  'functionality_storage': 'granted',
+  'security_storage': 'granted',
+  'wait_for_update': 500
+});
+gtag('js', new Date());
+window.FS_MESS_ID = 'G-FDZE1NVHWH';
+</script>
+<script src="/assets/js/einwilligung.js" defer></script>
 <title>Bonus-Rechner: Umsatzbedingung berechnen | Frei Spiele</title>
 <meta name="description" content="Umsatzbedingung, Frist und Deckel eingeben – der Rechner zeigt nötigen Umsatz, erwarteten Verlust und was vom Bonus bleibt. Rechnet im Browser, sendet nichts.">
 <link rel="canonical" href="https://freispiele.online/bonus-rechner/">
@@ -118,7 +138,7 @@
       "publisher": {
         "@id": "https://freispiele.online/#organisation"
       },
-      "dateModified": "2026-07-26",
+      "dateModified": "2026-07-29",
       "description": "Umsatzbedingung, Frist und Deckel eingeben – der Rechner zeigt nötigen Umsatz, erwarteten Verlust und was vom Bonus bleibt. Rechnet im Browser, sendet nichts."
     },
     {
@@ -129,7 +149,7 @@
           "name": "Werden meine Eingaben irgendwohin übertragen?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Nein. Der Rechner läuft vollständig in deinem Browser, es gibt keinen Serveraufruf, keine Speicherung und kein Analysewerkzeug auf dieser Seite. Wenn du die Seite verlässt, sind die Zahlen weg. Details unter Datenschutz und Cookies."
+            "text": "Nein. Der Rechner läuft vollständig in deinem Browser: kein Serveraufruf, keine Speicherung, keine Übertragung deiner Beträge. Wenn du die Seite verlässt, sind die Zahlen weg. Das gilt auch, wenn du der Reichweitenmessung zugestimmt hast – Google Analytics zählt Seitenaufrufe und liest keine Formularfelder aus. Details unter Datenschutz und Cookies."
           }
         },
         {
@@ -758,9 +778,11 @@
           <details>
             <summary>Werden meine Eingaben irgendwohin übertragen?</summary>
             <p>
-              Nein. Der Rechner läuft vollständig in deinem Browser, es gibt keinen
-              Serveraufruf, keine Speicherung und kein Analysewerkzeug auf dieser
-              Seite. Wenn du die Seite verlässt, sind die Zahlen weg. Details unter
+              Nein. Der Rechner läuft vollständig in deinem Browser: kein
+              Serveraufruf, keine Speicherung, keine Übertragung deiner Beträge.
+              Wenn du die Seite verlässt, sind die Zahlen weg. Das gilt auch, wenn
+              du der Reichweitenmessung zugestimmt hast – Google Analytics zählt
+              Seitenaufrufe und liest keine Formularfelder aus. Details unter
               <a href="/datenschutz/">Datenschutz</a> und
               <a href="/cookies/">Cookies</a>.
             </p>
@@ -924,8 +946,8 @@
         <h2 style="margin-top:1.25rem">Datenschutz</h2>
         <ul>
           <li>Rechnet im Browser</li>
-          <li>Keine Übertragung</li>
-          <li>Keine Speicherung</li>
+          <li>Beträge werden nicht übertragen</li>
+          <li>Keine Speicherung der Eingaben</li>
           <li><a href="/datenschutz/">Details</a></li>
         </ul>
       </aside>
@@ -978,6 +1000,8 @@
         <ul>
           <li><a href="/impressum/">Impressum</a></li>
           <li><a href="/datenschutz/">Datenschutzerklärung</a></li>
+          <li><a href="/cookies/">Cookies</a></li>
+          <li><a href="/cookies/#einwilligung" data-einwilligung-oeffnen>Cookie-Einstellungen</a></li>
           <li><a href="/ueber-uns/">Über uns</a></li>
           <li><a href="/kontakt/">Kontakt</a></li>
         </ul>

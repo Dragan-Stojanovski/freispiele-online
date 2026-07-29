@@ -3,6 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google tag (gtag.js) mit Consent Mode v2, Mess-ID G-FDZE1NVHWH.
+     Voreinstellung: alles abgelehnt. gtag.js wird von einwilligung.js erst
+     nach einer ausdruecklichen Zustimmung nachgeladen - vorher entsteht
+     keine Verbindung zu Google. -->
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('consent', 'default', {
+  'ad_storage': 'denied',
+  'ad_user_data': 'denied',
+  'ad_personalization': 'denied',
+  'analytics_storage': 'denied',
+  'functionality_storage': 'granted',
+  'security_storage': 'granted',
+  'wait_for_update': 500
+});
+gtag('js', new Date());
+window.FS_MESS_ID = 'G-FDZE1NVHWH';
+</script>
+<script src="/assets/js/einwilligung.js" defer></script>
 <title>Über uns: wer hinter freispiele.online steht | Frei Spiele</title>
 <meta name="description" content="Was diese Seite ist, für wen sie schreibt und wovon sie lebt: ein Vergleich für DE, AT und CH, der Bonusbedingungen liest statt Werbeversprechen. Offengelegt.">
 <link rel="canonical" href="https://freispiele.online/ueber-uns/">
@@ -94,7 +114,7 @@
       "publisher": {
         "@id": "https://freispiele.online/#organisation"
       },
-      "dateModified": "2026-07-26",
+      "dateModified": "2026-07-29",
       "description": "Was diese Seite ist, für wen sie schreibt und wovon sie lebt: ein Vergleich für DE, AT und CH, der Bonusbedingungen liest statt Werbeversprechen. Offengelegt."
     },
     {
@@ -292,9 +312,10 @@
         <article class="karte">
           <h3><a href="/datenschutz/">Datenschutz und Cookies</a></h3>
           <p>
-            Keine Cookies, kein Tracking, keine externen Inhalte – deshalb auch
-            kein Einwilligungsbanner. Nachprüfbar mit den Entwicklerwerkzeugen
-            deines Browsers.
+            Ohne deine Zustimmung wird nichts von einem Drittanbieter geladen.
+            Reichweitenmessung nur nach einem ausdrücklichen Klick, Ablehnen genauso
+            leicht wie Zustimmen. Nachprüfbar mit den Entwicklerwerkzeugen deines
+            Browsers.
           </p>
           <p class="karte__meta">Rechtliches</p>
         </article>
@@ -544,12 +565,13 @@
               <tr><th scope="col">Aussage</th><th scope="col">So prüfst du sie</th></tr>
             </thead>
             <tbody>
-              <tr><th scope="row">Kein Tracking, keine Cookies, keine externen Inhalte</th><td>Entwicklerwerkzeuge öffnen, Reiter „Netzwerk“, Seite neu laden. Es darf keine Anfrage an eine fremde Domain erscheinen. Reiter „Anwendung“: keine Cookies, kein Local Storage.</td></tr>
+              <tr><th scope="row">Ohne Zustimmung keine Verbindung nach außen</th><td>Entwicklerwerkzeuge öffnen, Reiter „Netzwerk“, Seite neu laden, ohne dem Banner zuzustimmen. Es darf keine Anfrage an eine fremde Domain erscheinen – auch keine an googletagmanager.com. Das ist der Test, an dem die meisten Seiten mit Consent-Banner scheitern.</td></tr>
+              <tr><th scope="row">Ablehnen ist so leicht wie Zustimmen</th><td>Beide Knöpfe im Banner sind gleich groß und stehen nebeneinander. Es gibt keinen Ablehnen-Weg über ein Untermenü und keine Voreinstellung zu unseren Gunsten.</td></tr>
               <tr><th scope="row">Jede Note ist nachrechenbar</th><td>Gewichtung und Teilnoten stehen unter <a href="/wie-wir-bewerten/#beispiel">Eine Note durchgerechnet</a>. Rechne den gewichteten Mittelwert nach.</td></tr>
               <tr><th scope="row">Keine Bestnote für Partnerangebote</th><td>Die vier Noten stehen in der Randspalte und in jedem Datenblatt. Beste Note: 2,3.</td></tr>
               <tr><th scope="row">Lücken werden veröffentlicht</th><td>Jeder Testbericht hat einen Abschnitt mit offenen Punkten. Zähle sie: 4, 7, 8 und 10 – zusammen 29.</td></tr>
               <tr><th scope="row">Prüfdatum statt Aktualitätsversprechen</th><td>Auf jedem Datenblatt steht ein Datum. Wir schreiben nirgends „immer aktuell“.</td></tr>
-              <tr><th scope="row">Der Rechner sendet nichts</th><td><a href="/bonus-rechner/">Bonus-Rechner</a> öffnen, Netzwerk-Reiter beobachten, Zahlen eingeben. Es entsteht keine Anfrage.</td></tr>
+              <tr><th scope="row">Der Rechner sendet nichts</th><td><a href="/bonus-rechner/">Bonus-Rechner</a> öffnen, Netzwerk-Reiter beobachten, Zahlen eingeben. Es entsteht keine Anfrage – auch dann nicht, wenn du der Messung zugestimmt hast. Deine Beträge verlassen das Gerät nie.</td></tr>
             </tbody>
           </table>
         </div>
@@ -664,11 +686,13 @@
           vergebene ist eine 2,3.
         </p>
         <p>
-          <strong>Kein Tracking und keine E-Mail-Sammlung.</strong> Kein
-          Analysewerkzeug, keine Pixel, kein Newsletter-Fenster, keine
-          Push-Benachrichtigungen. Deshalb steht auf dieser Seite auch kein
-          Einwilligungsbanner: Es gibt nichts, wozu man einwilligen müsste. Details
-          unter <a href="/cookies/">Cookies</a>.
+          <strong>Keine Werbeprofile und keine E-Mail-Sammlung.</strong> Keine
+          Werbenetzwerke, keine Pixel, kein Newsletter-Fenster, keine
+          Push-Benachrichtigungen. Seit Juli 2026 messen wir Reichweite mit Google
+          Analytics – aber nur nach einer ausdrücklichen Einwilligung, und ohne
+          jede Werbefunktion. Wer ablehnt oder nicht entscheidet, baut keinerlei
+          Verbindung zu Google auf: Das Skript wird dann gar nicht erst angefordert.
+          Was genau erhoben wird, steht unter <a href="/cookies/">Cookies</a>.
         </p>
         <p>
           <strong>Keine Bewertung ohne Primärquelle.</strong> Wir listen keinen
@@ -896,6 +920,7 @@
           <li><a href="/impressum/">Impressum</a></li>
           <li><a href="/datenschutz/">Datenschutzerklärung</a></li>
           <li><a href="/cookies/">Cookies</a></li>
+          <li><a href="/cookies/#einwilligung" data-einwilligung-oeffnen>Cookie-Einstellungen</a></li>
           <li><a href="/ueber-uns/">Über uns</a></li>
           <li><a href="/kontakt/">Kontakt</a></li>
         </ul>

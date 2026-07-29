@@ -3,6 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google tag (gtag.js) mit Consent Mode v2, Mess-ID G-FDZE1NVHWH.
+     Voreinstellung: alles abgelehnt. gtag.js wird von einwilligung.js erst
+     nach einer ausdruecklichen Zustimmung nachgeladen - vorher entsteht
+     keine Verbindung zu Google. -->
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('consent', 'default', {
+  'ad_storage': 'denied',
+  'ad_user_data': 'denied',
+  'ad_personalization': 'denied',
+  'analytics_storage': 'denied',
+  'functionality_storage': 'granted',
+  'security_storage': 'granted',
+  'wait_for_update': 500
+});
+gtag('js', new Date());
+window.FS_MESS_ID = 'G-FDZE1NVHWH';
+</script>
+<script src="/assets/js/einwilligung.js" defer></script>
 <title>Redaktionelle Grundsätze: zehn Regeln | Frei Spiele</title>
 <meta name="description" content="Wie eine Seite mit Partnerprovisionen zu belastbaren Urteilen kommt: Primärquellen, nachgerechnete Zahlen, benannte Widersprüche, offenes Korrekturprotokoll.">
 <link rel="canonical" href="https://freispiele.online/redaktionelle-grundsaetze/">
@@ -94,7 +114,7 @@
       "publisher": {
         "@id": "https://freispiele.online/#organisation"
       },
-      "dateModified": "2026-07-26",
+      "dateModified": "2026-07-29",
       "description": "Wie eine Seite mit Partnerprovisionen zu belastbaren Urteilen kommt: Primärquellen, nachgerechnete Zahlen, benannte Widersprüche, offenes Korrekturprotokoll."
     },
     {
@@ -238,7 +258,7 @@
       <nav class="brotkrumen" aria-label="Brotkrümelnavigation">
         <ol><li><a href="/">Start</a></li><li>Redaktionelle Grundsätze</li></ol>
       </nav>
-      <p class="kennung">Selbstverpflichtung · Fassung vom 26. Juli 2026</p>
+      <p class="kennung">Selbstverpflichtung · Fassung vom 29. Juli 2026</p>
       <h1>Redaktionelle Grundsätze</h1>
       <p class="lead">
         Wir verdienen Geld, wenn Leser über unsere Links ein Casinokonto
@@ -622,6 +642,7 @@
               <tr><th scope="col">Datum</th><th scope="col">Betroffen</th><th scope="col">Korrektur</th></tr>
             </thead>
             <tbody>
+              <tr><th scope="row">29.07.2026</th><td>Alle Seiten, Cookies, Datenschutz</td><td>Google Analytics 4 mit Einwilligungsbanner aufgenommen. Damit ist die frühere Aussage „kein Tracking, keine Cookies, kein Einwilligungsbanner“ überholt; alle betroffenen Stellen wurden umgeschrieben statt stillschweigend entfernt. Das Skript wird vor einer Zustimmung nicht geladen.</td></tr>
               <tr><th scope="row">26.07.2026</th><td>Bitkingz-Testbericht</td><td>Summe der Einzahlungen über alle vier Bonusstufen von 8.667 € auf 7.167 € korrigiert. Anlass: eigene Nachrechnung. An drei Textstellen geändert.</td></tr>
               <tr><th scope="row">26.07.2026</th><td>Bitkingz-Testbericht</td><td>Zwei Spielestudios aus der Aufzählung entfernt, die in den Betreiberunterlagen nicht genannt sind, und durch die dort genannten ersetzt.</td></tr>
               <tr><th scope="row">26.07.2026</th><td>Startseite, Über uns</td><td>Zahl der offenen Kennzahlen von 30 auf 29 korrigiert. Anlass: Abgleich mit der Summe der Einzelangaben aus allen vier Testberichten.</td></tr>
@@ -632,7 +653,7 @@
           </table>
         </div>
         <p>
-          Fünf der sechs Einträge betreffen eigene Fehler. Das ist kein Zufall
+          Fünf der sieben Einträge betreffen eigene Fehler. Das ist kein Zufall
           dieser Auswahl, sondern die erwartbare Verteilung: Fehler in
           Betreiberangaben fallen auf, weil zwei Dokumente sich widersprechen –
           eigene Fehler fallen nur auf, wenn jemand nachrechnet.
@@ -839,6 +860,7 @@
           <li><a href="/impressum/">Impressum</a></li>
           <li><a href="/datenschutz/">Datenschutzerklärung</a></li>
           <li><a href="/cookies/">Cookies</a></li>
+          <li><a href="/cookies/#einwilligung" data-einwilligung-oeffnen>Cookie-Einstellungen</a></li>
           <li><a href="/ueber-uns/">Über uns</a></li>
           <li><a href="/kontakt/">Kontakt</a></li>
         </ul>
